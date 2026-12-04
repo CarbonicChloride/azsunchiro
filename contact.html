@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www.azsunchiro.com/images/azsunchiro.png">
+    <meta property="og:image:alt" content="Front of the Arizona Sun Chiropractic office in Gilbert, AZ">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:title" content="Contact Arizona Sun Chiropractic | Gilbert, AZ">
+    <meta property="og:description" content="Visit us at 633 E Ray Rd, Suite 110, Gilbert, AZ 85296. Call or request an appointment today.">
+    <meta property="og:url" content="https://www.azsunchiro.com/contact">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Arizona Sun Chiropractic at 633 E Ray Rd, Suite 110, Gilbert, AZ 85296. Call (480) 222-6059 or request a same-day appointment.">
+    <link rel="canonical" href="https://www.azsunchiro.com/contact">
+    <title>Contact Our Gilbert, AZ Chiropractor | Arizona Sun</title>
+    <link rel="icon" href="images/favicon/azsunchiro.ico" type="image/x-icon">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Merriweather:wght@400;700;900&family=Alex+Brush&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* Yellow header text */
+        .page-header h1 {
+            color: #eea741 !important;
+        }
+        
+        /* Off-white background override */
+        body, .services, .testimonials-section {
+            background: #FFFAEB !important;
+        }
+        
+        /* Contact specific styles */
+        .contact-intro {
+            padding: 30px 50px;
+            background: #F8F5ED;
+            text-align: center;
+        }
+
+        .contact-intro p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 968px) {
+            .contact-intro > .container > div {
+                grid-template-columns: 1fr !important;
+            }
+            .contact-intro p {
+                text-align: center !important;
+            }
+        }
+
+        .contact-section {
+            padding: 40px 50px;
+            background: #FDFCF8;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-info-box { background: #F8F5ED; padding: 40px; border: 1px solid var(--light-gray); border-radius: 10px; }
+
+        .contact-info-box h2 {
+            font-family: 'Merriweather', serif;
+            font-size: 1.8rem;
+            color: var(--deep-purple);
+            margin-bottom: 25px;
+        }
+
+        .info-item {
+            margin-bottom: 25px;
+            padding-left: 35px;
+            position: relative;
+        }
+
+        .info-item svg {
+            position: absolute;
+            left: 0;
+            top: 2px;
+            width: 22px;
+            height: 22px;
+            color: var(--golden-yellow);
+        }
+
+        .info-item h3 {
+            color: var(--deep-purple);
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        .info-item p {
+            color: var(--text-light);
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .info-item a {
+            color: var(--deep-purple);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .info-item a:hover {
+            color: var(--golden-yellow);
+        }
+
+        .hours-table {
+            margin-top: 15px;
+        }
+
+        .hours-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #EDE8DC;
+        }
+
+        .hours-row:last-child {
+            border-bottom: none;
+        }
+
+        .hours-day {
+            font-weight: 600;
+            color: var(--deep-purple);
+        }
+
+        .hours-time {
+            color: var(--text-light);
+        }
+
+        .map-container { background: #F8F5ED; padding: 40px; border: 1px solid var(--light-gray); border-radius: 10px; }
+
+        .map-container h3 {
+            font-family: 'Merriweather', serif;
+            font-size: 1.8rem;
+            color: var(--deep-purple);
+            margin-bottom: 20px;
+        }
+
+        .map-embed {
+            width: 100%;
+            height: 400px;
+            border: none;
+            border-radius: 8px;
+        }
+
+        .directions { margin-top: 20px; padding: 20px; background: var(--off-white); border: 1px solid var(--light-gray); border-radius: 5px; }
+
+        .directions p {
+            color: var(--text-dark);
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        /* Same Day Notice */
+        .same-day-notice {
+            padding: 60px 50px;
+            background: var(--deep-purple);
+            color: white;
+            text-align: center;
+        }
+
+        .same-day-notice h3 {
+            font-family: 'Merriweather', serif;
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .same-day-notice p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+            margin-bottom: 30px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 968px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .contact-intro,
+            .contact-section,
+            .same-day-notice {
+                padding: 60px 30px;
+            }
+
+            .contact-info-box,
+            .map-container {
+                padding: 30px 20px;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn-primary,
+            .btn-secondary {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+
+    <!-- Business reference — full definition lives on the homepage/about page -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalBusiness",
+      "@id": "https://www.azsunchiro.com"
+    }
+    </script>
+
+    <!-- ContactPage Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "name": "Contact Us",
+      "url": "https://www.azsunchiro.com/contact",
+      "about": {
+        "@id": "https://www.azsunchiro.com"
+      },
+      "mainEntity": {
+        "@id": "https://www.azsunchiro.com"
+      }
+    }
+    </script>
+
+    <!-- BreadcrumbList Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.azsunchiro.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Contact Us", "item": "https://www.azsunchiro.com/contact" }
+      ]
+    }
+    </script>
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-X29X4YPZ3J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-X29X4YPZ3J');
+    </script>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <span><a href="/contact" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(480) 222-6059</a></span>
+                <span><a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Gilbert, AZ</a></span>
+            </div>
+            <div>
+                <a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" class="reviews-link"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>Leave Us A Review</a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <a href="/" class="logo" style="flex-direction: row; align-items: center; gap: 14px;">
+                <img src="/images/azsunlogo.png" alt="Arizona Sun Chiropractic Logo" width="70" height="70" style="height: 70px; width: 70px; display: block; flex-shrink: 0; object-fit: contain;">
+                <div style="display: flex; flex-direction: column; align-items: flex-start; line-height: 1;">
+                    <span class="main-line">Arizona <span class="highlight">Sun</span></span>
+                    <span class="sub-line">Chiropractic & Rehab</span>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li class="dropdown">
+                        <a href="#injuries">Injuries & Conditions ▾</a>
+                        <div class="dropdown-content">
+                            <a href="/auto">Auto Injuries</a>
+                            <a href="/work">Work Injuries</a>
+                            <a href="/whiplash">Whiplash</a>
+                            <a href="/neck-pain">Neck Pain</a>
+                            <a href="/back-pain">Back Pain</a>
+                            <a href="/headaches">Headaches & Migraines</a>
+                            <a href="/shoulder-pain">Shoulder Pain</a>
+                            <a href="/knee-pain">Knee Pain</a>
+                            <a href="/ankle-pain">Ankle Pain</a>
+                            <a href="/elbow-pain">Elbow Pain</a>
+                            <a href="/sciatica">Sciatica</a>
+                            <a href="/pregnancy">Pregnancy Care</a>
+                        </div>
+                    </li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Contact Us</h1>
+        <p>We're Here to Help You Get Well</p>
+    </section>
+
+    <!-- Contact Introduction -->
+    <section class="contact-intro">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 400px; gap: 60px; align-items: center; max-width: 1200px; margin: 0 auto;">
+                <div>
+                    <p style="text-align: left;">Have questions or ready to schedule your appointment? Reach out to us by phone, email, or stop by our office. We look forward to serving you!</p>
+                </div>
+                <div>
+                    <img src="images/azsunchiro.png" alt="Arizona Sun Chiropractic Office" style="width: 100%; border-radius: 10px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="contact-section">
+        <div class="contact-grid">
+            
+            <!-- Contact Info -->
+            <div class="contact-info-box">
+                <h2>Get In Touch</h2>
+
+                <div class="info-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                    <h3>Address</h3>
+                    <p>633 E. Ray Road, Suite 110<br>Gilbert, AZ 85296</p>
+                    <p style="margin-top: 10px; font-size: 0.95rem; font-style: italic;">South side of Ray Road, 1 block west of Lindsay Rd. Located within Lin-Ray Professional Suites complex, 2nd building on the right.</p>
+                </div>
+
+                <div class="info-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    <h3>Phone</h3>
+                    <p><a href="tel:4802226059">(480) 222-6059</a></p>
+                </div>
+
+                <div class="info-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        <polyline points="22,6 12,13 2,6"/>
+                    </svg>
+                    <h3>Email</h3>
+                    <button onclick="openContactModal()" style="background: #eea741; color: #512449; border: none; padding: 12px 30px; border-radius: 5px; font-weight: 700; cursor: pointer; font-size: 15px; transition: all 0.3s ease; font-family: 'Poppins', sans-serif;">
+                        📧 Send Us a Message
+                    </button>
+                    <p style="margin-top: 10px; font-size: 0.9rem; font-style: italic;">We normally respond within 24 hours during business hours.</p>
+                </div>
+
+                <div class="info-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12 6 12 12 16 14"/>
+                    </svg>
+                    <h3>Office Hours</h3>
+                    <div class="hours-table">
+                        <div class="hours-row">
+                            <span class="hours-day">Monday</span>
+                            <span class="hours-time">8:30-12 / 1:00-6:30</span>
+                        </div>
+                        <div class="hours-row">
+                            <span class="hours-day">Tuesday</span>
+                            <span class="hours-time">8:30-12 / 1:00-3:00</span>
+                        </div>
+                        <div class="hours-row">
+                            <span class="hours-day">Wednesday</span>
+                            <span class="hours-time">8:30-12 / 1:00-6:30</span>
+                        </div>
+                        <div class="hours-row">
+                            <span class="hours-day">Thursday</span>
+                            <span class="hours-time">8:30-12 / 1:00-6:30</span>
+                        </div>
+                        <div class="hours-row">
+                            <span class="hours-day">Friday</span>
+                            <span class="hours-time">8:30-2:00</span>
+                        </div>
+                        <div class="hours-row">
+                            <span class="hours-day">Saturday</span>
+                            <span class="hours-time">8:00-11:00</span>
+                        </div>
+                        <div class="hours-row">
+                            <span class="hours-day">Sunday</span>
+                            <span class="hours-time">Closed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map -->
+            <div class="map-container">
+                <h3>Find Us</h3>
+                <iframe 
+                    class="map-embed"
+                    title="Map of Arizona Sun Chiropractic in Gilbert, AZ"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3336.3232452!2d-111.7805856!3d33.320233!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xeb0207e2ed6a97d1!2sArizona%20Sun%20Chiropractic%20%26%20Rehab%20AUTO%20Injury%20Clinic!5e0!3m2!1sen!2sus!4v1234567890"
+                    allowfullscreen=""
+                    loading="lazy">
+                </iframe>
+                <div class="directions">
+                    <p><strong>Directions:</strong> South side of Ray Road, 1 block west of Lindsay Rd. Located within Lin-Ray Professional Suites complex, 2nd building on the right.</p>
+                </div>
+                <p style="margin-top: 20px; text-align: center;">
+                    <a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic/@33.3232452,-111.7805856,16z/data=!4m5!3m4!1s0x0:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058" target="_blank" style="color: var(--deep-purple); font-weight: 600; text-decoration: underline;">
+                        Open in Google Maps →
+                    </a>
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Same Day Notice & CTA -->
+    <section class="same-day-notice">
+        <div class="container">
+            <h3>Need a Same-Day Appointment?</h3>
+            <p>If making a same day appointment, it is best to call. We'll do our best to accommodate you!</p>
+            <div class="cta-buttons">
+                <a href="tel:4802226059" class="btn-primary">(480) 222-6059</a>
+                <button onclick="openAppointmentModal()" class="btn-secondary">Request<br>Appointment</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Modal -->
+    <div id="appointmentModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Request an Appointment</h2>
+                <span class="close" onclick="closeAppointmentModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <iframe src="appointment.html" title="Request an Appointment"></iframe>
+            </div>
+        </div>
+    </div>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>If you are in need of a Gilbert, AZ chiropractor who offers personalized, thorough care in one convenient location, call Arizona Sun Chiropractic and Rehab to begin your recovery process.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/reviews">Patient Reviews</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                    <li><a href="https://www.linkedin.com/in/gilbertchiropractor/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="/auto">Car Accident & Whiplash</a></li>
+                    <li><a href="/work">Work Injuries</a></li>
+                    <li><a href="/techniques">Chiropractic Care</a></li>
+                    <li><a href="/therapy">Rehabilitation</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Service Areas</h3>
+                <ul>
+                    <li>Gilbert, AZ</li>
+                    <li>Chandler, AZ</li>
+                    <li>Mesa, AZ</li>
+                    <li>Tempe, AZ</li>
+                    <li>Queen Creek, AZ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Arizona Sun Chiropractic & Rehab | <a href="/privacy">Privacy Policy</a> · <a href="/sitemap">Site Map</a></p>
+        </div>
+    </footer>
+
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Send Us a Message</h2>
+                <span class="close" onclick="closeContactModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <iframe src="contactform.html" title="Contact Form"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        function openAppointmentModal() {
+            document.getElementById('appointmentModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeAppointmentModal() {
+            document.getElementById('appointmentModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        function openContactModal() {
+            document.getElementById('contactModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeContactModal() {
+            document.getElementById('contactModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside of it
+        window.onclick = function(event) {
+            const appointmentModal = document.getElementById('appointmentModal');
+            const contactModal = document.getElementById('contactModal');
+            
+            if (event.target == appointmentModal) {
+                closeAppointmentModal();
+            }
+            if (event.target == contactModal) {
+                closeContactModal();
+            }
+        }
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeAppointmentModal();
+                closeContactModal();
+            }
+        });
+    </script>
+</body>
+</html>

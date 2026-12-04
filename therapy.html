@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Physical medicine and rehabilitation in Gilbert, AZ. Neck and back strengthening, core stabilization, and home exercise instruction for auto and work injuries.">
+    <link rel="canonical" href="https://www.azsunchiro.com/therapy">
+    <title>Physical Medicine & Rehabilitation in Gilbert, AZ</title>
+    <link rel="icon" href="images/favicon/azsunchiro.ico" type="image/x-icon">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Merriweather:wght@400;700;900&family=Alex+Brush&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* Yellow header text */
+        .page-header h1 {
+            color: #eea741 !important;
+        }
+        
+        /* Off-white background override */
+        body, .services, .testimonials-section {
+            background: #FFFAEB !important;
+        }
+        
+        .therapy-intro {
+            padding: 80px 50px;
+            background: #F8F5ED;
+        }
+
+        .therapy-intro-grid {
+            display: grid;
+            grid-template-columns: 400px 1fr;
+            gap: 60px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .therapy-intro img { width: 100%; border-radius: 10px; }
+
+        .therapy-intro-text p {
+            font-size: 1.05rem;
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .therapy-section {
+            padding: 100px 50px;
+            background: #FDFCF8;
+        }
+
+        .therapy-list { max-width: 900px; margin: 0 auto; background: #F8F5ED; padding: 50px; border: 1px solid var(--light-gray); border-radius: 10px; }
+
+        .therapy-list h2 {
+            font-family: 'Merriweather', serif;
+            font-size: 2.5rem;
+            color: var(--deep-purple);
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .therapy-list ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .therapy-list li {
+            padding: 20px 0;
+            padding-left: 40px;
+            position: relative;
+            color: var(--text-light);
+            font-size: 1.15rem;
+            line-height: 1.7;
+            border-bottom: 1px solid #EDE8DC;
+        }
+
+        .therapy-list li:last-child {
+            border-bottom: none;
+        }
+
+        .therapy-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--golden-yellow);
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        @media (max-width: 968px) {
+            .therapy-intro-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .therapy-intro,
+            .therapy-section {
+                padding: 60px 30px;
+            }
+
+            .therapy-list {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["MedicalBusiness", "LocalBusiness"],
+      "name": "Arizona Sun Chiropractic & Rehab",
+      "additionalType": "https://en.wikipedia.org/wiki/Chiropractic",
+      "image": "https://www.azsunchiro.com/images/azsunchiro.png",
+      "@id": "https://www.azsunchiro.com",
+      "url": "https://www.azsunchiro.com",
+      "telephone": "480-222-6059",
+      "email": "drbrianwright@azsunchiro.com",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "633 E. Ray Road, Suite 110",
+        "addressLocality": "Gilbert",
+        "addressRegion": "AZ",
+        "postalCode": "85296",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 33.320233,
+        "longitude": -111.776058
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Wednesday", "Thursday"],
+          "opens": "08:30",
+          "closes": "18:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Tuesday",
+          "opens": "08:30",
+          "closes": "15:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Friday",
+          "opens": "08:30",
+          "closes": "16:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/gilbertchiropractor/"
+      ],
+      "areaServed": [
+        {"@type": "City", "name": "Gilbert"},
+        {"@type": "City", "name": "Chandler"},
+        {"@type": "City", "name": "Mesa"},
+        {"@type": "City", "name": "Tempe"},
+        {"@type": "City", "name": "Queen Creek"}
+      ]
+    }
+    </script>
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-X29X4YPZ3J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-X29X4YPZ3J');
+    </script>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <span><a href="/contact" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(480) 222-6059</a></span>
+                <span><a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Gilbert, AZ</a></span>
+            </div>
+            <div>
+                <a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" class="reviews-link"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>Leave Us A Review</a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <a href="/" class="logo" style="flex-direction: row; align-items: center; gap: 14px;">
+                <img src="/images/azsunlogo.png" alt="Arizona Sun Chiropractic Logo" width="70" height="70" style="height: 70px; width: 70px; display: block; flex-shrink: 0; object-fit: contain;">
+                <div style="display: flex; flex-direction: column; align-items: flex-start; line-height: 1;">
+                    <span class="main-line">Arizona <span class="highlight">Sun</span></span>
+                    <span class="sub-line">Chiropractic & Rehab</span>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li class="dropdown">
+                        <a href="#injuries">Injuries & Conditions ▾</a>
+                        <div class="dropdown-content">
+                            <a href="/auto">Auto Injuries</a>
+                            <a href="/work">Work Injuries</a>
+                            <a href="/whiplash">Whiplash</a>
+                            <a href="/neck-pain">Neck Pain</a>
+                            <a href="/back-pain">Back Pain</a>
+                            <a href="/headaches">Headaches & Migraines</a>
+                            <a href="/shoulder-pain">Shoulder Pain</a>
+                            <a href="/knee-pain">Knee Pain</a>
+                            <a href="/ankle-pain">Ankle Pain</a>
+                            <a href="/elbow-pain">Elbow Pain</a>
+                            <a href="/sciatica">Sciatica</a>
+                            <a href="/pregnancy">Pregnancy Care</a>
+                        </div>
+                    </li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+
+    <section class="page-header">
+        <h1>Physical Medicine Modalities and Therapeutic Procedures</h1>
+        <p>Comprehensive Rehabilitation Services</p>
+    </section>
+
+    <section class="therapy-intro">
+        <div class="therapy-intro-grid">
+            <div>
+                <img src="images/exercise_equipment.jpg" alt="Exercise Equipment">
+            </div>
+            <div class="therapy-intro-text">
+                <p>At Arizona Sun Chiropractic & Rehab, we offer comprehensive physical medicine modalities and therapeutic procedures designed to complement your chiropractic care and accelerate your recovery.</p>
+                <p>Our evidence-based rehabilitation protocols are tailored to your specific condition, whether you're recovering from an auto or work injury, or seeking to improve your overall physical health and function.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="therapy-section">
+        <div class="therapy-list">
+            <h2>Our Therapeutic Services</h2>
+            <ul>
+                <li>Neck & Back Stretching/Strengthening Protocols</li>
+                <li>Home Exercise Instruction Protocols</li>
+                <li>Core Stabilization Protocols</li>
+                <li>Auto & Work Injury Physical Medicine Modalities and Therapeutic Procedures</li>
+            </ul>
+        </div>
+    </section>
+
+    <div id="appointmentModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Request an Appointment</h2>
+                <span class="close" onclick="closeAppointmentModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <iframe src="appointment.html" title="Request an Appointment"></iframe>
+            </div>
+        </div>
+    </div>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>If you are in need of a Gilbert, AZ chiropractor who offers personalized, thorough care in one convenient location, call Arizona Sun Chiropractic and Rehab to begin your recovery process.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/reviews">Patient Reviews</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                    <li><a href="https://www.linkedin.com/in/gilbertchiropractor/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="/auto">Car Accident & Whiplash</a></li>
+                    <li><a href="/work">Work Injuries</a></li>
+                    <li><a href="/techniques">Chiropractic Care</a></li>
+                    <li><a href="/therapy">Rehabilitation</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Service Areas</h3>
+                <ul>
+                    <li>Gilbert, AZ</li>
+                    <li>Chandler, AZ</li>
+                    <li>Mesa, AZ</li>
+                    <li>Tempe, AZ</li>
+                    <li>Queen Creek, AZ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Arizona Sun Chiropractic & Rehab | <a href="/privacy">Privacy Policy</a> · <a href="/sitemap">Site Map</a></p>
+        </div>
+    </footer>
+
+
+    <script>
+        function openAppointmentModal() {
+            document.getElementById('appointmentModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeAppointmentModal() {
+            document.getElementById('appointmentModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('appointmentModal');
+            if (event.target == modal) {
+                closeAppointmentModal();
+            }
+        }
+
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeAppointmentModal();
+            }
+        });
+    </script>
+</body>
+</html>

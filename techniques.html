@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chiropractic techniques in Gilbert, AZ, including Drop Table, Diversified manipulation, and Activator Method. Dr. Wright adapts care to each patient.">
+    <link rel="canonical" href="https://www.azsunchiro.com/techniques">
+    <title>Chiropractic Techniques in Gilbert, AZ | Drop Table</title>
+    <link rel="icon" href="images/favicon/azsunchiro.ico" type="image/x-icon">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Merriweather:wght@400;700;900&family=Alex+Brush&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* Yellow header text */
+        .page-header h1 {
+            color: #eea741 !important;
+        }
+        
+        /* Off-white background override */
+        body, .services, .testimonials-section {
+            background: #FFFAEB !important;
+        }
+        
+        .techniques-intro {
+            padding: 80px 50px;
+            background: #F8F5ED;
+        }
+
+        .techniques-intro-grid {
+            display: grid;
+            grid-template-columns: 400px 1fr;
+            gap: 60px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .techniques-intro img { width: 100%; border-radius: 10px; }
+
+        .techniques-intro-text p {
+            font-size: 1.05rem;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        .techniques-section {
+            padding: 100px 50px;
+            background: #FDFCF8;
+        }
+
+        .technique-card { background: #F8F5ED; padding: 50px; border: 1px solid var(--light-gray); border-radius: 10px; margin-bottom: 50px; }
+
+        .technique-card h2 {
+            font-family: 'Merriweather', serif;
+            font-size: 2rem;
+            color: var(--deep-purple);
+            margin-bottom: 25px;
+        }
+
+        .technique-card p {
+            color: var(--text-light);
+            line-height: 1.9;
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+
+        .philosophy-box {
+            background: var(--deep-purple);
+            color: white;
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .philosophy-box h3 {
+            font-family: 'Merriweather', serif;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: var(--golden-yellow);
+        }
+
+        .philosophy-box p {
+            font-size: 1.2rem;
+            font-style: italic;
+            opacity: 0.95;
+        }
+
+        @media (max-width: 968px) {
+            .techniques-intro-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .techniques-intro,
+            .techniques-section {
+                padding: 60px 30px;
+            }
+
+            .technique-card {
+                padding: 30px 20px;
+            }
+        }
+
+        /* Technique Images */
+        .technique-images {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .technique-images img { width: 100%; border-radius: 8px; }
+
+        .technique-img-left {
+            transform: translateY(20px);
+        }
+
+        .technique-img-right {
+            transform: translateY(-20px);
+        }
+
+        .technique-images-stacked {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin: 25px 0;
+            max-width: 600px;
+        }
+
+        .technique-images-stacked img { width: 100%; border-radius: 8px; }
+
+        @media (max-width: 768px) {
+            .technique-images {
+                grid-template-columns: 1fr;
+            }
+            
+            .technique-img-left,
+            .technique-img-right {
+                transform: none;
+            }
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["MedicalBusiness", "LocalBusiness"],
+      "name": "Arizona Sun Chiropractic & Rehab",
+      "additionalType": "https://en.wikipedia.org/wiki/Chiropractic",
+      "image": "https://www.azsunchiro.com/images/azsunchiro.png",
+      "@id": "https://www.azsunchiro.com",
+      "url": "https://www.azsunchiro.com",
+      "telephone": "480-222-6059",
+      "email": "drbrianwright@azsunchiro.com",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "633 E. Ray Road, Suite 110",
+        "addressLocality": "Gilbert",
+        "addressRegion": "AZ",
+        "postalCode": "85296",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 33.320233,
+        "longitude": -111.776058
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Wednesday", "Thursday"],
+          "opens": "08:30",
+          "closes": "18:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Tuesday",
+          "opens": "08:30",
+          "closes": "15:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Friday",
+          "opens": "08:30",
+          "closes": "16:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/gilbertchiropractor/"
+      ],
+      "areaServed": [
+        {"@type": "City", "name": "Gilbert"},
+        {"@type": "City", "name": "Chandler"},
+        {"@type": "City", "name": "Mesa"},
+        {"@type": "City", "name": "Tempe"},
+        {"@type": "City", "name": "Queen Creek"}
+      ]
+    }
+    </script>
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-X29X4YPZ3J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-X29X4YPZ3J');
+    </script>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <span><a href="/contact" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(480) 222-6059</a></span>
+                <span><a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Gilbert, AZ</a></span>
+            </div>
+            <div>
+                <a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" class="reviews-link"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>Leave Us A Review</a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <a href="/" class="logo" style="flex-direction: row; align-items: center; gap: 14px;">
+                <img src="/images/azsunlogo.png" alt="Arizona Sun Chiropractic Logo" width="70" height="70" style="height: 70px; width: 70px; display: block; flex-shrink: 0; object-fit: contain;">
+                <div style="display: flex; flex-direction: column; align-items: flex-start; line-height: 1;">
+                    <span class="main-line">Arizona <span class="highlight">Sun</span></span>
+                    <span class="sub-line">Chiropractic & Rehab</span>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li class="dropdown">
+                        <a href="#injuries">Injuries & Conditions ▾</a>
+                        <div class="dropdown-content">
+                            <a href="/auto">Auto Injuries</a>
+                            <a href="/work">Work Injuries</a>
+                            <a href="/whiplash">Whiplash</a>
+                            <a href="/neck-pain">Neck Pain</a>
+                            <a href="/back-pain">Back Pain</a>
+                            <a href="/headaches">Headaches & Migraines</a>
+                            <a href="/shoulder-pain">Shoulder Pain</a>
+                            <a href="/knee-pain">Knee Pain</a>
+                            <a href="/ankle-pain">Ankle Pain</a>
+                            <a href="/elbow-pain">Elbow Pain</a>
+                            <a href="/sciatica">Sciatica</a>
+                            <a href="/pregnancy">Pregnancy Care</a>
+                        </div>
+                    </li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+
+    <section class="page-header">
+        <h1>Chiropractic Techniques</h1>
+        <p>Tailored Adjustments for Your Unique Needs</p>
+    </section>
+
+    <section class="techniques-section">
+        <div class="container" style="max-width: 1000px; margin: 0 auto;">
+            
+            <!-- Drop Table -->
+            <div class="technique-card">
+                <h2>Drop Table Spinal Adjusting</h2>
+                <p>The Doctor of Chiropractic will place you on a drop table lying with your face down. You will be required to wear shoes when the legs are checked to see if one is shorter than the other. This helps the Doctor to determine where the pain is coming from. Your Chiropractor will continue with the adjustment, guided by the movement of the drop piece.</p>
+                <p>The drop piece table will be set depending on your weight and fastened. Your Doctor will then place a contact hand/lever on the segment of the drop table. When a thrust is applied, this segment of the drop piece table drops gently which helps in removing the joint restriction, by transferring the force by which the table is dropping to your joint.</p>
+            </div>
+
+            <!-- Diversified -->
+            <div class="technique-card">
+                <h2>Diversified Spinal and Extremity Joint Manipulation</h2>
+                <div class="technique-images">
+                    <img src="images/techniques1.jpg" alt="Diversified Technique Adjustment" class="technique-img-left">
+                    <img src="images/techniques2.jpg" alt="Diversified Spinal Manipulation" class="technique-img-right">
+                </div>
+                <p>This technique is a high-velocity, low-amplitude thrust that is commonly used within the chiropractic profession. The Chiropractor will apply a short (low-amplitude), quick (high-velocity) thrust over a restricted joint, one at a time with the goal of restoring normal range of motion within the joint. The patient's body is positioned in specific ways to optimize the adjustment of the spine.</p>
+            </div>
+
+            <!-- Activator -->
+            <div class="technique-card">
+                <h2>Activator Spinal and Extremity Adjustments</h2>
+                <p>The Activator technique is a Chiropractic technique used by most chiropractors to relieve many types of acute/chronic back pain, neck pain, and headaches. The technique uses less force with the use of a small hand held spring loaded device that delivers a gentle impulse force targeted areas of the spine to increase range of motion and decreasing joint pain. The allows for an alternative to the traditional forms of manipulation for those patients that are not able to tolerate the high velocity low amplitude adjustment.</p>
+                <div class="technique-images-stacked">
+                    <img src="images/activator1.jpg" alt="Activator Adjustment Tool" class="technique-img-top">
+                    <img src="images/activator2.jpg" alt="Activator Technique Application" class="technique-img-bottom">
+                </div>
+                <p>Next to the Chiropractic Diversified technique, the activator is thought to be the second most common technique used by Chiropractors.</p>
+            </div>
+
+            <!-- Philosophy -->
+            <div class="philosophy-box">
+                <h3>Dr. Wright's Philosophy</h3>
+                <p>"Adapt the adjustment to the patient, versus the patient to the adjustment."</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="appointmentModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Request an Appointment</h2>
+                <span class="close" onclick="closeAppointmentModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <iframe src="appointment.html" title="Request an Appointment"></iframe>
+            </div>
+        </div>
+    </div>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>If you are in need of a Gilbert, AZ chiropractor who offers personalized, thorough care in one convenient location, call Arizona Sun Chiropractic and Rehab to begin your recovery process.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/reviews">Patient Reviews</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                    <li><a href="https://www.linkedin.com/in/gilbertchiropractor/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="/auto">Car Accident & Whiplash</a></li>
+                    <li><a href="/work">Work Injuries</a></li>
+                    <li><a href="/techniques">Chiropractic Care</a></li>
+                    <li><a href="/therapy">Rehabilitation</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Service Areas</h3>
+                <ul>
+                    <li>Gilbert, AZ</li>
+                    <li>Chandler, AZ</li>
+                    <li>Mesa, AZ</li>
+                    <li>Tempe, AZ</li>
+                    <li>Queen Creek, AZ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Arizona Sun Chiropractic & Rehab | <a href="/privacy">Privacy Policy</a> · <a href="/sitemap">Site Map</a></p>
+        </div>
+    </footer>
+
+
+    <script>
+        function openAppointmentModal() {
+            document.getElementById('appointmentModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeAppointmentModal() {
+            document.getElementById('appointmentModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('appointmentModal');
+            if (event.target == modal) {
+                closeAppointmentModal();
+            }
+        }
+
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeAppointmentModal();
+            }
+        });
+    </script>
+</body>
+</html>

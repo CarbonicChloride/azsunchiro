@@ -1,0 +1,27 @@
+# robots.txt for azsunchiro.com
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: python
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+User-agent: *
+Allow: /
+Disallow: /docs/
+Disallow: /admin/
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+Disallow: /cgi-bin/
+Disallow: /*.json$
+
+Sitemap: https://www.azsunchiro.com/sitemap.xml

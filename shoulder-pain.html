@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shoulder pain treatment in Gilbert, AZ with same-day appointments. Dr. Wright has over 20 years of experience treating rotator cuff and shoulder injuries.">
+    <link rel="canonical" href="https://www.azsunchiro.com/shoulder-pain">
+    <title>Shoulder Pain Treatment in Gilbert, AZ | Arizona Sun</title>
+    <link rel="icon" href="images/favicon/azsunchiro.ico" type="image/x-icon">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Merriweather:wght@400;700;900&family=Alex+Brush&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .page-header h1 { color: #eea741 !important; }
+/* ── Image helpers (no design change, just sizing) ── */
+        .img-full  { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 10px; }
+        .img-round { width: 100%; object-fit: cover; display: block; border-radius: 10px; }
+
+        /* placeholder colour while real photos load */
+        .img-placeholder { background: #e8dde6; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #9a7090; font-size: 0.85rem; font-family: 'Poppins', sans-serif; text-align: center; padding: 10px; }
+
+        /* hero image beside intro text */
+        .hero-img-wrap { border-radius: 10px; overflow: hidden; height: 100%; min-height: 340px; }
+
+        /* condition cards */
+        .condition-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 40px; }
+        .condition-card { background: #fff; border: 1px solid var(--light-gray); border-radius: 12px; overflow: hidden; }
+        .condition-card-img { height: 160px; overflow: hidden; }
+        .condition-card-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .condition-card-body { padding: 20px 22px 24px; }
+        .condition-card-body h3 { font-family: 'Merriweather', serif; font-size: 1.1rem; color: #512449; margin-bottom: 8px; }
+        .condition-card-body p { font-size: 0.95rem; color: #666; line-height: 1.7; }
+
+        /* process steps with image */
+        .process-row { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-bottom: 70px; }
+        .process-row.reverse { direction: rtl; }
+        .process-row.reverse > * { direction: ltr; }
+        .process-img { border-radius: 10px; overflow: hidden; height: 300px; }
+        .process-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        .process-text h3 { font-family: 'Merriweather', serif; font-size: 1.6rem; color: #512449; margin-bottom: 16px; }
+        .process-text p { color: #666; line-height: 1.8; font-size: 1.02rem; margin-bottom: 14px; }
+        .process-text ul { list-style: none; padding: 0; }
+        .process-text ul li { padding: 8px 0 8px 28px; position: relative; color: #666; font-size: 1rem; }
+        .process-text ul li span { position: absolute; left: 0; color: #eea741; font-weight: bold; }
+
+        /* stat strip */
+        .stat-strip { background: #512449; padding: 50px; display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; text-align: center; }
+        .stat-strip .stat-num { font-family: 'Merriweather', serif; font-size: 2.8rem; font-weight: 900; color: #eea741; display: block; }
+        .stat-strip .stat-label { color: rgba(255,255,255,0.85); font-size: 0.95rem; margin-top: 6px; display: block; }
+
+        /* testimonial band */
+        .testimonial-band { background: #F8F5ED; padding: 70px 50px; }
+        .testimonial-band h2 { font-family: 'Merriweather', serif; font-size: 2rem; color: #512449; text-align: center; margin-bottom: 40px; }
+        .testimonial-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; max-width: 1100px; margin: 0 auto; }
+        .testimonial-card { background: white; border: 1px solid var(--light-gray); border-radius: 12px; padding: 28px 28px 24px; }
+        .stars { color: #eea741; font-size: 1.1rem; margin-bottom: 12px; }
+        .testimonial-card p { color: #555; font-size: 0.97rem; line-height: 1.75; font-style: italic; margin-bottom: 16px; }
+        .testimonial-card .reviewer { font-weight: 600; color: #512449; font-size: 0.9rem; }
+
+        /* final CTA banner */
+        .cta-banner { background: linear-gradient(135deg, #512449 0%, #3d1a37 100%); padding: 80px 50px; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; max-width: 100%; }
+        .cta-banner-text h2 { font-family: 'Merriweather', serif; font-size: 2.2rem; color: #eea741; margin-bottom: 18px; }
+        .cta-banner-text p { color: rgba(255,255,255,0.88); font-size: 1.05rem; line-height: 1.8; margin-bottom: 24px; }
+        .cta-banner-img { border-radius: 12px; overflow: hidden; height: 320px; }
+        .cta-banner-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+        @media (max-width: 900px) {
+            .condition-grid { grid-template-columns: 1fr 1fr; }
+            .process-row, .process-row.reverse { grid-template-columns: 1fr; direction: ltr; }
+            .stat-strip { grid-template-columns: 1fr 1fr; }
+            .testimonial-grid { grid-template-columns: 1fr; }
+            .cta-banner { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 600px) {
+            .condition-grid { grid-template-columns: 1fr; }
+            .stat-strip { grid-template-columns: 1fr 1fr; padding: 30px 20px; }
+        }
+    </style>
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-X29X4YPZ3J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-X29X4YPZ3J');
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://www.azsunchiro.com/shoulder-pain#webpage",
+      "url": "https://www.azsunchiro.com/shoulder-pain",
+      "name": "Shoulder Pain Treatment in Gilbert, AZ | Arizona Sun",
+      "description": "Shoulder pain treatment in Gilbert, AZ with same-day appointments. Dr. Wright has over 20 years of experience treating rotator cuff and shoulder injuries.",
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Shoulder Pain",
+        "signOrSymptom": "Shoulder pain",
+        "possibleTreatment": {
+          "@type": "MedicalTherapy",
+          "name": "Chiropractic care"
+        }
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://www.azsunchiro.com/#website"
+      },
+      "publisher": {
+        "@type": "MedicalClinic",
+        "name": "Arizona Sun Chiropractic & Rehab",
+        "url": "https://www.azsunchiro.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.azsunchiro.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Shoulder Pain",
+          "item": "https://www.azsunchiro.com/shoulder-pain"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <span><a href="/contact" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(480) 222-6059</a></span>
+                <span><a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Gilbert, AZ</a></span>
+            </div>
+            <div>
+                <a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" class="reviews-link"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>Leave Us A Review</a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <a href="/" class="logo" style="flex-direction: row; align-items: center; gap: 14px;">
+                <img src="/images/azsunlogo.png" alt="Arizona Sun Chiropractic Logo" width="70" height="70" style="height: 70px; width: 70px; display: block; flex-shrink: 0; object-fit: contain;">
+                <div style="display: flex; flex-direction: column; align-items: flex-start; line-height: 1;">
+                    <span class="main-line">Arizona <span class="highlight">Sun</span></span>
+                    <span class="sub-line">Chiropractic & Rehab</span>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li class="dropdown">
+                        <a href="#injuries">Injuries & Conditions ▾</a>
+                        <div class="dropdown-content">
+                            <a href="/auto">Auto Injuries</a>
+                            <a href="/work">Work Injuries</a>
+                            <a href="/whiplash">Whiplash</a>
+                            <a href="/neck-pain">Neck Pain</a>
+                            <a href="/back-pain">Back Pain</a>
+                            <a href="/headaches">Headaches & Migraines</a>
+                            <a href="/shoulder-pain">Shoulder Pain</a>
+                            <a href="/knee-pain">Knee Pain</a>
+                            <a href="/ankle-pain">Ankle Pain</a>
+                            <a href="/elbow-pain">Elbow Pain</a>
+                            <a href="/sciatica">Sciatica</a>
+                            <a href="/pregnancy">Pregnancy Care</a>
+                        </div>
+                    </li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+
+    <section class="page-header">
+        <h1>Shoulder Pain Treatment in Gilbert, AZ</h1>
+        <p>Rotator cuff &amp; shoulder injury relief — same-day appointments available</p>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════
+        SECTION 1 — INTRO + HERO IMAGE + BOOKING CARD
+    ════════════════════════════════════════════════ -->
+    <section style="padding: 80px 50px; background: #F8F5ED;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <div class="stack-md" style="display: grid; grid-template-columns: 2fr 1fr; gap: 60px; align-items: start;">
+
+                <div>
+                    <p style="font-size: 1.05rem; color: #666666; line-height: 1.8; margin-bottom: 20px;">Shoulder pain is one of the most limiting injuries a person can experience — it affects everything from reaching for a glass to sleeping comfortably at night. Dr. Brian Wright has over 20 years of experience diagnosing and treating shoulder pain in Gilbert, AZ, helping hundreds of patients recover from rotator cuff tears, frozen shoulder, bursitis, tendonitis, and post-accident injuries.</p>
+                    <p style="font-size: 1.05rem; color: #666666; line-height: 1.8; margin-bottom: 30px;">Unlike pain management approaches that only mask symptoms, chiropractic care targets the root cause of your shoulder pain — restoring proper joint mechanics, reducing inflammation, and rebuilding strength so your recovery lasts.</p>
+
+                    <!-- Hero image — patient receiving shoulder treatment -->
+                    <div class="hero-img-wrap" style="margin-bottom: 36px;">
+                        <img
+                            src="images/shoulder-treatment-front-hero.jpg"
+                            alt="Dr. Wright performing shoulder chiropractic treatment on a patient in Gilbert AZ"
+                            class="img-full"
+                            style="min-height: 320px;"
+                            onerror="this.parentElement.innerHTML='<div class=\'img-placeholder\' style=\'min-height:320px\'>📷 PHOTO: Dr. Wright treating a patient\'s shoulder<br><small>File: images/shoulder-treatment-hero.jpg</small></div>'"
+                        >
+                    </div>
+
+                    <h2 style="font-family: 'Merriweather', serif; font-size: 1.6rem; color: #512449; margin: 0 0 20px;">Why Choose Arizona Sun Chiropractic?</h2>
+                    <ul style="list-style: none; padding-left: 0;">
+                        <li style="padding: 12px 0 12px 30px; position: relative; color: #666666; font-size: 1.05rem;"><span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">✓</span>Same-day appointments available</li>
+                        <li style="padding: 12px 0 12px 30px; position: relative; color: #666666; font-size: 1.05rem;"><span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">✓</span>Personalized treatment plans — no cookie-cutter care</li>
+                        <li style="padding: 12px 0 12px 30px; position: relative; color: #666666; font-size: 1.05rem;"><span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">✓</span>Accepts most major insurance plans</li>
+                        <li style="padding: 12px 0 12px 30px; position: relative; color: #666666; font-size: 1.05rem;"><span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">✓</span>Full rehabilitation programs, not just adjustments</li>
+                        <li style="padding: 12px 0 12px 30px; position: relative; color: #666666; font-size: 1.05rem;"><span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">✓</span>Over 20 years serving Gilbert &amp; the East Valley</li>
+                    </ul>
+                </div>
+
+                <!-- Booking sidebar -->
+                <div style="position: sticky; top: 20px;">
+                    <div style="background: #512449; padding: 35px; border-radius: 10px; text-align: center; color: white; margin-bottom: 24px;">
+                        <p style="font-family: 'Merriweather', serif; font-weight: 700; font-size: 1.8rem; margin-bottom: 15px; color: #eea741;">Schedule Today</p>
+                        <p style="margin-bottom: 25px; opacity: 0.95;">Same-day appointments available for shoulder pain relief.</p>
+                        <a href="tel:4802226059" style="background: #eea741; color: #512449; display: inline-block; padding: 18px 40px; border-radius: 5px; text-decoration: none; font-weight: 700; font-size: 1.3rem; margin-bottom: 15px;">(480) 222-6059</a>
+                        <p style="font-size: 0.9rem; opacity: 0.8;">Or</p>
+                        <a href="/newpatient" style="display: inline-block; color: #eea741; text-decoration: underline; margin-top: 10px;">New Patient Forms →</a>
+                    </div>
+
+                    <!-- Dr. Wright headshot card -->
+                    <div style="border: 1px solid var(--light-gray); background: white; border-radius: 10px; overflow: hidden;">
+                        <img src="images/dr-wright-headshot.jpg" alt="Dr. Brian Wright DC" style="width:100%; height:220px; object-fit:cover; display:block;">
+                        <div style="padding: 20px 22px;">
+                            <p style="font-family: 'Merriweather', serif; font-size: 1.05rem; color: #512449; font-weight: 700; margin-bottom: 4px;">Dr. Brian Wright, DC</p>
+                            <p style="font-size: 0.9rem; color: #6b6b6b; margin-bottom: 10px;">20+ Years Experience &bull; Gilbert, AZ</p>
+                            <a href="/about" style="font-size: 0.9rem; color: #eea741; font-weight: 600; text-decoration: none;">Meet Dr. Wright →</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════
+        SECTION 2 — CONDITIONS WE TREAT
+    ════════════════════════════════════════ -->
+    <section style="padding: 80px 50px; background: #FDFCF8;">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h2 style="font-family: 'Merriweather', serif; font-size: 2.4rem; color: #512449; text-align: center; margin-bottom: 16px;">Shoulder Conditions We Treat</h2>
+            <p style="text-align: center; color: #6b6b6b; font-size: 1.05rem; max-width: 600px; margin: 0 auto 10px;">From acute injuries to chronic pain, Dr. Wright has experience treating the full spectrum of shoulder conditions.</p>
+
+            <div class="condition-grid">
+
+                <div class="condition-card">
+                    <div class="condition-card-img">
+                        <img
+                            src="images/shoulder-rotator-cuff.jpg"
+                            alt="Rotator cuff injury illustration"
+                            onerror="this.parentElement.innerHTML='<div class=\'img-placeholder\' style=\'height:160px\'>📷 Rotator cuff anatomy diagram or shoulder X-ray<br><small>images/shoulder-rotator-cuff.jpg</small></div>'"
+                        >
+                    </div>
+                    <div class="condition-card-body">
+                        <h3>Rotator Cuff Injuries</h3>
+                        <p>Tears, strains, and impingement of the four muscles and tendons stabilizing your shoulder joint. Common in athletes, manual workers, and auto accident victims.</p>
+                    </div>
+                </div>
+
+                <div class="condition-card">
+                    <div class="condition-card-img">
+                        <img
+                            src="images/shoulder-frozen.jpg"
+                            alt="Frozen shoulder pain"
+                            onerror="this.parentElement.innerHTML='<div class=\'img-placeholder\' style=\'height:160px\'>📷 Patient with limited shoulder range of motion<br><small>images/shoulder-frozen.jpg</small></div>'"
+                        >
+                    </div>
+                    <div class="condition-card-body">
+                        <h3>Frozen Shoulder (Adhesive Capsulitis)</h3>
+                        <p>Progressive stiffness and pain that can severely restrict movement. Chiropractic mobilization and targeted therapy can dramatically speed recovery.</p>
+                    </div>
+                </div>
+
+                <div class="condition-card">
+                    <div class="condition-card-img">
+                        <img
+                            src="images/shoulder-bursitis.jpg"
+                            alt="Shoulder bursitis"
+                            onerror="this.parentElement.innerHTML='<div class=\'img-placeholder\' style=\'height:160px\'>📷 Shoulder bursitis anatomy or inflamed joint<br><small>images/shoulder-bursitis.jpg</small></div>'"
+                        >
+                    </div>
+                    <div class="condition-card-body">
+                        <h3>Bursitis &amp; Tendonitis</h3>
+                        <p>Inflammation of the bursa sac or tendons, often caused by repetitive motion or acute injury. Responds well to soft tissue therapy and ultrasound treatment.</p>
+                    </div>
+                </div>
+
+                <div class="condition-card">
+                    <div class="condition-card-img">
+                        <img
+                            src="images/shoulder-auto-injury.jpg"
+                            alt="Shoulder injury from auto accident"
+                            onerror="this.parentElement.innerHTML='<div class=\'img-placeholder\' style=\'height:160px\'>📷 Person holding injured shoulder after accident<br><small>images/shoulder-auto-injury.jpg</small></div>'"
+                        >
+                    </div>
+                    <div class="condition-card-body">
+                        <h3>Auto Accident Shoulder Injuries</h3>
+                        <p>Seatbelt injuries, impact trauma, and shoulder dislocations from car accidents. We work with personal injury attorneys and accept liens.</p>
+                    </div>
+                </div>
+
+                <div class="condition-card">
+                    <div class="condition-card-img">
+                        <img
+                            src="images/shoulder-sports.jpg"
+                            alt="Sports shoulder injury"
+                            onerror="this.parentElement.innerHTML='<div class=\'img-placeholder\' style=\'height:160px\'>📷 Athlete with shoulder injury or sports rehab<br><small>images/shoulder-sports.jpg</small></div>'"
+                        >
+                    </div>
+                    <div class="condition-card-body">
+                        <h3>Sports &amp; Overuse Injuries</h3>
+                        <p>Pitcher's shoulder, swimmer's shoulder, labral tears, and AC joint separations. We get athletes back in the game with sport-specific rehab protocols.</p>
+                    </div>
+                </div>
+
+                <div class="condition-card">
+                    <div class="condition-card-img">
+                        <img
+                            src="images/shoulder-work-injury.jpg"
+                            alt="Work-related shoulder injury"
+                            onerror="this.parentElement.innerHTML='<div class=\'img-placeholder\' style=\'height:160px\'>📷 Worker with shoulder strain or work injury context<br><small>images/shoulder-work-injury.jpg</small></div>'"
+                        >
+                    </div>
+                    <div class="condition-card-body">
+                        <h3>Work-Related Shoulder Injuries</h3>
+                        <p>Lifting injuries, repetitive strain, and workplace accidents. We provide the documentation required for workers' compensation claims.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════
+        SECTION 3 — STAT STRIP
+    ════════════════════════════════════ -->
+    <div class="stat-strip">
+        <div>
+            <span class="stat-num">20+</span>
+            <span class="stat-label">Years Treating Shoulder Pain</span>
+        </div>
+        <div>
+            <span class="stat-num">1,000+</span>
+            <span class="stat-label">Patients Treated in Gilbert</span>
+        </div>
+        <div>
+            <span class="stat-num">Same Day</span>
+            <span class="stat-label">Appointments Available</span>
+        </div>
+        <div>
+            <span class="stat-num">5★</span>
+            <span class="stat-label">Google Rated Practice</span>
+        </div>
+    </div>
+
+
+    <!-- ════════════════════════════════════════
+        SECTION 4 — TREATMENT APPROACH (with images)
+    ═════════════════════════════════════════ -->
+    <section style="padding: 90px 50px; background: #F8F5ED;">
+        <div style="max-width: 1100px; margin: 0 auto;">
+            <h2 style="font-family: 'Merriweather', serif; font-size: 2.4rem; color: #512449; text-align: center; margin-bottom: 16px;">Our Treatment Approach</h2>
+            <p style="text-align: center; color: #6b6b6b; font-size: 1.05rem; max-width: 620px; margin: 0 auto 70px;">Every treatment plan is built around your specific injury, lifestyle, and goals — not a one-size-fits-all protocol.</p>
+
+            <!-- Row 1: Chiropractic Adjustments -->
+            <div class="process-row">
+                <div class="process-img">
+                    <img
+                        src="images/treatment-chiro-adjustment.jpg"
+                        alt="Chiropractic shoulder adjustment at Arizona Sun Chiropractic"
+                        onerror="this.parentElement.innerHTML='<div class=\'img-placeholder\' style=\'height:300px\'>📷 PHOTO: Chiropractor performing a shoulder or upper body adjustment<br><small>images/treatment-chiro-adjustment.jpg</small></div>'"
+                    >
+                </div>
+                <div class="process-text">
+                    <h3>Chiropractic Adjustments</h3>
+                    <p>Shoulder pain often originates in the cervical spine or thoracic spine, not just the shoulder joint itself. Dr. Wright evaluates your entire upper body mechanics to identify the true source of your pain.</p>
+                    <p>Gentle, precise adjustments restore proper joint alignment, relieve nerve pressure, and allow your body to begin healing naturally — without medication or surgery.</p>
+                    <ul>
+                        <li><span>✓</span> Shoulder joint manipulation</li>
+                        <li><span>✓</span> Cervical spine adjustments</li>
+                        <li><span>✓</span> Thoracic spine mobilization</li>
+                        <li><span>✓</span> AC joint &amp; clavicle work</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Row 2: Soft Tissue & Modalities (reversed) -->
+            <div class="process-row reverse">
+                <div class="process-img">
+                    <img
+                        src="images/treatment-soft-tissue.jpg"
+                        alt="Soft tissue massage therapy for shoulder pain"
+                        onerror="this.parentElement.innerHTML='<div class=\'img-placeholder\' style=\'height:300px\'>📷 PHOTO: Therapist performing soft tissue or massage work on patient\'s shoulder/neck<br><small>images/treatment-soft-tissue.jpg</small></div>'"
+                    >
+                </div>
+                <div class="process-text">
+                    <h3>Therapeutic Modalities</h3>
+                    <p>In addition to adjustments, we use a range of evidence-based therapies to reduce inflammation, relax muscle tension, and accelerate tissue repair.</p>
+                    <ul>
+                        <li><span>✓</span> Therapeutic ultrasound</li>
+                        <li><span>✓</span> Electrical muscle stimulation (EMS)</li>
+                        <li><span>✓</span> Moist heat &amp; cold therapy</li>
+                        <li><span>✓</span> Trigger point therapy</li>
+                        <li><span>✓</span> Myofascial release</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Row 3: Rehabilitation -->
+            <div class="process-row" style="margin-bottom: 0;">
+                <div class="process-img">
+                    <img
+                        src="images/treatment-rehab.jpg"
+                        alt="Shoulder rehabilitation exercises at Arizona Sun Chiropractic"
+                        onerror="this.parentElement.innerHTML='<div class=\'img-placeholder\' style=\'height:300px\'>📷 PHOTO: Patient performing guided shoulder rehab exercises with resistance band or weights<br><small>images/treatment-rehab.jpg</small></div>'"
+                    >
+                </div>
+                <div class="process-text">
+                    <h3>Rehabilitation &amp; Strengthening</h3>
+                    <p>Pain relief is only half the job. Without restoring strength and stability to the shoulder, re-injury is likely. Our rehabilitation programs rebuild the rotator cuff and supporting muscles so you stay pain-free long after treatment ends.</p>
+                    <ul>
+                        <li><span>✓</span> Rotator cuff strengthening</li>
+                        <li><span>✓</span> Range-of-motion restoration</li>
+                        <li><span>✓</span> Posture &amp; scapular stability training</li>
+                        <li><span>✓</span> Home exercise programs</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════
+        SECTION 5 — TESTIMONIALS
+    ═════════════════════════════════════ -->
+    <div class="testimonial-band">
+        <h2>What Our Patients Say</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"I hurt my neck last week, rotated one of my C1 or C2 vertebrae and my nerves in the left side of my neck were pinched. I had intense pain, couldn't move my neck to the left. It was a Saturday and a ton of places were closed. Thankfully, Dr. Wright's office was open and he got us in right away. He was very gentle and was still able to adjust my neck and mid back. I felt at least 15–20% relief immediately. After the next adjustment, I felt back to normal. I feel great! Thank you, Dr. Wright!"</p>
+                <span class="reviewer">— Lyuba Vyskribova</span>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"I was referred to Dr. Wright by a friend after complaining of chronic neck pain. I had never been to a chiropractor and was a bit apprehensive. This was one of the best decisions of my life — I never realized I had learned to live with chronic pain. If you are suffering daily and your quality of life is affected, I encourage you to make an appointment. You won't regret your decision. Amazing and professional."</p>
+                <span class="reviewer">— Renee Morrow</span>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Can't be more happier with the treatment provided by Dr. Brian Wright! I have been getting chiropractic care for many years and I've never received a treatment like Dr. Brian provides. The adjustment starts with massage therapy to loosen the sore tissue, then he adjusted in every angle including legs, arms, back and neck. The cost was also very fair and reasonable. I will definitely visit this clinic again — highly recommend!"</p>
+                <span class="reviewer">— Elder Cohen</span>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ════════════════════════════════════
+        SECTION 6 — FINAL CTA WITH IMAGE
+    ═════════════════════════════════════ -->
+    <div class="cta-banner">
+        <div class="cta-banner-text">
+            <h2>Ready to Get Your Life Back?</h2>
+            <p>Don't let shoulder pain keep you from doing the things you love. Dr. Wright's office is right here in Gilbert — same-day appointments are available and we accept most major insurance plans.</p>
+            <p>Call us now or fill out new patient forms online to get started today.</p>
+            <a href="tel:4802226059" style="background: #eea741; color: #512449; display: inline-block; padding: 18px 44px; border-radius: 5px; text-decoration: none; font-weight: 700; font-size: 1.25rem; margin-right: 16px; margin-bottom: 12px;">(480) 222-6059</a>
+            <a href="/newpatient" style="display: inline-block; color: rgba(255,255,255,0.85); text-decoration: underline; font-size: 1rem; vertical-align: middle;">New Patient Forms →</a>
+        </div>
+        <div class="cta-banner-img">
+            <img
+                src="images/office-exterior-or-team.jpg"
+                alt="Arizona Sun Chiropractic office in Gilbert AZ"
+                onerror="this.parentElement.innerHTML='<div class=\'img-placeholder\' style=\'height:320px; background:#3d1a37; color:#9a7090\'>📷 PHOTO: Office exterior, reception area, or Dr. Wright with a patient<br><small>images/office-exterior-or-team.jpg</small></div>'"
+            >
+        </div>
+    </div>
+
+    
+    <section class="related-conditions" style="padding: 60px 50px; background:#fff; border-top:1px solid #E8E3D5;">
+        <div style="max-width:1200px;margin:0 auto;">
+            <h2 style="font-family:'Merriweather',serif;font-size:1.9rem;color:#512449;margin-bottom:14px;">Related Conditions We Treat</h2>
+            <p style="color:#666;line-height:1.8;max-width:760px;margin-bottom:20px;">Explore other injuries and conditions our Gilbert, AZ chiropractor treats, or <a href="/contact" style="color:#512449;font-weight:600;">contact us</a> to schedule a same-day appointment.</p>
+            <div><a href="/neck-pain" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Neck Pain</a><a href="/whiplash" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Whiplash</a><a href="/work" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Work Injuries</a></div>
+        </div>
+    </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>If you are in need of a Gilbert, AZ chiropractor who offers personalized, thorough care in one convenient location, call Arizona Sun Chiropractic and Rehab to begin your recovery process.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/reviews">Patient Reviews</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                    <li><a href="https://www.linkedin.com/in/gilbertchiropractor/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="/auto">Car Accident & Whiplash</a></li>
+                    <li><a href="/work">Work Injuries</a></li>
+                    <li><a href="/techniques">Chiropractic Care</a></li>
+                    <li><a href="/therapy">Rehabilitation</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Service Areas</h3>
+                <ul>
+                    <li>Gilbert, AZ</li>
+                    <li>Chandler, AZ</li>
+                    <li>Mesa, AZ</li>
+                    <li>Tempe, AZ</li>
+                    <li>Queen Creek, AZ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Arizona Sun Chiropractic & Rehab | <a href="/privacy">Privacy Policy</a> · <a href="/sitemap">Site Map</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

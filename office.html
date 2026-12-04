@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visit the Arizona Sun Chiropractic office in Gilbert, AZ. Serving car accident injuries, neck and back pain, and rehab since 2002. 633 E Ray Road, Suite 110.">
+    <link rel="canonical" href="https://www.azsunchiro.com/office">
+    <title>Our Gilbert, AZ Chiropractic Office | Arizona Sun</title>
+    <link rel="icon" href="images/favicon/azsunchiro.ico" type="image/x-icon">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Merriweather:wght@700;900&family=Alex+Brush&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .page-header h1 { color: #eea741 !important; }
+        body, .services, .testimonials-section { background: #FFFAEB !important; }
+
+        .office-intro { padding: 100px 50px; background: white; }
+        .office-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; margin-bottom: 80px; }
+        .office-text h2 { font-family: 'Merriweather', serif; font-size: 2.5rem; color: var(--deep-purple); margin-bottom: 25px; }
+        .office-text p { color: var(--text-light); line-height: 1.9; font-size: 1.1rem; margin-bottom: 20px; }
+        .office-image { border-radius: 10px; overflow: hidden; }
+        .office-image img { width: 100%; height: auto; display: block; }
+
+        .office-features { padding: 100px 50px; background: var(--light-gray); }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto; }
+        .feature-card { background: white; padding: 35px 30px; border: 1px solid var(--light-gray); border-radius: 10px; text-align: center; transition: border-color 0.3s ease; }
+        .feature-card:hover { border-color: var(--golden-yellow); }
+        .feature-icon { width: 60px; height: 60px; margin: 0 auto 20px; color: var(--golden-yellow); }
+        .feature-card h3 { font-family: 'Merriweather', serif; color: var(--deep-purple); font-size: 1.5rem; margin-bottom: 15px; }
+        .feature-card p { color: var(--text-light); line-height: 1.7; }
+
+        .office-gallery { padding: 100px 50px; background: white; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; max-width: 1200px; margin: 0 auto; }
+        .gallery-item { border-radius: 10px; overflow: hidden; transition: transform 0.3s ease; }
+        .gallery-item:hover { transform: scale(1.03); }
+        .gallery-item img { width: 100%; height: 250px; object-fit: cover; object-position: center 30%; display: block; }
+
+        .cta-section { padding: 80px 50px; background: #512449; text-align: center; }
+        .cta-section .container { max-width: 900px; margin: 0 auto; }
+        .cta-section h2 { font-family: 'Merriweather', serif; font-size: 2.5rem; color: #FFFFFF; margin-bottom: 20px; line-height: 1.3; }
+        .cta-section p { font-size: 1.15rem; color: #FFFFFF; margin-bottom: 35px; line-height: 1.6; }
+        .cta-buttons { display: flex; gap: 20px; justify-content: center; align-items: center; flex-wrap: wrap; }
+        .cta-section .btn-primary { background: #eea741; color: #512449; }
+        .cta-section .btn-secondary { background: transparent; color: #FFFFFF; border: 2px solid #FFFFFF; }
+        .cta-section .btn-secondary:hover { background: #FFFFFF; color: #512449; }
+
+        @media (max-width: 768px) {
+            .office-grid { grid-template-columns: 1fr; }
+            .office-intro, .office-features, .office-gallery, .cta-section { padding: 60px 30px; }
+            .cta-buttons { flex-direction: column; align-items: center; }
+            .btn-primary, .btn-secondary { width: 100%; max-width: 300px; }
+            .cta-section h2 { font-size: 2rem; }
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["MedicalBusiness", "LocalBusiness"],
+      "name": "Arizona Sun Chiropractic & Rehab",
+      "additionalType": "https://en.wikipedia.org/wiki/Chiropractic",
+      "image": "https://www.azsunchiro.com/images/azsunchiro.png",
+      "@id": "https://www.azsunchiro.com",
+      "url": "https://www.azsunchiro.com",
+      "telephone": "480-222-6059",
+      "email": "drbrianwright@azsunchiro.com",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "633 E. Ray Road, Suite 110",
+        "addressLocality": "Gilbert",
+        "addressRegion": "AZ",
+        "postalCode": "85296",
+        "addressCountry": "US"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 33.320233, "longitude": -111.776058 },
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Wednesday","Thursday"], "opens": "08:30", "closes": "18:30" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "08:30", "closes": "15:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:30", "closes": "16:00" }
+      ],
+      "sameAs": ["https://www.linkedin.com/in/gilbertchiropractor/"],
+      "areaServed": [
+        {"@type": "City", "name": "Gilbert"}, {"@type": "City", "name": "Chandler"},
+        {"@type": "City", "name": "Mesa"}, {"@type": "City", "name": "Tempe"},
+        {"@type": "City", "name": "Queen Creek"}
+      ]
+    }
+    </script>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-X29X4YPZ3J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-X29X4YPZ3J');
+    </script>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <span><a href="/contact" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(480) 222-6059</a></span>
+                <span><a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Gilbert, AZ</a></span>
+            </div>
+            <div>
+                <a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" class="reviews-link"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>Leave Us A Review</a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <a href="/" class="logo" style="flex-direction: row; align-items: center; gap: 14px;">
+                <img src="/images/azsunlogo.png" alt="Arizona Sun Chiropractic Logo" width="70" height="70" style="height: 70px; width: 70px; display: block; flex-shrink: 0; object-fit: contain;">
+                <div style="display: flex; flex-direction: column; align-items: flex-start; line-height: 1;">
+                    <span class="main-line">Arizona <span class="highlight">Sun</span></span>
+                    <span class="sub-line">Chiropractic & Rehab</span>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li class="dropdown">
+                        <a href="#injuries">Injuries & Conditions ▾</a>
+                        <div class="dropdown-content">
+                            <a href="/auto">Auto Injuries</a>
+                            <a href="/work">Work Injuries</a>
+                            <a href="/whiplash">Whiplash</a>
+                            <a href="/neck-pain">Neck Pain</a>
+                            <a href="/back-pain">Back Pain</a>
+                            <a href="/headaches">Headaches & Migraines</a>
+                            <a href="/shoulder-pain">Shoulder Pain</a>
+                            <a href="/knee-pain">Knee Pain</a>
+                            <a href="/ankle-pain">Ankle Pain</a>
+                            <a href="/elbow-pain">Elbow Pain</a>
+                            <a href="/sciatica">Sciatica</a>
+                            <a href="/pregnancy">Pregnancy Care</a>
+                        </div>
+                    </li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+
+    <section class="page-header">
+        <h1>Our Office</h1>
+        <p>Chiropractic Office in Gilbert, AZ for Car Accident and Injury Care</p>
+    </section>
+
+    <section class="office-intro">
+        <div class="container">
+            <div class="office-grid">
+                <div class="office-text">
+                    <h2>Arizona Sun Chiropractic in Gilbert, AZ</h2>
+                    <p>Our Gilbert office has been serving the community since 2002, providing care for <a href="/auto" style="color: var(--golden-yellow); font-weight: 600;">car accident injuries</a>, neck and back pain, work injuries, and rehabilitation in a clean, organized setting.</p>
+                    <p>Patients who come in after a car accident or work injury are seen as soon as possible, often the same day. The office is equipped for range of motion testing, muscle evaluation, and therapy to begin care right away. Documentation is handled throughout treatment when needed for insurance or injury claims.</p>
+                    <p>Dr. Wright personally sees every patient, ensuring consistent, individualized care at every visit.</p>
+                </div>
+                <div class="office-image">
+                    <img src="images/azsunchiro.png" alt="Arizona Sun Chiropractic Office Exterior">
+                </div>
+            </div>
+
+            <div class="office-grid">
+                <div class="office-image">
+                    <img src="images/receptionist.jpg" alt="Reception Area">
+                </div>
+                <div class="office-text">
+                    <h2>Easy to Get To from Across the East Valley</h2>
+                    <p>Our office is easy to reach from Gilbert, Chandler, Mesa, Tempe, and Queen Creek. We offer ample parking and a wheelchair-accessible facility.</p>
+                    <p>The reception area has comfortable seating and a friendly staff ready to help. Heidi, our front desk coordinator, keeps your visit running smoothly from check-in to check-out.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="office-features">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">What Patients Notice</div>
+                <h2 class="section-title">Office Features & Amenities</h2>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                        <line x1="16" y1="2" x2="16" y2="6"/>
+                        <line x1="8" y1="2" x2="8" y2="6"/>
+                        <line x1="3" y1="10" x2="21" y2="10"/>
+                    </svg>
+                    <h3>Same-Day Appointments for Injuries</h3>
+                    <p>Patients dealing with car accident or work injuries can usually be seen the same day they call. Pain doesn't wait and neither should you.</p>
+                </div>
+
+                <div class="feature-card">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                    <h3>One Doctor for Every Visit</h3>
+                    <p>Dr. Wright is the sole chiropractor, so you see the same provider each time. That consistency matters, especially for ongoing injury treatment.</p>
+                </div>
+
+                <div class="feature-card">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12 6 12 12 16 14"/>
+                    </svg>
+                    <h3>Short Wait Times</h3>
+                    <p>Appointments are scheduled to keep visits efficient. We respect your time and keep things moving.</p>
+                </div>
+
+                <div class="feature-card">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                        <polyline points="14 2 14 8 20 8"/>
+                        <line x1="16" y1="13" x2="8" y2="13"/>
+                        <line x1="16" y1="17" x2="8" y2="17"/>
+                        <polyline points="10 9 9 9 8 9"/>
+                    </svg>
+                    <h3>No High-Pressure Sales</h3>
+                    <p>Care is based on your condition, not a fixed plan. Never-ending treatment programs are not how we operate.</p>
+                </div>
+
+                <div class="feature-card">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                        <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                    </svg>
+                    <h3>Equipment for Therapy and Documentation</h3>
+                    <p>Includes Orthopedic Testing, electrical muscle stimulation, ultrasound therapy, massage chairs, and rehabilitation equipment.</p>
+                </div>
+
+                <div class="feature-card">
+                    <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                        <polyline points="9 22 9 12 15 12 15 22"/>
+                    </svg>
+                    <h3>Spotless Facility</h3>
+                    <p>Cleanliness is a priority. Our office is kept to a high standard of hygiene and organization at all times.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="office-gallery">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Take A Look</div>
+                <h2 class="section-title">Office Gallery</h2>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="images/azsunchiro.png" alt="Office Front - Entrance"></div>
+                <div class="gallery-item"><img src="images/receptionist.jpg" alt="Front Desk - Check In"></div>
+                <div class="gallery-item"><img src="images/waitingroom.jpg" alt="Waiting Area"></div>
+                <div class="gallery-item"><img src="images/massagechairs.jpg" alt="Massage Chairs - Pre-Treatment"></div>
+                <div class="gallery-item"><img src="images/treatingroom.jpg" alt="Treatment Room"></div>
+                <div class="gallery-item"><img src="images/equipment.jpg" alt="Therapy Equipment"></div>
+                <div class="gallery-item"><img src="images/workout_room.png" alt="Exercise and Rehabilitation Room" style="object-position: center top;"></div>
+                <div class="gallery-item"><img src="images/left_about.jpg" alt="Dr. Brian Wright"></div>
+                <div class="gallery-item"><img src="images/treatingroom.jpg" alt="Adjustment Table"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2>Seen After a Car Accident? Schedule an Appointment Today.</h2>
+            <p>Learn more about <a href="/auto" style="color: #eea741; font-weight: 600;">car accident injury treatment in Gilbert</a>, or call us now for a same-day appointment.</p>
+            <div class="cta-buttons">
+                <a href="/newpatient" class="btn-primary">New Patients<br>Start Here</a>
+                <button onclick="openAppointmentModal()" class="btn-secondary">Request<br>Appointment</button>
+            </div>
+        </div>
+    </section>
+
+    <div id="appointmentModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Request an Appointment</h2>
+                <span class="close" onclick="closeAppointmentModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <iframe src="appointment.html" title="Request an Appointment"></iframe>
+            </div>
+        </div>
+    </div>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>If you are in need of a Gilbert, AZ chiropractor who offers personalized, thorough care in one convenient location, call Arizona Sun Chiropractic and Rehab to begin your recovery process.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/reviews">Patient Reviews</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                    <li><a href="https://www.linkedin.com/in/gilbertchiropractor/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="/auto">Car Accident & Whiplash</a></li>
+                    <li><a href="/work">Work Injuries</a></li>
+                    <li><a href="/techniques">Chiropractic Care</a></li>
+                    <li><a href="/therapy">Rehabilitation</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Service Areas</h3>
+                <ul>
+                    <li>Gilbert, AZ</li>
+                    <li>Chandler, AZ</li>
+                    <li>Mesa, AZ</li>
+                    <li>Tempe, AZ</li>
+                    <li>Queen Creek, AZ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Arizona Sun Chiropractic & Rehab | <a href="/privacy">Privacy Policy</a> · <a href="/sitemap">Site Map</a></p>
+        </div>
+    </footer>
+
+
+    <script>
+        function openAppointmentModal() {
+            document.getElementById('appointmentModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+        function closeAppointmentModal() {
+            document.getElementById('appointmentModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        window.onclick = function(event) {
+            const modal = document.getElementById('appointmentModal');
+            if (event.target == modal) { closeAppointmentModal(); }
+        }
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') { closeAppointmentModal(); }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Request an appointment at Arizona Sun Chiropractic & Rehab in Gilbert, AZ. Same-day appointments available. Call (480) 222-6059 to schedule.">
+    <link rel="canonical" href="https://www.azsunchiro.com/appointment">
+    <title>Request an Appointment | Arizona Sun Chiropractic</title>
+    <link rel="icon" href="images/favicon/azsunchiro.ico" type="image/x-icon">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #F8F5ED;
+            padding: 20px;
+        }
+
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            color: #512449;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            color: #512449;
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #EDE8DC;
+            border-radius: 5px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #eea741;
+        }
+
+        .radio-group,
+        .checkbox-group {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .radio-option,
+        .checkbox-option {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+        }
+
+        .checkbox-option label {
+            margin-bottom: 0;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 15px;
+            background: #eea741;
+            color: #512449;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background: #d99633;
+            transform: translateY(-2px);
+        }
+
+        .days-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            .radio-group,
+            .checkbox-group {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .days-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">Request an Appointment at Arizona Sun Chiropractic</h1>
+        <div class="success-message" id="successMessage" style="display: none; padding: 15px; background: #d4edda; color: #155724; border: 1px solid #c3e6cb; border-radius: 5px; margin-bottom: 20px; text-align: center;">
+            ✓ Thank you! Your appointment request has been submitted. We'll contact you shortly to confirm.
+        </div>
+        
+        <div class="error-message" id="errorMessage" style="display: none; padding: 15px; background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; border-radius: 5px; margin-bottom: 20px; text-align: center;">
+            ✗ Sorry, there was an error. Please call us at (480) 222-6059 to schedule.
+        </div>
+
+        <form id="appointmentForm" action="https://api.web3forms.com/submit" method="POST">
+            
+            <!-- Web3Forms Hidden Fields -->
+            <input type="hidden" name="access_key" value="06c7c304-03c3-477b-9ae7-abdf2b987c19">
+            <input type="hidden" name="subject" value="New Appointment Request from azsunchiro.com">
+            <input type="hidden" name="from_name" value="Arizona Sun Chiropractic Website">
+            <input type="checkbox" name="botcheck" style="display: none;">
+            
+            <!-- Appointment Type -->
+            <div class="form-group">
+                <label>Appointment Type</label>
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="make" name="Type_of_Appointment" value="Make an Appointment" checked>
+                        <label for="make">Make Appointment</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="change" name="Type_of_Appointment" value="Change an Appointment">
+                        <label for="change">Change Appointment</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Name -->
+            <div class="form-group">
+                <label for="name">Name *</label>
+                <input type="text" id="name" name="Name" required>
+            </div>
+
+            <!-- Address 1 -->
+            <div class="form-group">
+                <label for="address1">Address 1</label>
+                <input type="text" id="address1" name="Address1">
+            </div>
+
+            <!-- Address 2 -->
+            <div class="form-group">
+                <label for="address2">Address 2</label>
+                <input type="text" id="address2" name="Address2">
+            </div>
+
+            <!-- City -->
+            <div class="form-group">
+                <label for="city">City</label>
+                <input type="text" id="city" name="City">
+            </div>
+
+            <!-- State -->
+            <div class="form-group">
+                <label for="state">State</label>
+                <select id="state" name="State">
+                    <option value="AL">AL</option>
+                    <option value="AK">AK</option>
+                    <option value="AZ" selected>AZ</option>
+                    <option value="AR">AR</option>
+                    <option value="CA">CA</option>
+                    <option value="CO">CO</option>
+                    <option value="CT">CT</option>
+                    <option value="DE">DE</option>
+                    <option value="DC">DC</option>
+                    <option value="FL">FL</option>
+                    <option value="GA">GA</option>
+                    <option value="HI">HI</option>
+                    <option value="ID">ID</option>
+                    <option value="IL">IL</option>
+                    <option value="IN">IN</option>
+                    <option value="IA">IA</option>
+                    <option value="KS">KS</option>
+                    <option value="KY">KY</option>
+                    <option value="LA">LA</option>
+                    <option value="ME">ME</option>
+                    <option value="MD">MD</option>
+                    <option value="MA">MA</option>
+                    <option value="MI">MI</option>
+                    <option value="MN">MN</option>
+                    <option value="MS">MS</option>
+                    <option value="MO">MO</option>
+                    <option value="MT">MT</option>
+                    <option value="NE">NE</option>
+                    <option value="NV">NV</option>
+                    <option value="NH">NH</option>
+                    <option value="NJ">NJ</option>
+                    <option value="NM">NM</option>
+                    <option value="NY">NY</option>
+                    <option value="NC">NC</option>
+                    <option value="ND">ND</option>
+                    <option value="OH">OH</option>
+                    <option value="OK">OK</option>
+                    <option value="OR">OR</option>
+                    <option value="PA">PA</option>
+                    <option value="RI">RI</option>
+                    <option value="SC">SC</option>
+                    <option value="SD">SD</option>
+                    <option value="TN">TN</option>
+                    <option value="TX">TX</option>
+                    <option value="UT">UT</option>
+                    <option value="VT">VT</option>
+                    <option value="VA">VA</option>
+                    <option value="WA">WA</option>
+                    <option value="WV">WV</option>
+                    <option value="WI">WI</option>
+                    <option value="WY">WY</option>
+                </select>
+            </div>
+
+            <!-- Zip -->
+            <div class="form-group">
+                <label for="zip">Zip/Postal Code</label>
+                <input type="text" id="zip" name="Zip">
+            </div>
+
+            <!-- Daytime Phone -->
+            <div class="form-group">
+                <label for="daytime">Daytime Phone *</label>
+                <input type="text" id="daytime" name="Daytime_Phone" required>
+            </div>
+
+            <!-- Home Phone -->
+            <div class="form-group">
+                <label for="home">Home Phone</label>
+                <input type="text" id="home" name="Home_Phone">
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <!-- Preferred Time -->
+            <div class="form-group">
+                <label>Preferred Time</label>
+                <div class="checkbox-group">
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="morning" name="Preferred_Time" value="Morning">
+                        <label for="morning">Morning</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="afternoon" name="Preferred_Time" value="Afternoon">
+                        <label for="afternoon">Afternoon</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Preferred Days -->
+            <div class="form-group">
+                <label>Preferred Day(s)</label>
+                <div class="days-grid">
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="mon" name="Preferred_Day" value="Monday">
+                        <label for="mon">Mon</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="tue" name="Preferred_Day" value="Tuesday">
+                        <label for="tue">Tues</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="wed" name="Preferred_Day" value="Wednesday">
+                        <label for="wed">Wed</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="thu" name="Preferred_Day" value="Thursday">
+                        <label for="thu">Thurs</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="fri" name="Preferred_Day" value="Friday">
+                        <label for="fri">Fri</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="sat" name="Preferred_Day" value="Saturday">
+                        <label for="sat">Sat</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Type of Visit -->
+            <div class="form-group">
+                <label>Type of Visit</label>
+                <div class="checkbox-group" style="flex-direction: column;">
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="new" name="Reason" value="New Patient Evaluation">
+                        <label for="new">New Patient Evaluation</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="follow" name="Reason" value="Existing Patient Follow-up (same condition)">
+                        <label for="follow">Existing Patient Follow-up (same condition)</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="reeval" name="Reason" value="Existing Patient Re-evaluation (new condition)">
+                        <label for="reeval">Existing Patient Re-evaluation (new condition)</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="wellness" name="Reason" value="Wellness / Maintenance">
+                        <label for="wellness">Wellness / Maintenance</label>
+                    </div>
+                    <div class="checkbox-option">
+                        <input type="checkbox" id="other" name="Reason" value="Other">
+                        <label for="other">Other</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Referred By -->
+            <div class="form-group">
+                <label for="referred">Referred By</label>
+                <select id="referred" name="Referred">
+                    <option value="Please select">Please select...</option>
+                    <option value="Friend">Friend</option>
+                    <option value="Internet Search">Internet Search</option>
+                    <option value="Magazine">Magazine</option>
+                    <option value="Event">Event</option>
+                    <option value="Drive By">Drive By</option>
+                    <option value="Current Patient">Current Patient</option>
+                    <option value="Yelp">Yelp</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <!-- Comments -->
+            <div class="form-group">
+                <label for="comments">Comments</label>
+                <textarea id="comments" name="Comments"></textarea>
+            </div>
+
+            <!-- Submit -->
+            <button type="submit" class="submit-btn" id="submitBtn">Submit Request</button>
+
+        </form>
+    </div>
+
+    <script>
+        const form = document.getElementById('appointmentForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const successMessage = document.getElementById('successMessage');
+        const errorMessage = document.getElementById('errorMessage');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            // Disable button and show loading state
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending...';
+            successMessage.style.display = 'none';
+            errorMessage.style.display = 'none';
+
+            // Get form data
+            const formData = new FormData(form);
+
+            try {
+                const response = await fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    // Show success message
+                    successMessage.style.display = 'block';
+                    form.reset();
+                    
+                    // Re-enable button after 3 seconds
+                    setTimeout(() => {
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = 'Submit Request';
+                    }, 3000);
+                } else {
+                    throw new Error('Form submission failed');
+                }
+            } catch (error) {
+                // Show error message
+                errorMessage.style.display = 'block';
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Submit Request';
+            }
+        });
+    </script>
+</body>
+</html>

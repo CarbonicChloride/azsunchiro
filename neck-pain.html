@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Neck pain treatment in Gilbert, AZ. Dr. Wright specializes in relief from whiplash, herniated discs, and pinched nerves. Same-day appointments.">
+    <link rel="canonical" href="https://www.azsunchiro.com/neck-pain">
+    <title>Neck Pain Treatment in Gilbert, AZ | Arizona Sun Chiropractic</title>
+    <link rel="icon" href="images/favicon/azsunchiro.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Merriweather:wght@400;700;900&family=Alex+Brush&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <style>
+        .page-header h1 { color: #eea741 !important; }
+/* 4-Image Grid */
+        .top-images-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2px;
+            height: 320px;
+            background: #ffffff;
+        }
+        .top-grid-img {
+            position: relative;
+            overflow: hidden;
+            background: #f0f0f0;
+        }
+        .top-grid-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+        .top-grid-img:hover img {
+            transform: scale(1.05);
+        }
+        
+        /* Hero Image */
+        .hero-full {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            object-position: center 75%;
+            display: block;
+        }
+        
+        /* Sidebar Layout */
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 60px;
+            align-items: start;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        /* Treatment Panels */
+        .treatment-panels {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .treatment-panel { background: #fff; border: 1px solid var(--light-gray); border-radius: 14px; overflow: hidden; }
+        .treatment-panel-img {
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+        .treatment-panel-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .treatment-panel-num {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: #eea741;
+            color: #512449;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Merriweather', serif;
+            font-size: 1.5rem;
+            font-weight: 900;
+        }
+        .treatment-panel-body {
+            padding: 28px;
+        }
+        .treatment-panel-body h3 {
+            font-family: 'Merriweather', serif;
+            font-size: 1.4rem;
+            color: #512449;
+            margin-bottom: 12px;
+        }
+        .treatment-panel-body p {
+            color: #666;
+            line-height: 1.7;
+            font-size: 1rem;
+        }
+        
+        /* FAQ Accordion */
+        .faq-section {
+            padding: 80px 50px;
+            background: #F8F5ED;
+        }
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .faq-item { background: white; margin-bottom: 15px; border: 1px solid var(--light-gray); border-radius: 8px; overflow: hidden; }
+        .faq-question {
+            padding: 25px 30px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: white;
+            border: none;
+            width: 100%;
+            text-align: left;
+            transition: background 0.3s ease;
+        }
+        .faq-question:hover {
+            background: #f5f5f5;
+        }
+        .faq-question h3 {
+            font-family: 'Merriweather', serif;
+            font-size: 1.3rem;
+            color: #512449;
+            margin: 0;
+            font-weight: 600;
+        }
+        .faq-icon {
+            font-size: 1.5rem;
+            color: #eea741;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+        .faq-item.active .faq-icon {
+            transform: rotate(45deg);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            padding: 0 30px;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: 0 30px 25px 30px;
+        }
+        .faq-answer p {
+            color: #666;
+            line-height: 1.8;
+            font-size: 1.05rem;
+            margin: 0;
+        }
+        
+        /* Stats Bar */
+        .stats-bar {
+            padding: 50px;
+            background: #512449;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+        .stat-num {
+            font-family: 'Merriweather', serif;
+            font-size: 2.8rem;
+            font-weight: 900;
+            color: #eea741;
+            display: block;
+        }
+        .stat-label {
+            color: rgba(255,255,255,0.85);
+            font-size: 0.95rem;
+            margin-top: 6px;
+            display: block;
+        }
+        
+        @media (max-width: 1000px) {
+            .intro-grid { grid-template-columns: 1fr; }
+            .treatment-panels { grid-template-columns: 1fr; }
+            .stats-bar { grid-template-columns: 1fr 1fr; }
+            .top-images-grid { grid-template-columns: repeat(2, 1fr); height: auto; }
+            .top-grid-img { height: 200px; }
+        }
+    </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["MedicalBusiness", "LocalBusiness"],
+      "name": "Arizona Sun Chiropractic & Rehab",
+      "additionalType": "https://en.wikipedia.org/wiki/Chiropractic",
+      "url": "https://www.azsunchiro.com",
+      "telephone": "480-222-6059",
+      "email": "drbrianwright@azsunchiro.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "633 E. Ray Road, Suite 110",
+        "addressLocality": "Gilbert",
+        "addressRegion": "AZ",
+        "postalCode": "85296",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 33.320233,
+        "longitude": -111.776058
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Wednesday", "Thursday"],
+          "opens": "08:30",
+          "closes": "18:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Tuesday",
+          "opens": "08:30",
+          "closes": "15:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Friday",
+          "opens": "08:30",
+          "closes": "16:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/gilbertchiropractor/"
+      ]
+    }
+    </script>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-X29X4YPZ3J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-X29X4YPZ3J');
+    </script>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <span><a href="/contact" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(480) 222-6059</a></span>
+                <span><a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Gilbert, AZ</a></span>
+            </div>
+            <div>
+                <a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" class="reviews-link"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>Leave Us A Review</a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <a href="/" class="logo" style="flex-direction: row; align-items: center; gap: 14px;">
+                <img src="/images/azsunlogo.png" alt="Arizona Sun Chiropractic Logo" width="70" height="70" style="height: 70px; width: 70px; display: block; flex-shrink: 0; object-fit: contain;">
+                <div style="display: flex; flex-direction: column; align-items: flex-start; line-height: 1;">
+                    <span class="main-line">Arizona <span class="highlight">Sun</span></span>
+                    <span class="sub-line">Chiropractic & Rehab</span>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li class="dropdown">
+                        <a href="#injuries">Injuries & Conditions ▾</a>
+                        <div class="dropdown-content">
+                            <a href="/auto">Auto Injuries</a>
+                            <a href="/work">Work Injuries</a>
+                            <a href="/whiplash">Whiplash</a>
+                            <a href="/neck-pain">Neck Pain</a>
+                            <a href="/back-pain">Back Pain</a>
+                            <a href="/headaches">Headaches & Migraines</a>
+                            <a href="/shoulder-pain">Shoulder Pain</a>
+                            <a href="/knee-pain">Knee Pain</a>
+                            <a href="/ankle-pain">Ankle Pain</a>
+                            <a href="/elbow-pain">Elbow Pain</a>
+                            <a href="/sciatica">Sciatica</a>
+                            <a href="/pregnancy">Pregnancy Care</a>
+                        </div>
+                    </li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+
+    <section class="page-header">
+        <h1>Neck Pain Relief in Gilbert, AZ</h1>
+        <p>Expert treatment for lasting relief</p>
+    </section>
+
+    <!-- 4 IMAGES GRID -->
+    <section style="padding: 0; background: white;">
+        <div class="top-images-grid">
+            <div class="top-grid-img">
+                <img src="images/neck-examination.jpg" alt="Neck pain examination">
+            </div>
+            <div class="top-grid-img">
+                <img src="images/neck-adjustment.jpg" alt="Chiropractic neck adjustment">
+            </div>
+            <div class="top-grid-img">
+                <img src="images/neck-therapy.jpg" alt="Neck pain therapy">
+            </div>
+            <div class="top-grid-img">
+                <img src="images/neck-xray.jpg" alt="Cervical spine x-ray">
+            </div>
+        </div>
+    </section>
+
+    <!-- SIDEBAR + MAIN CONTENT -->
+    <section style="padding: 80px 50px; background: #F8F5ED;">
+        <div class="intro-grid">
+            <!-- SIDEBAR -->
+            <div>
+                <div style="background: #512449; padding: 35px; border-radius: 10px; text-align: center; color: white; margin-bottom: 30px;">
+                    <p style="font-family: 'Merriweather', serif; font-size: 1.8rem; font-weight: 700; margin-bottom: 15px; color: #eea741;">Schedule Today</p>
+                    <p style="margin-bottom: 25px; opacity: 0.95;">Get relief from neck pain</p>
+                    <a href="tel:4802226059" style="background: #eea741; color: #512449; display: inline-block; padding: 18px 40px; border-radius: 5px; text-decoration: none; font-weight: 700; font-size: 1.3rem; margin-bottom: 15px;">(480) 222-6059</a>
+                    <p style="font-size: 0.9rem; opacity: 0.8;">Or</p>
+                    <a href="/newpatient" style="display: inline-block; color: #eea741; text-decoration: underline; margin-top: 10px;">New Patient Forms →</a>
+                </div>
+
+                <div style="border: 1px solid var(--light-gray); background: white; padding: 30px; border-radius: 10px;">
+                    <img src="images/left_about.jpg" alt="Dr. Brian Wright" style="width: 100%; border-radius: 8px; margin-bottom: 20px;">
+                    <p style="font-family: 'Merriweather', serif; font-size: 1.1rem; font-weight: 700; color: #512449; margin-bottom: 10px;">Dr. Brian Wright</p>
+                    <p style="color: #666; font-size: 0.95rem; line-height: 1.6;">Over 23 years experience treating neck pain in Gilbert, AZ</p>
+                </div>
+
+                <div style="border: 1px solid var(--light-gray); background: #fff; padding: 25px; border-radius: 10px; margin-top: 25px;">
+                    <p style="font-family: 'Merriweather', serif; color: var(--deep-purple); margin-bottom: 12px; font-size: 1.1rem; font-weight: 700;">Same-Day Appointments</p>
+                    <ul style="list-style: none; padding: 0; margin: 0;">
+                        <li style="color: var(--text-light); padding: 5px 0 5px 20px; position: relative; font-size: 0.95rem;"><span style="position: absolute; left: 0;">✓</span> No long wait times</li>
+                        <li style="color: var(--text-light); padding: 5px 0 5px 20px; position: relative; font-size: 0.95rem;"><span style="position: absolute; left: 0;">✓</span> Most insurance accepted</li>
+                        <li style="color: var(--text-light); padding: 5px 0 5px 20px; position: relative; font-size: 0.95rem;"><span style="position: absolute; left: 0;">✓</span> Auto accident? $0 out-of-pocket</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- MAIN CONTENT -->
+            <div>
+                <h2 style="font-family: 'Merriweather', serif; font-size: 2.4rem; color: #512449; margin-bottom: 25px;">Expert Neck Pain Treatment</h2>
+                
+                <p style="font-size: 1.1rem; color: #666; line-height: 1.8; margin-bottom: 20px;">Neck pain affects millions of Americans every year. Whether your pain is from an auto accident, poor posture, sleeping wrong, or a chronic condition, Dr. Brian Wright provides personalized chiropractic care to identify the root cause and restore your mobility.</p>
+
+                <p style="font-size: 1.1rem; color: #666; line-height: 1.8; margin-bottom: 30px;">Unlike medications that mask pain temporarily, chiropractic treatment addresses the underlying problem. Dr. Wright uses gentle, proven techniques to realign your cervical spine, release muscle tension, and restore proper function so you can live pain-free.</p>
+
+                <p style="font-size: 1.05rem; color: var(--text-light); line-height: 1.7; margin-bottom: 30px;"><strong style="color: var(--deep-purple);">Most patients notice improvement within 2-3 visits.</strong> Same-day appointments available. Most insurance plans accepted including auto accident claims.</p>
+
+                <h3 style="font-family: 'Merriweather', serif; font-size: 1.8rem; color: #512449; margin: 35px 0 20px;">Common Causes of Neck Pain</h3>
+                
+                <div class="stack-sm" style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 30px;">
+                    <div style="border: 1px solid var(--light-gray); padding: 15px 20px; background: white; border-radius: 8px;">
+                        <strong style="color: #512449;">Text Neck / Poor Posture</strong>
+                        <p style="color: #666; font-size: 0.95rem; margin: 5px 0 0;">Looking down at phones and computers</p>
+                    </div>
+                    <div style="border: 1px solid var(--light-gray); padding: 15px 20px; background: white; border-radius: 8px;">
+                        <strong style="color: #512449;">Auto Accidents / Whiplash</strong>
+                        <p style="color: #666; font-size: 0.95rem; margin: 5px 0 0;">Sudden impact causing neck injury</p>
+                    </div>
+                    <div style="border: 1px solid var(--light-gray); padding: 15px 20px; background: white; border-radius: 8px;">
+                        <strong style="color: #512449;">Herniated Disc</strong>
+                        <p style="color: #666; font-size: 0.95rem; margin: 5px 0 0;">Disc pressing on spinal nerves</p>
+                    </div>
+                    <div style="border: 1px solid var(--light-gray); padding: 15px 20px; background: white; border-radius: 8px;">
+                        <strong style="color: #512449;">Pinched Nerve</strong>
+                        <p style="color: #666; font-size: 0.95rem; margin: 5px 0 0;">Nerve compression causing radiating pain</p>
+                    </div>
+                    <div style="border: 1px solid var(--light-gray); padding: 15px 20px; background: white; border-radius: 8px;">
+                        <strong style="color: #512449;">Muscle Strain</strong>
+                        <p style="color: #666; font-size: 0.95rem; margin: 5px 0 0;">Overuse or sleeping in wrong position</p>
+                    </div>
+                    <div style="border: 1px solid var(--light-gray); padding: 15px 20px; background: white; border-radius: 8px;">
+                        <strong style="color: #512449;">Arthritis / Degenerative Disc</strong>
+                        <p style="color: #666; font-size: 0.95rem; margin: 5px 0 0;">Age-related wear and tear</p>
+                    </div>
+                </div>
+
+                <h3 style="font-family: 'Merriweather', serif; font-size: 1.8rem; color: #512449; margin: 35px 0 20px;">Symptoms We Treat</h3>
+                
+                <ul style="list-style: none; padding: 0; margin-bottom: 30px;">
+                    <li style="padding: 10px 0 10px 35px; position: relative; color: #666; font-size: 1.05rem; border-bottom: 1px solid #e0e0e0;">
+                        <span style="position: absolute; left: 0; color: #eea741; font-weight: bold; font-size: 1.2rem;">✓</span>
+                        Stiff neck that's hard to turn
+                    </li>
+                    <li style="padding: 10px 0 10px 35px; position: relative; color: #666; font-size: 1.05rem; border-bottom: 1px solid #e0e0e0;">
+                        <span style="position: absolute; left: 0; color: #eea741; font-weight: bold; font-size: 1.2rem;">✓</span>
+                        Sharp pain when moving your head
+                    </li>
+                    <li style="padding: 10px 0 10px 35px; position: relative; color: #666; font-size: 1.05rem; border-bottom: 1px solid #e0e0e0;">
+                        <span style="position: absolute; left: 0; color: #eea741; font-weight: bold; font-size: 1.2rem;">✓</span>
+                        Pain radiating into shoulders or arms
+                    </li>
+                    <li style="padding: 10px 0 10px 35px; position: relative; color: #666; font-size: 1.05rem; border-bottom: 1px solid #e0e0e0;">
+                        <span style="position: absolute; left: 0; color: #eea741; font-weight: bold; font-size: 1.2rem;">✓</span>
+                        Headaches starting at the base of your skull
+                    </li>
+                    <li style="padding: 10px 0 10px 35px; position: relative; color: #666; font-size: 1.05rem; border-bottom: 1px solid #e0e0e0;">
+                        <span style="position: absolute; left: 0; color: #eea741; font-weight: bold; font-size: 1.2rem;">✓</span>
+                        Numbness or tingling in hands and fingers
+                    </li>
+                    <li style="padding: 10px 0 10px 35px; position: relative; color: #666; font-size: 1.05rem; border-bottom: 1px solid #e0e0e0;">
+                        <span style="position: absolute; left: 0; color: #eea741; font-weight: bold; font-size: 1.2rem;">✓</span>
+                        Muscle spasms or tightness
+                    </li>
+                    <li style="padding: 10px 0 10px 35px; position: relative; color: #666; font-size: 1.05rem;">
+                        <span style="position: absolute; left: 0; color: #eea741; font-weight: bold; font-size: 1.2rem;">✓</span>
+                        Difficulty sleeping due to neck discomfort
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FULL-WIDTH HERO IMAGE -->
+    <div style="overflow: hidden; max-height: 420px; line-height: 0;">
+        <img src="images/treatingroom.jpg" alt="Neck pain treatment at Arizona Sun Chiropractic" class="hero-full">
+    </div>
+
+    <!-- STAT STRIP -->
+    <div class="stats-bar">
+        <div><span class="stat-num">70%</span><span class="stat-label">Of Adults Experience Neck Pain</span></div>
+        <div><span class="stat-num">2-3</span><span class="stat-label">Visits Show Improvement</span></div>
+        <div><span class="stat-num">$0</span><span class="stat-label">Out-of-Pocket for Auto Injuries</span></div>
+        <div><span class="stat-num">23+</span><span class="stat-label">Years Experience</span></div>
+    </div>
+
+    <!-- TREATMENT APPROACH PANELS -->
+    <section style="padding: 90px 50px; background: #FDFCF8;">
+        <div style="max-width: 1100px; margin: 0 auto;">
+            <h2 style="font-family: 'Merriweather', serif; font-size: 2.4rem; color: #512449; text-align: center; margin-bottom: 12px;">Our Treatment Approach</h2>
+            <p style="text-align: center; color: #6b6b6b; font-size: 1.05rem; max-width: 620px; margin: 0 auto 50px;">Comprehensive care from diagnosis through complete recovery</p>
+
+            <div class="treatment-panels">
+                <div class="treatment-panel">
+                    <div class="treatment-panel-img">
+                        <img src="images/neck-examination.jpg" alt="Comprehensive neck examination">
+                        <div class="treatment-panel-num">1</div>
+                    </div>
+                    <div class="treatment-panel-body">
+                        <h3>Thorough Examination</h3>
+                        <p>Dr. Wright performs orthopedic tests, range of motion assessment, and palpation to identify the exact source of your pain. Imaging referrals if needed.</p>
+                    </div>
+                </div>
+
+                <div class="treatment-panel">
+                    <div class="treatment-panel-img">
+                        <img src="images/neck-adjustment.jpg" alt="Gentle neck adjustment">
+                        <div class="treatment-panel-num">2</div>
+                    </div>
+                    <div class="treatment-panel-body">
+                        <h3>Chiropractic Adjustments</h3>
+                        <p>Gentle spinal manipulation restores proper alignment to cervical vertebrae, reduces nerve pressure, and improves mobility. No forceful twisting or cracking.</p>
+                    </div>
+                </div>
+
+                <div class="treatment-panel">
+                    <div class="treatment-panel-img">
+                        <img src="images/neck-therapy.jpg" alt="Therapeutic modalities">
+                        <div class="treatment-panel-num">3</div>
+                    </div>
+                    <div class="treatment-panel-body">
+                        <h3>Therapeutic Modalities</h3>
+                        <p>Massage therapy, ultrasound, electrical stimulation, and heat/ice therapy accelerate healing and provide immediate pain relief.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq-section">
+        <div style="text-align: center; margin-bottom: 50px;">
+            <h2 style="font-family: 'Merriweather', serif; font-size: 2.5rem; color: #512449; margin-bottom: 15px;">Your Neck Pain Questions Answered</h2>
+            <p style="font-size: 1.1rem; color: #666; max-width: 700px; margin: 0 auto;">Click any question to learn more about how Dr. Wright treats neck pain</p>
+        </div>
+
+        <div class="faq-container">
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <h3>What causes my neck pain?</h3>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Neck pain has many causes including poor posture (text neck from phone use), auto accidents (whiplash), sleeping wrong, arthritis, herniated discs, and pinched nerves. Dr. Wright performs a thorough examination to identify the exact source of your pain so treatment can target the root cause, not just mask symptoms.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <h3>How long until I feel better?</h3>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Most patients notice improvement within 2-3 visits. Acute neck pain (recent onset) typically resolves in 4-6 weeks with consistent treatment. Chronic neck pain that's been present for months or years may take 8-12 weeks to fully resolve as we correct long-standing misalignments and muscle imbalances.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <h3>Do I need X-rays or an MRI?</h3>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Not always. Dr. Wright can often diagnose neck pain through physical examination, range of motion tests, and orthopedic assessments. Imaging is recommended if you have severe pain, numbness radiating down your arms, weakness, or if you've had a significant trauma. If needed, Dr. Wright will refer you for appropriate imaging.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <h3>What does treatment involve?</h3>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Treatment typically includes gentle spinal adjustments to restore proper neck alignment, muscle therapy to release tight muscles, stretching exercises you can do at home, and postural education to prevent recurrence. Each visit takes about 15-20 minutes. Dr. Wright uses techniques that are comfortable and effective - no forceful twisting or cracking.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <h3>Will insurance cover treatment?</h3>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Most insurance plans cover chiropractic care. We accept major insurance including Blue Cross, United Healthcare, Aetna, Cigna, and auto accident claims (PIP). We'll verify your benefits before your first visit so you know exactly what to expect. If you don't have insurance, we offer affordable cash rates.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <h3>Can you help with headaches that start in my neck?</h3>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Absolutely. Cervicogenic headaches (headaches originating from the neck) are one of the most common conditions Dr. Wright treats. When neck vertebrae are misaligned or neck muscles are tight, they can trigger headaches at the base of the skull, temples, or behind the eyes. Treating the neck often eliminates the headaches entirely.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <h3>What if I have arthritis in my neck?</h3>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Chiropractic care is safe and effective for neck arthritis. While we can't reverse arthritis, we can reduce pain, improve mobility, and slow progression. Gentle adjustments restore movement to stiff joints, reduce inflammation, and take pressure off arthritic areas. Many patients with arthritis maintain an active lifestyle with regular chiropractic care.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <h3>Is chiropractic treatment safe for neck pain?</h3>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes. Chiropractic neck adjustments are extremely safe when performed by a licensed chiropractor like Dr. Wright. He uses gentle, controlled techniques tailored to your specific condition. Serious complications are extraordinarily rare. Most patients experience immediate relief with no side effects beyond mild soreness that resolves within 24 hours.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <h3>Should I use heat or ice for neck pain?</h3>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>For acute neck pain (first 48-72 hours after injury), use ice for 15-20 minutes every few hours to reduce inflammation. For chronic neck pain or muscle tightness, heat works better to relax muscles and increase blood flow. Dr. Wright will give you specific home care instructions based on your condition.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">
+                    <h3>Can poor posture really cause neck pain?</h3>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes, poor posture is one of the leading causes of chronic neck pain. Forward head posture (such as "text neck" from looking down at phones or computers) dramatically increases the effective weight of your head on your cervical spine, straining muscles and joints over time. Chiropractic care combined with postural correction helps restore natural alignment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function toggleFaq(button) {
+            const item = button.parentElement;
+            item.classList.toggle('active');
+        }
+    </script>
+
+    
+    <section class="related-conditions" style="padding: 60px 50px; background:#fff; border-top:1px solid #E8E3D5;">
+        <div style="max-width:1200px;margin:0 auto;">
+            <h2 style="font-family:'Merriweather',serif;font-size:1.9rem;color:#512449;margin-bottom:14px;">Related Conditions We Treat</h2>
+            <p style="color:#666;line-height:1.8;max-width:760px;margin-bottom:20px;">Explore other injuries and conditions our Gilbert, AZ chiropractor treats, or <a href="/contact" style="color:#512449;font-weight:600;">contact us</a> to schedule a same-day appointment.</p>
+            <div><a href="/whiplash" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Whiplash</a><a href="/back-pain" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Back Pain</a><a href="/headaches" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Headaches & Migraines</a><a href="/shoulder-pain" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Shoulder Pain</a></div>
+        </div>
+    </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>If you are in need of a Gilbert, AZ chiropractor who offers personalized, thorough care in one convenient location, call Arizona Sun Chiropractic and Rehab to begin your recovery process.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/reviews">Patient Reviews</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                    <li><a href="https://www.linkedin.com/in/gilbertchiropractor/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="/auto">Car Accident & Whiplash</a></li>
+                    <li><a href="/work">Work Injuries</a></li>
+                    <li><a href="/techniques">Chiropractic Care</a></li>
+                    <li><a href="/therapy">Rehabilitation</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Service Areas</h3>
+                <ul>
+                    <li>Gilbert, AZ</li>
+                    <li>Chandler, AZ</li>
+                    <li>Mesa, AZ</li>
+                    <li>Tempe, AZ</li>
+                    <li>Queen Creek, AZ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Arizona Sun Chiropractic & Rehab | <a href="/privacy">Privacy Policy</a> · <a href="/sitemap">Site Map</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

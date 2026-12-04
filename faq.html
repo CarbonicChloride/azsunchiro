@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chiropractic FAQ - Gilbert AZ. Answers about adjustments, costs, insurance, what to expect on first visit. Dr. Wright explains chiropractic care benefits.">
+    <link rel="canonical" href="https://www.azsunchiro.com/faq">
+    <title>Chiropractic FAQ Gilbert AZ | Common Questions Answered</title>
+    <link rel="icon" href="images/favicon/azsunchiro.ico" type="image/x-icon">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Merriweather:wght@400;700;900&family=Alex+Brush&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        /* Yellow header text */
+        .page-header h1 {
+            color: #eea741 !important;
+        }
+        
+        /* Off-white background override */
+        body, .services, .testimonials-section {
+            background: #FFFAEB !important;
+        }
+        
+        /* FAQ specific styles */
+        .faq-intro {
+            padding: 60px 50px;
+            background: #F8F5ED;
+            text-align: center;
+        }
+
+        .faq-intro p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 968px) {
+            .faq-intro > .container > div {
+                grid-template-columns: 1fr !important;
+            }
+        }
+
+        .faq-section {
+            padding: 80px 50px;
+            background: #FDFCF8;
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-category {
+            margin-bottom: 50px;
+        }
+
+        .faq-category h2 {
+            font-family: 'Merriweather', serif;
+            font-size: 1.8rem;
+            color: var(--deep-purple);
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid var(--golden-yellow);
+        }
+
+        .faq-item { background: #F8F5ED; margin-bottom: 15px; border: 1px solid var(--light-gray); border-radius: 8px; overflow: hidden; }
+
+        .faq-question {
+            padding: 20px 25px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+            user-select: none;
+        }
+
+        .faq-question:hover {
+            background: #EDE8DC;
+        }
+
+        .faq-question h3 {
+            color: var(--deep-purple);
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin: 0;
+            flex: 1;
+        }
+
+        .faq-icon {
+            width: 24px;
+            height: 24px;
+            color: var(--golden-yellow);
+            transition: transform 0.3s ease;
+            flex-shrink: 0;
+            margin-left: 15px;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-answer-content {
+            padding: 0 25px 25px 25px;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        .faq-answer-content p {
+            margin-bottom: 15px;
+        }
+
+        .faq-answer-content ul {
+            margin: 15px 0;
+            padding-left: 20px;
+        }
+
+        .faq-answer-content li {
+            margin-bottom: 8px;
+        }
+
+        .faq-answer-content strong {
+            color: var(--deep-purple);
+        }
+
+        @media (max-width: 768px) {
+            .faq-intro,
+            .faq-section {
+                padding: 60px 30px;
+            }
+
+            .faq-question h3 {
+                font-size: 1.05rem;
+            }
+        }
+    </style>
+
+    <!-- LocalBusiness / MedicalBusiness Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["MedicalBusiness", "LocalBusiness"],
+      "name": "Arizona Sun Chiropractic & Rehab",
+      "additionalType": "https://en.wikipedia.org/wiki/Chiropractic",
+      "image": "https://www.azsunchiro.com/images/azsunchiro.png",
+      "@id": "https://www.azsunchiro.com",
+      "url": "https://www.azsunchiro.com",
+      "telephone": "480-222-6059",
+      "email": "drbrianwright@azsunchiro.com",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "633 E. Ray Road, Suite 110",
+        "addressLocality": "Gilbert",
+        "addressRegion": "AZ",
+        "postalCode": "85296",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 33.320233,
+        "longitude": -111.776058
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Wednesday", "Thursday"],
+          "opens": "08:30",
+          "closes": "18:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Tuesday",
+          "opens": "08:30",
+          "closes": "15:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Friday",
+          "opens": "08:30",
+          "closes": "16:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/gilbertchiropractor/"
+      ],
+      "areaServed": [
+        {"@type": "City", "name": "Gilbert"},
+        {"@type": "City", "name": "Chandler"},
+        {"@type": "City", "name": "Mesa"},
+        {"@type": "City", "name": "Tempe"},
+        {"@type": "City", "name": "Queen Creek"}
+      ]
+    }
+    </script>
+
+    <!-- FAQPage Schema for Rich Snippets -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What should I Expect on my First Visit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chiropractic care is designed to help improve your health and alleviate discomfort. On your first visit, you will be examined and treated. It can take an hour. On subsequent visits, you will always receive your therapies, manipulations, and be able to discuss your case. Your special coverages in preferred provider groups, HMO's, PPO's, and other insurance plans will be addressed by our friendly staff. Doctors of Chiropractic utilize only natural methods of health care and do not prescribe any medication, give injections, or perform surgery. We will refer you to a medical specialist if your condition falls outside the realm of Chiropractic."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a Chiropractic Adjustment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Doctors of chiropractic utilize adjustments to correct misalignments of your spine. An adjustment is a specific manipulation of the vertebral segments of your spine, assisting proper biomechanics to alleviate pain and allow for proper functioning of your spine, neurological elements, associated muscles, tendons, and ligaments. Adjustments may also be performed on the joints of your extremities, including shoulder, elbow, wrist, knee, and ankle."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What other Services do you Provide?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In addition to adjustments, Arizona Sun Chiropractic & Rehab utilizes a wide range of modalities including moist heat pads, ultrasound, diathermy, ice, massage, nutritional and core exercise instruction to assist in your healing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the Costs? Is it Covered by my Insurance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Please see our Insurance & Fees page for detailed information about costs and insurance coverage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I do if I'm involved in an Accident?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There is $0 out of pocket expense for accident patients. We will work with the insurance or attorney to settle your bills, and provide testing and legal documentation for motor vehicle accident injuries to help ensure appropriate settlements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What Auto Injury Documentation do you Use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Arizona Sun Chiropractic uses state-of-the-art wireless computerized neck and back range of motion testing, muscle testing, and tender point testing. The system produces professional reports to verify patient injuries and substantiate progress throughout treatment, meeting the standard put forth by the US Federal Government's Health Care Financing Administration (HCFA)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work in cooperation with my Doctor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The American College of Surgeons declares that, except as provided by law, there are no ethical or collective impediments to full professional association and cooperation between doctors of chiropractic and medical physicians."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Cost-effectiveness (Chiropractic vs Medical)",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Studies comparing chiropractic and medical care have found chiropractic patients had lower average health-care costs and higher satisfaction. A Michigan study found chiropractic patients had health-care costs averaging $1,000 less than medical-only patients, and other surveys found high satisfaction rates among chiropractic patients."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Low Back Pain",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Low back pain is the most commonly treated condition in the chiropractic profession, accounting for over 65% of patient complaints. Multiple studies, including a Government of Ontario report and a British Medical Journal study, have found chiropractic care effective for managing low back pain, with one study showing nearly 30% higher improvement than hospital outpatient treatment after three years."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Headaches",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There are several types of headaches, including migraine, tension, and cervicogenic. Numerous controlled trials support chiropractic treatment's effectiveness for all three, including a Macquarie University trial where migraine sufferers treated with spinal manipulation reported reduced frequency and severity of migraines."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Neck Pain",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Major studies including the Quebec Task Force Report, the RAND Corporation Report, and the Cochrane Collaboration Systematic Review have concluded that neck manipulation and mobilization are safe and effective methods of treating neck pain."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Colic (Infantile)",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Studies suggest infantile colic may be linked to spinal disturbances. A Danish study of infants with colic and spinal disturbance found chiropractic treatment over two weeks resulted in a 94% success rate, with symptoms stopping completely in 60% of cases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Otitis Media (Middle Ear Infection)",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "While chiropractic treatment is not advised as primary treatment for middle ear infections, it has been known to help prevent chronic cases. A US case study documented significant reduction in pain and ear discharge following chiropractic care to restore normal range of motion."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Asthma",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A 1979 New Zealand Commission of Inquiry into Chiropractic found that chiropractic treatment paired with medical care could help manage asthma, with patients reporting symptom relief and decreased medication dependency."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Enuresis (Bed-wetting)",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chiropractors have reported successful treatment outcomes for bed-wetting in children with spinal dysfunction. An Australian study of 171 children found chiropractic treatment effective, with better results when combined with other treatment methods."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Pelvic Disorders and Dysmenorrhea (Painful Menstruation)",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Studies have found chiropractic care can help manage a variety of gynecological, sexual and bowel disorders, including dysmenorrhea (painful menstruation). Iodine saturation testing and Iodine Therapy are also offered for related conditions like fibrocystic disease and endometriosis."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.azsunchiro.com/faq">
+    <meta property="og:title" content="Frequently Asked Questions - Gilbert AZ Chiropractor">
+    <meta property="og:description" content="Chiropractic FAQ - Gilbert AZ. Answers about adjustments, costs, insurance, what to expect on first visit. Dr. Wright explains chiropractic care benefits.">
+    <meta property="og:image" content="https://www.azsunchiro.com/images/azsunchiro.png">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Arizona Sun Chiropractic & Rehab">
+
+    <link rel="alternate" hreflang="en-us" href="https://www.azsunchiro.com/">
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-X29X4YPZ3J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-X29X4YPZ3J');
+    </script>
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <span><a href="/contact" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(480) 222-6059</a></span>
+                <span><a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Gilbert, AZ</a></span>
+            </div>
+            <div>
+                <a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" class="reviews-link"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>Leave Us A Review</a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <a href="/" class="logo" style="flex-direction: row; align-items: center; gap: 14px;">
+                <img src="/images/azsunlogo.png" alt="Arizona Sun Chiropractic Logo" width="70" height="70" style="height: 70px; width: 70px; display: block; flex-shrink: 0; object-fit: contain;">
+                <div style="display: flex; flex-direction: column; align-items: flex-start; line-height: 1;">
+                    <span class="main-line">Arizona <span class="highlight">Sun</span></span>
+                    <span class="sub-line">Chiropractic & Rehab</span>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li class="dropdown">
+                        <a href="#injuries">Injuries & Conditions ▾</a>
+                        <div class="dropdown-content">
+                            <a href="/auto">Auto Injuries</a>
+                            <a href="/work">Work Injuries</a>
+                            <a href="/whiplash">Whiplash</a>
+                            <a href="/neck-pain">Neck Pain</a>
+                            <a href="/back-pain">Back Pain</a>
+                            <a href="/headaches">Headaches & Migraines</a>
+                            <a href="/shoulder-pain">Shoulder Pain</a>
+                            <a href="/knee-pain">Knee Pain</a>
+                            <a href="/ankle-pain">Ankle Pain</a>
+                            <a href="/elbow-pain">Elbow Pain</a>
+                            <a href="/sciatica">Sciatica</a>
+                            <a href="/pregnancy">Pregnancy Care</a>
+                        </div>
+                    </li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Frequently Asked Questions</h1>
+        <p>Your Questions Answered</p>
+    </section>
+
+    <!-- FAQ Introduction -->
+    <section class="faq-intro">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 400px 1fr; gap: 60px; align-items: center; max-width: 1200px; margin: 0 auto;">
+                <div>
+                    <img src="images/exercise_equipment.jpg" alt="Exercise Equipment" style="width: 100%; border-radius: 10px;">
+                </div>
+                <div>
+                    <p>Find answers to common questions about chiropractic care, our services, insurance, and what to expect during your visit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="faq-container">
+            
+            <!-- General Questions -->
+            <div class="faq-category">
+                <h2>General Questions</h2>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>What should I Expect on my First Visit?</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Chiropractic care is designed to help improve your health and alleviate discomfort. On your first visit, you will be examined and treated. It can take an hour. On subsequent visits, you will always receive your therapies, manipulations, and be able to discuss your case.</p>
+                            <p>Your special coverages in preferred provider groups, HMO's, PPO's, and other insurance plans will be addressed by our friendly staff.</p>
+                            <p>Doctors of Chiropractic utilize only natural methods of health care and do not prescribe any medication, give injections, or perform surgery. At Arizona Sun Chiropractic & Rehab we will work closely with many medical doctors. We will refer you to a medical specialist if your condition falls outside the realm of Chiropractic.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>What is a Chiropractic Adjustment?</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Doctors of chiropractic utilize adjustments to correct misalignments of your spine. An adjustment is a specific manipulation of the vertebral segments of your spine. The adjustments assist in providing proper biomechanics to help alleviate pain and allow for proper functioning of your spine, neurological elements, associated muscles, tendons, and ligaments.</p>
+                            <p>Adjustments may also be performed on the joints of your extremities. Often times shoulder, elbow, wrist, knee, and ankle injuries require correction of minor misalignments as well.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>What other Services do you Provide?</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>In addition to adjustments, Arizona Sun Chiropractic & Rehab utilizes a wide range of modalities to further assist in your treatment program. Moist heat pads, ultrasound, diathermy, ice, massage, nutritional and core exercise instruction may be utilized by your doctor to assist in your healing.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>What are the Costs? Is it Covered by my Insurance?</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Please see our <a href="/fees" style="color: var(--deep-purple); font-weight: 600;">Insurance & Fees</a> page for detailed information about costs and insurance coverage.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>What should I do if I'm involved in an Accident?</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p><strong>$0 out of pocket expense for accident patients.</strong> We will work with the insurance or attorney to settle your bills.</p>
+                            <p>Arizona Sun Chiropractic & Rehab also provides testing and legal documentation for motor vehicle accident injuries to help ensure appropriate settlements.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>What Auto Injury Documentation do you Use?</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Arizona Sun Chiropractic uses state-of-the-art wireless computerized neck and back range of motion testing, muscle testing & tender point testing. The system assimilates the examination information and patient's responses to range of motion, fibromyalgia/tender points, weak muscles and produces multiple professional reports to verify the patients injuries.</p>
+                            <p>With continued testing we will substantiate the patients progress throughout the course of treatment. These examination procedures comply and meet the gold standard put forth by the US Federal Government's Health Care Financing Administration (HCFA).</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Do you work in cooperation with my Doctor?</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>The American College of Surgeons declares that, except as provided by law, there are no ethical or collective impediments to full professional association and cooperation between doctors of chiropractic and medical physicians.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Cost-effectiveness (Chiropractic vs Medical)</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>A 1997 study conducted by Miron Stano at Michigan's Oakland University compared the costs of health care for patients of medicine and patients of chiropractic. By reviewing the insurance claims paid by patients, Stano found that those receiving chiropractic treatment, either by itself or with medical care, had health-care costs averaging $1,000 less than those receiving medical care alone. Furthermore, patients receiving only chiropractic care paid 30% less in total insurance costs than those under the care of a medical doctor.</p>
+                            <p><strong>Patient Satisfaction:</strong> A 1989 survey found that patients receiving care from HMOs in Washington state were three times as likely to report satisfaction with chiropractic care than they were from other health-care providers. A similar study by the Gallup Organization found that 90% of chiropractic patients felt their care was effective.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Specific Conditions -->
+            <div class="faq-category">
+                <h2>Specific Conditions We Treat</h2>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Low Back Pain</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Low back pain is the most commonly treated condition in the chiropractic profession, accounting for over 65% of patient complaints. Several studies reaffirm that chiropractic care is an effective form of care for low back pain management.</p>
+                            <p>In 1993 the Government of Ontario Canada commissioned a report into the safety and effectiveness of chiropractic treatment of lower back pain that concluded overwhelmingly that Chiropractic care was superior. In 1995, a study published in the British Medical Journal compared chiropractic and hospital outpatient management for over 700 patients with low back pain. After three years, those treated by a chiropractor showed an improvement nearly 30% higher than those treated in a hospital.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Headaches</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>There are several types of headaches, including migraine, tension and cervicogenic (arising from the cervical spine). Numerous controlled trials now support the effectiveness of chiropractic treatment for all three.</p>
+                            <p>In a controlled trial conducted by Macquarie University in Australia, 172 migraine sufferers were treated with spinal manipulation therapy for a six-month period. Results showed that over 20% of participants reported a dramatic reduction in the number of migraines experienced after only two months of therapy. The majority of participants reported a marked improvement in the severity of their migraine episodes.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Neck Pain</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>In the past five years, three major studies have concluded that neck manipulation and mobilization are safe and effective methods of treatment for patients with neck pain. The "Quebec Task Force Report", the "RAND Corporation Report" and the "Cochrane Collaboration Systematic Review" have all produced evidence that neck pain is more effectively managed by chiropractic manipulation than treatments commonly administered by medical professionals.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Colic (Infantile)</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Studies suggest that infantile colic, a persistent crying in otherwise healthy babies, may be attributed to problems in the spine. In a study conducted in Denmark of 316 infants with both colic and some form of spinal disturbance, chiropractic treatment over the course of two weeks resulted in a 94% success rate. In 60% of the infants, the symptoms stopped completely; 34% of infants showed significant improvement.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Otitis Media (Middle Ear Infection)</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Otitis media (OM) is an inflammation of the middle ear caused by complications of colds, sore throat and sinusitis. While chiropractic treatment is not advised for the primary treatment of OM, in some cases it has been known to prevent chronic cases.</p>
+                            <p>A 1992 US study examined a two-year-old girl suffering from chronic OM in both ears, despite several routine treatments with antibiotics. After chiropractic care to restore normal range of motion, there was a significant reduction in pain and ear discharge. Further studies are now underway to determine the most effective method of treatment for patients with OM.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Asthma</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>The 1979 New Zealand Commission of Inquiry into Chiropractic found that chiropractic treatment paired with medical care could be an effective way of managing asthma. Studies have shown that patients report relief from symptoms and decreased dependency on medication when receiving chiropractic care for spinal dysfunction.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Enuresis (Bed-wetting)</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Twenty percent of children between the ages of four and five suffer from bed-wetting. While the causes are not entirely known, chiropractors have reported successful treatment in bed wetters with some form of spinal dysfunction. In an Australian study of 171 children between the ages of four and fifteen, chiropractic treatment was found to be effective. Chiropractors believe that combining chiropractic care with other treatment methods would improve results significantly.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <h3>Pelvic Disorders and Dysmenorrhea (Painful Menstruation)</h3>
+                        <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>Studies have found that a variety of gynecological, sexual and bowel disorders may be successfully managed under chiropractic care. A study done by the National College of Chiropractic found that chiropractic care has provided relief in patients suffering from dysmenorrhea (painful menstruation).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>If you are in need of a Gilbert, AZ chiropractor who offers personalized, thorough care in one convenient location, call Arizona Sun Chiropractic and Rehab to begin your recovery process.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/reviews">Patient Reviews</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                    <li><a href="https://www.linkedin.com/in/gilbertchiropractor/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="/auto">Car Accident & Whiplash</a></li>
+                    <li><a href="/work">Work Injuries</a></li>
+                    <li><a href="/techniques">Chiropractic Care</a></li>
+                    <li><a href="/therapy">Rehabilitation</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Service Areas</h3>
+                <ul>
+                    <li>Gilbert, AZ</li>
+                    <li>Chandler, AZ</li>
+                    <li>Mesa, AZ</li>
+                    <li>Tempe, AZ</li>
+                    <li>Queen Creek, AZ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Arizona Sun Chiropractic & Rehab | <a href="/privacy">Privacy Policy</a> · <a href="/sitemap">Site Map</a></p>
+        </div>
+    </footer>
+
+
+    <script>
+        function toggleFaq(element) {
+            const faqItem = element.parentElement;
+            const answer = faqItem.querySelector('.faq-answer');
+            const content = answer.querySelector('.faq-answer-content');
+            
+            // Close all other FAQs
+            document.querySelectorAll('.faq-item').forEach(item => {
+                if (item !== faqItem && item.classList.contains('active')) {
+                    item.classList.remove('active');
+                    item.querySelector('.faq-answer').style.maxHeight = null;
+                }
+            });
+            
+            // Toggle current FAQ
+            faqItem.classList.toggle('active');
+            
+            if (faqItem.classList.contains('active')) {
+                answer.style.maxHeight = content.scrollHeight + 'px';
+            } else {
+                answer.style.maxHeight = null;
+            }
+        }
+    </script>
+</body>
+</html>

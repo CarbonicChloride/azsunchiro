@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Auto accident injury treatment in Gilbert, AZ with $0 out-of-pocket for qualified cases. Same-day appointments and digital range-of-motion testing.">
+    <link rel="canonical" href="https://www.azsunchiro.com/auto">
+    <title>Auto Accident Injury Chiropractor in Gilbert, AZ</title>
+    <link rel="icon" href="images/favicon/azsunchiro.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Merriweather:wght@400;700;900&family=Alex+Brush&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .page-header h1 { color: #eea741 !important; }
+/* Sidebar Layout */
+        .intro-grid { 
+            display: grid; 
+            grid-template-columns: 1fr 2fr; 
+            gap: 60px; 
+            align-items: start; 
+            max-width: 1200px; 
+            margin: 0 auto; 
+        }
+        /* Hero Image */
+        .hero-full { 
+            width: 100%; 
+            height: 420px; 
+            object-fit: cover; 
+            display: block; 
+        }
+        /* 4-Image Grid - better styling */
+        .top-images-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2px;
+            height: 320px;
+            background: #ffffff;
+        }
+        .top-grid-img {
+            position: relative;
+            overflow: hidden;
+            background: #f0f0f0;
+        }
+        .top-grid-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        /* Stat Strip */
+        .stat-strip { 
+            background: #512449; 
+            padding: 50px; 
+            display: grid; 
+            grid-template-columns: repeat(4,1fr); 
+            gap: 20px; 
+            text-align: center; 
+        }
+        .stat-strip .stat-num { 
+            font-family: 'Merriweather', serif; 
+            font-size: 2.8rem; 
+            font-weight: 900; 
+            color: #eea741; 
+            display: block; 
+        }
+        .stat-strip .stat-label { 
+            color: rgba(255,255,255,0.85); 
+            font-size: 0.95rem; 
+            margin-top: 6px; 
+            display: block; 
+        }
+        /* Treatment Steps - numbered panels */
+        .treatment-panels { 
+            display: grid; 
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 28px; 
+            max-width: 1100px; 
+            margin: 0 auto; 
+        }
+        .treatment-panel { 
+            background: #fff; 
+            border-radius: 4px; 
+            overflow: hidden; 
+            border: 1px solid #E8E3D5; 
+        }
+        .treatment-panel-img { 
+            height: 220px; 
+            overflow: hidden; 
+            position: relative; 
+        }
+        .treatment-panel-img img { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+            display: block; 
+        }
+        .treatment-panel-num { 
+            position: absolute; 
+            top: 16px; 
+            left: 16px; 
+            background: #eea741; 
+            color: #512449; 
+            font-family: 'Merriweather', serif; 
+            font-weight: 900; 
+            font-size: 1.1rem; 
+            width: 38px; 
+            height: 38px; 
+            border-radius: 4px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+        }
+        .treatment-panel-body { 
+            padding: 24px 26px 28px; 
+        }
+        .treatment-panel-body h3 { 
+            font-family: 'Merriweather', serif; 
+            font-size: 1.2rem; 
+            color: #512449; 
+            margin-bottom: 12px; 
+        }
+        .treatment-panel-body p { 
+            font-size: 0.93rem; 
+            color: #666; 
+            line-height: 1.75; 
+            margin-bottom: 14px; 
+        }
+        /* Video Section */
+        .video-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .video-container h2 {
+            font-family: 'Merriweather', serif;
+            font-size: 2.4rem;
+            color: #512449;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .video-wrapper {
+            border-radius: 4px;
+            overflow: hidden;
+            border: 1px solid #E8E3D5;
+        }
+        /* Steps Cards */
+        .step-card {
+            background: #F8F5ED;
+            padding: 35px 40px;
+            border-radius: 4px;
+            margin-bottom: 25px;
+            border: 1px solid #E8E3D5;
+        }
+        .step-card h3 {
+            font-family: 'Merriweather', serif;
+            font-size: 1.6rem;
+            color: #512449;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .step-number {
+            width: 42px;
+            height: 42px;
+            background: #eea741;
+            color: #512449;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+        .step-card p {
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+        .step-card ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+        .step-card li {
+            padding: 8px 0;
+            padding-left: 28px;
+            position: relative;
+            color: #666;
+            line-height: 1.6;
+        }
+        .step-card li::before {
+            content: '';
+            position: absolute;
+            left: 2px;
+            top: 17px;
+            width: 7px;
+            height: 7px;
+            background: #eea741;
+            border-radius: 1px;
+        }
+        /* CTA Banner */
+        .cta-banner { 
+            background: #512449; 
+            padding: 80px 50px; 
+            display: grid; 
+            grid-template-columns: 1fr 1fr; 
+            gap: 60px; 
+            align-items: center; 
+        }
+        .cta-banner-text h2 { 
+            font-family: 'Merriweather', serif; 
+            font-size: 2.2rem; 
+            color: #eea741; 
+            margin-bottom: 18px; 
+        }
+        .cta-banner-text p { 
+            color: rgba(255,255,255,0.88); 
+            font-size: 1.05rem; 
+            line-height: 1.8; 
+            margin-bottom: 24px; 
+        }
+        @media (max-width: 1000px) {
+            .intro-grid { grid-template-columns: 1fr; }
+            .treatment-panels { grid-template-columns: 1fr; }
+            .stat-strip { grid-template-columns: 1fr 1fr; }
+            .cta-banner { grid-template-columns: 1fr; }
+            .top-images-grid { grid-template-columns: repeat(2, 1fr); height: auto; }
+            .top-grid-img { height: 200px; }
+        }
+    </style>
+
+    <!-- Business reference — full definition lives on the homepage/about page -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalBusiness",
+      "@id": "https://www.azsunchiro.com"
+    }
+    </script>
+
+    <!-- MedicalWebPage Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalWebPage",
+      "name": "Auto Accident Injuries",
+      "url": "https://www.azsunchiro.com/auto",
+      "about": {
+        "@type": "MedicalTherapy",
+        "name": "Auto Accident Injury Chiropractic Treatment",
+        "description": "Chiropractic care for car accident injuries including whiplash, neck pain, and back pain, using digital range of motion testing and documentation for insurance and legal purposes."
+      },
+      "specialty": "https://en.wikipedia.org/wiki/Chiropractic",
+      "author": {
+        "@id": "https://www.azsunchiro.com/about#physician"
+      },
+      "publisher": {
+        "@id": "https://www.azsunchiro.com"
+      },
+      "reviewedBy": {
+        "@id": "https://www.azsunchiro.com/about#physician"
+      },
+      "lastReviewed": "2026-07-25"
+    }
+    </script>
+
+    <!-- BreadcrumbList Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.azsunchiro.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Injuries & Conditions", "item": "https://www.azsunchiro.com/auto" },
+        { "@type": "ListItem", "position": 3, "name": "Auto Accident Injuries", "item": "https://www.azsunchiro.com/auto" }
+      ]
+    }
+    </script>
+
+    <!-- HowTo Schema — What To Do After An Auto Accident -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "What To Do After An Auto Accident",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Immediately After Auto Accident",
+          "text": "Do not admit fault for the auto accident. Call police, don't move vehicles, exchange basic insurance information with the other driver, take pictures of the accident scene and damage, notify your insurance company, remove valuable items from the vehicle if being towed, and know where your vehicle is being towed."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Seek Chiropractic Attention",
+          "text": "See a chiropractor within 24 to 48 hours. Symptoms such as pain, discomfort, dizziness, or numbness may appear in the days following the accident, so it is best to get checked immediately."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Take Pictures",
+          "text": "Have someone take pictures of your auto accident injuries. Photos serve as valuable evidence if you have trouble getting a settlement from the insurance company."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Take Notes",
+          "text": "Take detailed notes regarding your chiropractic and medical treatment. Record the names and addresses of any chiropractors or other professionals you were referred to, and keep receipts for medications or assistive devices."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Get the Police Report",
+          "text": "Obtain a copy of the police report to verify that all facts regarding the accident are correct. Errors or omissions could delay your bodily injury settlement."
+        }
+      ]
+    }
+    </script>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-X29X4YPZ3J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-X29X4YPZ3J');
+    </script>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <span><a href="/contact" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(480) 222-6059</a></span>
+                <span><a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Gilbert, AZ</a></span>
+            </div>
+            <div>
+                <a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" class="reviews-link"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>Leave Us A Review</a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <a href="/" class="logo" style="flex-direction: row; align-items: center; gap: 14px;">
+                <img src="/images/azsunlogo.png" alt="Arizona Sun Chiropractic Logo" width="70" height="70" style="height: 70px; width: 70px; display: block; flex-shrink: 0; object-fit: contain;">
+                <div style="display: flex; flex-direction: column; align-items: flex-start; line-height: 1;">
+                    <span class="main-line">Arizona <span class="highlight">Sun</span></span>
+                    <span class="sub-line">Chiropractic & Rehab</span>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li class="dropdown">
+                        <a href="#injuries">Injuries & Conditions ▾</a>
+                        <div class="dropdown-content">
+                            <a href="/auto">Auto Injuries</a>
+                            <a href="/work">Work Injuries</a>
+                            <a href="/whiplash">Whiplash</a>
+                            <a href="/neck-pain">Neck Pain</a>
+                            <a href="/back-pain">Back Pain</a>
+                            <a href="/headaches">Headaches & Migraines</a>
+                            <a href="/shoulder-pain">Shoulder Pain</a>
+                            <a href="/knee-pain">Knee Pain</a>
+                            <a href="/ankle-pain">Ankle Pain</a>
+                            <a href="/elbow-pain">Elbow Pain</a>
+                            <a href="/sciatica">Sciatica</a>
+                            <a href="/pregnancy">Pregnancy Care</a>
+                        </div>
+                    </li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+    <section class="page-header">
+        <h1>Auto Accident Injuries</h1>
+        <p>Same-day appointments • $0 out-of-pocket expense</p>
+    </section>
+    <!-- 4 IMAGES GRID - MOVED TO TOP -->
+    <section style="padding: 0; background: white;">
+        <div class="top-images-grid">
+            <div class="top-grid-img">
+                <img src="images/auto-crash-damage.jpg" alt="Car accident damage">
+            </div>
+            <div class="top-grid-img">
+                <img src="images/auto-neck-pain.jpg" alt="Patient with neck pain">
+            </div>
+            <div class="top-grid-img">
+                <img src="images/auto-xray-spine.jpg" alt="Spine x-ray examination">
+            </div>
+            <div class="top-grid-img">
+                <img src="images/auto-treatment-table.jpg" alt="Chiropractic treatment">
+            </div>
+        </div>
+    </section>
+    <!-- SECTION 1 — SIDEBAR LEFT, MAIN CONTENT RIGHT -->
+    <section style="padding: 80px 50px; background: #F8F5ED;">
+        <div class="intro-grid">
+            <!-- Sidebar LEFT -->
+            <div style="display: flex; flex-direction: column; gap: 24px;">
+                <div style="background: #512449; padding: 35px; border-radius: 4px; text-align: center; color: white;">
+                    <p style="font-family: 'Merriweather', serif; font-weight: 700; font-size: 1.8rem; margin-bottom: 15px; color: #eea741;">Same-Day Treatment</p>
+                    <p style="margin-bottom: 25px; opacity: 0.95;">$0 out-of-pocket for auto injury patients. No copays or fees at time of service.</p>
+                    <a href="tel:4802226059" style="background: #eea741; color: #512449; display: inline-block; padding: 18px 32px; border-radius: 4px; text-decoration: none; font-weight: 700; font-size: 1.2rem; margin-bottom: 15px;">(480) 222-6059</a>
+                    <p style="font-size: 0.9rem; opacity: 0.8;">Or</p>
+                    <a href="/newpatient" style="display: inline-block; color: #eea741; text-decoration: underline; margin-top: 10px;">New Patient Forms →</a>
+                </div>
+                <div style="background: white; border-radius: 4px; overflow: hidden; border: 1px solid #E8E3D5;">
+                    <img src="images/dr-wright-headshot.jpg" alt="Dr. Brian Wright DC" style="width:100%; height:220px; object-fit:cover; display:block;">
+                    <div style="padding: 20px 22px;">
+                        <p style="font-family: 'Merriweather', serif; font-size: 1.05rem; color: #512449; font-weight: 700; margin-bottom: 4px;">Dr Brian Wright, DC</p>
+                        <p style="font-size: 0.9rem; color: #6b6b6b; margin-bottom: 10px;">20+ Years Experience &bull; Gilbert, AZ</p>
+                        <a href="/about" style="font-size: 0.9rem; color: #eea741; font-weight: 600; text-decoration: none;">Meet Dr Wright →</a>
+                    </div>
+                </div>
+                <div style="background: #eea741; border-radius: 4px; padding: 26px 28px;">
+                    <p style="font-family: 'Merriweather', serif; font-weight: 700; color: #512449; font-size: 1rem; margin-bottom: 16px;">Why Choose Us?</p>
+                    <ul style="list-style: none; padding: 0; margin: 0;">
+                        <li style="padding: 7px 0 7px 22px; position: relative; color: #512449; font-size: 0.92rem;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position:absolute; left:0; top:50%; margin-top:-7px;"><polyline points="20 6 9 17 4 12"/></svg>$0 out-of-pocket cost</li>
+                        <li style="padding: 7px 0 7px 22px; position: relative; color: #512449; font-size: 0.92rem;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position:absolute; left:0; top:50%; margin-top:-7px;"><polyline points="20 6 9 17 4 12"/></svg>Same-day appointments</li>
+                        <li style="padding: 7px 0 7px 22px; position: relative; color: #512449; font-size: 0.92rem;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position:absolute; left:0; top:50%; margin-top:-7px;"><polyline points="20 6 9 17 4 12"/></svg>Digital injury documentation</li>
+                        <li style="padding: 7px 0 7px 22px; position: relative; color: #512449; font-size: 0.92rem;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position:absolute; left:0; top:50%; margin-top:-7px;"><polyline points="20 6 9 17 4 12"/></svg>Legal documentation support</li>
+                        <li style="padding: 7px 0 7px 22px; position: relative; color: #512449; font-size: 0.92rem;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position:absolute; left:0; top:50%; margin-top:-7px;"><polyline points="20 6 9 17 4 12"/></svg>20+ years treating auto injuries</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Main content RIGHT -->
+            <div>
+                <h2 style="font-family: 'Merriweather', serif; font-size: 2.2rem; color: #512449; margin-bottom: 25px;">Immediate Care When You Need It Most</h2>
+                <p style="font-size: 1.05rem; color: #666666; line-height: 1.8; margin-bottom: 20px;">Dr Wright is the sole owner of Arizona Sun Chiropractic & Rehab. This allows him to take a personal approach to every patient he treats. The doctor has treated auto injuries for over 20 years with a compassionate understanding of the complex physical and emotional trauma associated with a car accident.</p>
+                
+                <p style="font-size: 1.05rem; color: #666666; line-height: 1.8; margin-bottom: 20px;">When involved in an auto accident, Dr Wright's number one priority is to admit the patient for <strong>immediate same day treatment</strong> to ease the pain and inflammation while allowing the body to start the healing process.</p>
+                <p style="font-size: 1.05rem; color: #666666; line-height: 1.8; margin-bottom: 30px;">To ease the stress of medical bills, we offer <strong>$0 out of pocket expense</strong> for auto accident patients. There are no copay or fees at time of service. We will wait until you have reached pre-accident wellness to send out bills and notes to the insurance or attorney.</p>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px;">
+                    <ul style="list-style: none; padding-left: 0; margin: 0;">
+                        <li style="padding: 10px 0 10px 30px; position: relative; color: #666666; font-size: 1rem; border-bottom: 1px solid #ede6e0;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position:absolute; left:0; top:50%; margin-top:-7px; color: #eea741;"><polyline points="20 6 9 17 4 12"/></svg>Same-day appointments</li>
+                        <li style="padding: 10px 0 10px 30px; position: relative; color: #666666; font-size: 1rem; border-bottom: 1px solid #ede6e0;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position:absolute; left:0; top:50%; margin-top:-7px; color: #eea741;"><polyline points="20 6 9 17 4 12"/></svg>Digital range of motion testing</li>
+                        <li style="padding: 10px 0 10px 30px; position: relative; color: #666666; font-size: 1rem;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position:absolute; left:0; top:50%; margin-top:-7px; color: #eea741;"><polyline points="20 6 9 17 4 12"/></svg>Complete legal documentation</li>
+                    </ul>
+                    <ul style="list-style: none; padding-left: 0; margin: 0;">
+                        <li style="padding: 10px 0 10px 30px; position: relative; color: #666666; font-size: 1rem; border-bottom: 1px solid #ede6e0;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position:absolute; left:0; top:50%; margin-top:-7px; color: #eea741;"><polyline points="20 6 9 17 4 12"/></svg>$0 out-of-pocket expense</li>
+                        <li style="padding: 10px 0 10px 30px; position: relative; color: #666666; font-size: 1rem; border-bottom: 1px solid #ede6e0;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position:absolute; left:0; top:50%; margin-top:-7px; color: #eea741;"><polyline points="20 6 9 17 4 12"/></svg>Comprehensive rehabilitation</li>
+                        <li style="padding: 10px 0 10px 30px; position: relative; color: #666666; font-size: 1rem;"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="position:absolute; left:0; top:50%; margin-top:-7px; color: #eea741;"><polyline points="20 6 9 17 4 12"/></svg>Insurance billing handled</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FULL-WIDTH HERO IMAGE -->
+    <div style="overflow: hidden; max-height: 420px; line-height: 0;">
+        <img src="images/auto-doctor-consultation.jpg" alt="Dr Wright consulting with auto injury patient" class="hero-full">
+    </div>
+    <!-- STAT STRIP -->
+    <div class="stat-strip">
+        <div><span class="stat-num">20+</span><span class="stat-label">Years Treating Auto Injuries</span></div>
+        <div><span class="stat-num">$0</span><span class="stat-label">Out-of-Pocket Expense</span></div>
+        <div><span class="stat-num">Same Day</span><span class="stat-label">Appointments Available</span></div>
+        <div><span class="stat-num">Digital</span><span class="stat-label">Injury Documentation</span></div>
+    </div>
+    <!-- TREATMENT APPROACH: 3 NUMBERED PANELS -->
+    <section style="padding: 90px 50px; background: #F8F5ED;">
+        <div style="max-width: 1100px; margin: 0 auto;">
+            <h2 style="font-family: 'Merriweather', serif; font-size: 2.4rem; color: #512449; text-align: center; margin-bottom: 12px;">Our Treatment Approach</h2>
+            <p style="text-align: center; color: #6b6b6b; font-size: 1.05rem; max-width: 620px; margin: 0 auto 50px;">Comprehensive care from day one through complete recovery.</p>
+            <div class="treatment-panels">
+                <div class="treatment-panel">
+                    <div class="treatment-panel-img">
+                        <img src="images/auto-digital-range.jpg" alt="Digital range of motion testing">
+                        <div class="treatment-panel-num">1</div>
+                    </div>
+                    <div class="treatment-panel-body">
+                        <h3>Digital Testing & Documentation</h3>
+                        <p>Computer range of motion technology documents your neck and back injuries from the car accident. Muscle testing measures the strength of injured muscle groups. Standard questionnaires track objective findings throughout the healing process.</p>
+                    </div>
+                </div>
+                <div class="treatment-panel">
+                    <div class="treatment-panel-img">
+                        <img src="images/auto-adjustment.jpg" alt="Spinal adjustment">
+                        <div class="treatment-panel-num">2</div>
+                    </div>
+                    <div class="treatment-panel-body">
+                        <h3>Chiropractic Care</h3>
+                        <p>Gentle adjustments restore proper alignment and reduce pain. Our approach is tailored to your specific injuries and comfort level, using techniques that are safe and effective for auto accident trauma.</p>
+                    </div>
+                </div>
+                <div class="treatment-panel">
+                    <div class="treatment-panel-img">
+                        <img src="images/auto-rehab.jpg" alt="Physical rehabilitation">
+                        <div class="treatment-panel-num">3</div>
+                    </div>
+                    <div class="treatment-panel-body">
+                        <h3>Physical Medicine & Rehab</h3>
+                        <p>Rehabilitation exercises speed recovery and restore full function. We provide specialized auto injury rehabilitation protocols to get you back to 100% as quickly as possible.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- VIDEO SECTION -->
+    <section style="padding: 80px 50px; background: #FDFCF8;">
+        <div class="video-container">
+            <h2>Understanding Auto Injury Treatment</h2>
+            <div class="video-wrapper">
+                <script src="https://fast.wistia.com/player.js" async></script>
+                <script src="https://fast.wistia.com/embed/dy46eawi47.js" async type="module"></script>
+                <style>
+                    wistia-player[media-id='dy46eawi47']:not(:defined) { 
+                        background: center / contain no-repeat url('https://fast.wistia.com/embed/medias/dy46eawi47/swatch'); 
+                        display: block; 
+                        filter: blur(5px); 
+                        padding-top: 56.25%; 
+                    }
+                </style>
+                <wistia-player media-id="dy46eawi47" aspect="1.7777777777777777"></wistia-player>
+            </div>
+        </div>
+    </section>
+    <!-- STEPS SECTION -->
+    <section style="padding: 80px 50px; background: white;">
+        <div style="max-width: 1000px; margin: 0 auto;">
+            <h2 style="font-family: 'Merriweather', serif; font-size: 2.4rem; color: #512449; text-align: center; margin-bottom: 12px;">What To Do After An Auto Accident</h2>
+            <p style="text-align: center; color: #6b6b6b; font-size: 1.05rem; max-width: 720px; margin: 0 auto 50px;">Whether or not you've been in an auto accident, we recommend that you read the following:</p>
+            <div class="step-card">
+                <h3><span class="step-number">1</span>Immediately After Auto Accident</h3>
+                <p><strong>Do not admit fault</strong> for the auto accident — not to the other party, your passengers, the police, witnesses, or your auto insurance agent. Even if you suspect you may have been at least partially to blame, do not admit wrongdoing or sign anything.</p>
+                <ul>
+                    <li>Call Police</li>
+                    <li>Don't move vehicles</li>
+                    <li>Exchange basic insurance information with the other driver</li>
+                    <li>Take pictures of the accident scene and damage to your vehicle</li>
+                    <li>Notify your insurance company</li>
+                    <li>Remove all valuable items from vehicle if being towed</li>
+                    <li>Know where your vehicle is being towed</li>
+                </ul>
+            </div>
+            <div class="step-card">
+                <h3><span class="step-number">2</span>Seek Chiropractic Attention</h3>
+                <p>See Dr Wright <strong>within 24 to 48 hours</strong>. Although you may feel fine now, symptoms such as pain, discomfort, dizziness, or numbness may appear in the days following the auto accident. It is best to get checked immediately.</p>
+            </div>
+            <div class="step-card">
+                <h3><span class="step-number">3</span>Take Pictures</h3>
+                <p>Ask a friend to take pictures of your auto accident injuries. If you have trouble getting a settlement from the insurance company, photos will be valuable evidence for your case.</p>
+            </div>
+            <div class="step-card">
+                <h3><span class="step-number">4</span>Take Notes</h3>
+                <p>Take detailed notes regarding your chiropractic and medical treatment. Jot down the names and addresses of any chiropractors or other professionals you were referred to. Keep receipts for medications or assistive devices.</p>
+            </div>
+            <div class="step-card">
+                <h3><span class="step-number">5</span>Get the Police Report</h3>
+                <p>Obtain a copy of the police report to verify that all facts regarding the accident are correct. Errors or omissions could delay your bodily injury settlement.</p>
+            </div>
+        </div>
+    </section>
+    <!-- CTA BANNER -->
+    <div class="cta-banner">
+        <div class="cta-banner-text">
+            <h2>Don't Wait – Get Treatment Today</h2>
+            <p>Same-day appointments available. Call now or request an appointment online.</p>
+            <p>We understand the physical and emotional trauma from auto accidents. Let us help you start your recovery today with $0 out-of-pocket expense.</p>
+            <a href="tel:4802226059" style="background: #eea741; color: #512449; display: inline-block; padding: 18px 44px; border-radius: 4px; text-decoration: none; font-weight: 700; font-size: 1.25rem; margin-right: 16px; margin-bottom: 12px;">(480) 222-6059</a>
+            <a href="/newpatient" style="display: inline-block; color: rgba(255,255,255,0.85); text-decoration: underline; font-size: 1rem; vertical-align: middle;">New Patient Forms →</a>
+        </div>
+        <div style="border-radius: 4px; overflow: hidden; height: 320px;">
+            <img src="images/auto-office-interior.jpg" alt="Arizona Sun Chiropractic office" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </div>
+    </div>
+    <div id="appointmentModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Request an Appointment</h2>
+                <span class="close" onclick="closeAppointmentModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <iframe src="appointment.html" title="Request an Appointment"></iframe>
+            </div>
+        </div>
+    </div>
+    
+    <section class="related-conditions" style="padding: 60px 50px; background:#fff; border-top:1px solid #E8E3D5;">
+        <div style="max-width:1200px;margin:0 auto;">
+            <h2 style="font-family:'Merriweather',serif;font-size:1.9rem;color:#512449;margin-bottom:14px;">Related Conditions We Treat</h2>
+            <p style="color:#666;line-height:1.8;max-width:760px;margin-bottom:20px;">Explore other injuries and conditions our Gilbert, AZ chiropractor treats, or <a href="/contact" style="color:#512449;font-weight:600;">contact us</a> to schedule a same-day appointment.</p>
+            <div><a href="/whiplash" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Whiplash</a><a href="/neck-pain" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Neck Pain</a><a href="/back-pain" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Back Pain</a><a href="/work" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Work Injuries</a></div>
+        </div>
+    </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>If you are in need of a Gilbert, AZ chiropractor who offers personalized, thorough care in one convenient location, call Arizona Sun Chiropractic and Rehab to begin your recovery process.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/reviews">Patient Reviews</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                    <li><a href="https://www.linkedin.com/in/gilbertchiropractor/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="/auto">Car Accident & Whiplash</a></li>
+                    <li><a href="/work">Work Injuries</a></li>
+                    <li><a href="/techniques">Chiropractic Care</a></li>
+                    <li><a href="/therapy">Rehabilitation</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Service Areas</h3>
+                <ul>
+                    <li>Gilbert, AZ</li>
+                    <li>Chandler, AZ</li>
+                    <li>Mesa, AZ</li>
+                    <li>Tempe, AZ</li>
+                    <li>Queen Creek, AZ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Arizona Sun Chiropractic & Rehab | <a href="/privacy">Privacy Policy</a> · <a href="/sitemap">Site Map</a></p>
+        </div>
+    </footer>
+
+    <script>
+        function openAppointmentModal() {
+            document.getElementById('appointmentModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+        function closeAppointmentModal() {
+            document.getElementById('appointmentModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        window.onclick = function(event) {
+            if (event.target == document.getElementById('appointmentModal')) {
+                closeAppointmentModal();
+            }
+        }
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') closeAppointmentModal();
+        });
+    </script>
+</body>
+</html>
+<!-- Inserted by https://fast.wistia.com/player.js -->
+<script type="application/ld+json">
+{"@context":"http://schema.org/","@id":"https://fast.wistia.net/embed/iframe/dy46eawi47","@type":"VideoObject","duration":"PT1M18S","name":"Whiplash Injury Animation   Chiropractic Experts Irvine Orange County","thumbnailUrl":"https://embed-ssl.wistia.com/deliveries/2964d58be172ca397b90f41f2dd301cb.jpg?image_crop_resized=640x360","embedUrl":"https://fast.wistia.net/embed/iframe/dy46eawi47","uploadDate":"2026-02-03T04:58:06.000Z","description":"a Wrightkl's first folder video","contentUrl":"https://embed-ssl.wistia.com/deliveries/778d987d1d5036a9aace72a835de7ed811ca67ea.m3u8","transcript":"Welcome to this video demonstration of whiplash.\n\nWhiplash, also known as cervical acceleration deceleration syndrome, can be described in four phases.\n\nIn phase one, the seat impacts the torso.\n\nThe head position increases vertically, and an abnormal S curve develops in the cervical spine.\n\nIn phase two, the neck hyperextends and the head strikes the seat. This causes injury to the tissues of the front of the neck. Phase three occurs when the passenger moves forward, rebounding from the seat, followed by a forward acceleration of the head. In the final phase, the seat belt restrains the torso. The head however continues forward, forcing the neck into hyperflexion. This injures tissues of the back of the neck. It is widely considered the most damaging phase.","hasPart":[{"@type":"Clip","endOffset":13,"name":"Introduction to Whiplash","startOffset":9,"url":"https://azsunchiro.com/auto?wtime=9s"},{"@type":"Clip","endOffset":23,"name":"Understanding the Phases of Whiplash","startOffset":13,"url":"https://azsunchiro.com/auto?wtime=13s"},{"@type":"Clip","endOffset":34,"name":"Phase One: Initial Impact","startOffset":23,"url":"https://azsunchiro.com/auto?wtime=34s"},{"@type":"Clip","endOffset":78,"name":"Phases Two to Four: The Mechanism of Injury","startOffset":34,"url":"https://azsunchiro.com/auto?wtime=34s"}]}</script>

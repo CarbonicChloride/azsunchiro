@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chiropractic insurance and fees in Gilbert, AZ. $0 out-of-pocket for qualified auto and work injuries. Most PPO plans, Medicare, and cash discounts accepted.">
+    <link rel="canonical" href="https://www.azsunchiro.com/fees">
+    <title>Chiropractic Insurance & Fees in Gilbert, AZ | Arizona Sun</title>
+    
+    <!-- Resource Hints & Preconnect for External Domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://www.googletagmanager.com">
+
+    <link rel="icon" href="images/favicon/azsunchiro.ico" type="image/x-icon">
+
+    <!-- Optimized Font Loading with font-display: swap to fix CLS and LCP -->
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Merriweather:wght@400;700;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <style>
+        /* Reserve space for images to prevent layout shifts (CLS fix) */
+        .logo img {
+            width: 70px;
+            height: 70px;
+            aspect-ratio: 1 / 1;
+        }
+
+        /* Header & Background Overrides */
+        .page-header h1 {
+            color: #eea741 !important;
+        }
+        
+        body, .services, .testimonials-section {
+            background: #FFFAEB !important;
+        }
+        
+        /* Fees Section */
+        .fees-intro {
+            padding: 80px 50px;
+            background: #F8F5ED;
+            text-align: center;
+        }
+
+        .fees-intro h2 {
+            font-family: 'Merriweather', serif;
+            font-size: 2.5rem;
+            color: var(--deep-purple);
+            margin-bottom: 30px;
+            line-height: 1.3;
+        }
+
+        .fees-intro p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 900px;
+            margin: 0 auto 20px;
+            line-height: 1.8;
+        }
+
+        /* No Cost Section */
+        .no-cost-section {
+            padding: 80px 50px;
+            background: var(--deep-purple);
+            color: #ffffff;
+        }
+
+        .no-cost-content {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .no-cost-content h3 {
+            font-family: 'Merriweather', serif;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .no-cost-list {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 35px 40px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .no-cost-list ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .no-cost-list li {
+            padding: 15px 0 15px 35px;
+            position: relative;
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+
+        .no-cost-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--golden-yellow);
+            font-weight: bold;
+            font-size: 1.3rem;
+        }
+
+        /* Insurance Grid */
+        .insurance-section {
+            padding: 100px 50px;
+            background: #FDFCF8;
+        }
+
+        .insurance-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 15px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .insurance-item { background: #F8F5ED; padding: 20px 25px; border: 1px solid var(--light-gray); border-radius: 8px; font-weight: 500; color: var(--text-dark); transition: border-color 0.3s ease; }
+
+        .insurance-item:hover { border-color: var(--golden-yellow); }
+
+        /* Cash Fees */
+        .cash-fees {
+            padding: 80px 50px;
+            background: var(--golden-yellow);
+            text-align: center;
+        }
+
+        .cash-fees h3 {
+            font-family: 'Merriweather', serif;
+            font-size: 2.2rem;
+            color: var(--deep-purple);
+            margin-bottom: 20px;
+        }
+
+        .cash-fees p {
+            font-size: 1.2rem;
+            color: var(--deep-purple);
+            font-weight: 600;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 80px 50px;
+            background: #512449;
+            text-align: center;
+        }
+
+        .cta-section .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .cta-section h2 {
+            font-family: 'Merriweather', serif;
+            font-size: 2.5rem;
+            color: #FFFFFF;
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+
+        .cta-section p {
+            font-size: 1.15rem;
+            color: #FFFFFF;
+            margin-bottom: 35px;
+            line-height: 1.6;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-section .btn-primary {
+            background: #eea741;
+            color: #512449;
+            padding: 12px 28px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+        }
+
+        .cta-section .btn-secondary {
+            background: transparent;
+            color: #FFFFFF;
+            border: 2px solid #FFFFFF;
+            padding: 12px 28px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease, color 0.3s ease;
+        }
+
+        .cta-section .btn-secondary:hover {
+            background: #FFFFFF;
+            color: #512449;
+        }
+
+        @media (max-width: 768px) {
+            .fees-intro,
+            .no-cost-section,
+            .insurance-section,
+            .cash-fees,
+            .cta-section {
+                padding: 60px 30px;
+            }
+
+            .insurance-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-section h2 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalBusiness",
+      "@id": "https://www.azsunchiro.com",
+      "priceRange": "$$",
+      "paymentAccepted": ["Cash", "Insurance"]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalWebPage",
+      "name": "Insurance & Fees",
+      "url": "https://www.azsunchiro.com/fees",
+      "about": { "@id": "https://www.azsunchiro.com" },
+      "publisher": { "@id": "https://www.azsunchiro.com" },
+      "reviewedBy": { "@id": "https://www.azsunchiro.com/about#physician" },
+      "lastReviewed": "2026-07-25"
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.azsunchiro.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Insurance & Fees", "item": "https://www.azsunchiro.com/fees" }
+      ]
+    }
+    </script>
+
+    <!-- Deferred Google Analytics to prevent render blocking -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-X29X4YPZ3J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-X29X4YPZ3J');
+    </script>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <span><a href="/contact" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(480) 222-6059</a></span>
+                <span><a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Gilbert, AZ</a></span>
+            </div>
+            <div>
+                <a href="https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.3202375,-111.7786329,17z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v" target="_blank" rel="noopener noreferrer" class="reviews-link"><svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink:0;vertical-align:-3px;margin-right:2px"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>Leave Us A Review</a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="header-content">
+            <a href="/" class="logo" style="flex-direction: row; align-items: center; gap: 14px;">
+                <img src="/images/azsunlogo.png" alt="Arizona Sun Chiropractic Logo" width="70" height="70" style="height: 70px; width: 70px; display: block; flex-shrink: 0; object-fit: contain;">
+                <div style="display: flex; flex-direction: column; align-items: flex-start; line-height: 1;">
+                    <span class="main-line">Arizona <span class="highlight">Sun</span></span>
+                    <span class="sub-line">Chiropractic & Rehab</span>
+                </div>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li class="dropdown">
+                        <a href="#injuries">Injuries & Conditions ▾</a>
+                        <div class="dropdown-content">
+                            <a href="/auto">Auto Injuries</a>
+                            <a href="/work">Work Injuries</a>
+                            <a href="/whiplash">Whiplash</a>
+                            <a href="/neck-pain">Neck Pain</a>
+                            <a href="/back-pain">Back Pain</a>
+                            <a href="/headaches">Headaches & Migraines</a>
+                            <a href="/shoulder-pain">Shoulder Pain</a>
+                            <a href="/knee-pain">Knee Pain</a>
+                            <a href="/ankle-pain">Ankle Pain</a>
+                            <a href="/elbow-pain">Elbow Pain</a>
+                            <a href="/sciatica">Sciatica</a>
+                            <a href="/pregnancy">Pregnancy Care</a>
+                        </div>
+                    </li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Insurance & Fees</h1>
+        <p>An Incredible Investment in a Preventative Approach to Overall Health</p>
+    </section>
+
+    <!-- Introduction -->
+    <section class="fees-intro">
+        <div class="container">
+            <h2>Your Health is Worth the Investment</h2>
+            <p>Dr. Wright offers a total health system that strengthens the core and improves the natural healing power of your body to combat and prevent disease – so you can perform at your physical and mental best.</p>
+            <p>When you visit Dr. Wright at the Gilbert Chiropractic clinic, he will show you just how easy and affordable an investment in chiropractic care can be.</p>
+        </div>
+    </section>
+
+    <!-- No Cost Section -->
+    <section class="no-cost-section">
+        <div class="container">
+            <div class="no-cost-content">
+                <h3>$0 Out-of-Pocket for Qualified Patients</h3>
+                <div class="no-cost-list">
+                    <ul>
+                        <li><strong>No Up Front Cost for Motor Vehicle Injuries</strong> – We wait for insurance payment with qualified insurance.</li>
+                        <li><strong>No Up Front Cost for Slip & Falls</strong> – We wait for insurance payment with qualified insurance.</li>
+                        <li><strong>No Up Front Cost for Worker Compensation Claims</strong> – We wait for insurance payment with qualified insurance.</li>
+                        <li><strong>Preferred In-Network Provider</strong> for many popular Insurance Carriers (full list below).</li>
+                        <li><strong>Cash Plans Welcome</strong> and made affordable.</li>
+                    </ul>
+                    <p style="margin-top: 25px; text-align: center; font-style: italic; opacity: 0.9;">Please call for Insurance Details: (480) 222-6059</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insurance Carriers -->
+    <section class="insurance-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">We Accept</div>
+                <h2 class="section-title">Contracted Insurance Carriers</h2>
+            </div>
+
+            <div class="insurance-grid">
+                <div class="insurance-item">All PPO Plans</div>
+                <div class="insurance-item">Aetna</div>
+                <div class="insurance-item">Banner Healthcare</div>
+                <div class="insurance-item">Blue Cross / Blue Shield</div>
+                <div class="insurance-item">CIGNA</div>
+                <div class="insurance-item">Evolutions Health</div>
+                <div class="insurance-item">First Health</div>
+                <div class="insurance-item">Health Net</div>
+                <div class="insurance-item">Health Net of Arizona</div>
+                <div class="insurance-item">Humana</div>
+                <div class="insurance-item">Medicare</div>
+                <div class="insurance-item">Med Pay (Auto Insurance)</div>
+                <div class="insurance-item">Multiplan / PHCS</div>
+                <div class="insurance-item">Auto Insurance (3rd Party)</div>
+                <div class="insurance-item">United Health Care</div>
+                <div class="insurance-item"><strong>And Many More!</strong></div>
+            </div>
+
+            <p style="text-align: center; margin-top: 40px; font-size: 1.1rem; color: var(--text-light);">
+                Don't see your insurance? <strong>Call for details:</strong> <a href="tel:4802226059" style="color: var(--deep-purple); font-weight: 600;">(480) 222-6059</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Cash Fees -->
+    <section class="cash-fees">
+        <div class="container">
+            <h3>Cash Fees</h3>
+            <p>Ask about our Time of Service Cash Discount!</p>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Invest in Your Health?</h2>
+            <p>Contact us today to verify your insurance or discuss our affordable cash payment options.</p>
+            <a href="tel:4802226059" class="btn-primary">(480) 222-6059</a>
+        </div>
+    </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>If you are in need of a Gilbert, AZ chiropractor who offers personalized, thorough care in one convenient location, call Arizona Sun Chiropractic and Rehab to begin your recovery process.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/about">About Dr. Wright</a></li>
+                    <li><a href="/office">Our Office</a></li>
+                    <li><a href="/fees">Insurance & Fees</a></li>
+                    <li><a href="/faq">FAQ</a></li>
+                    <li><a href="/reviews">Patient Reviews</a></li>
+                    <li><a href="/contact">Contact Us</a></li>
+                    <li><a href="https://www.linkedin.com/in/gilbertchiropractor/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="/auto">Car Accident & Whiplash</a></li>
+                    <li><a href="/work">Work Injuries</a></li>
+                    <li><a href="/techniques">Chiropractic Care</a></li>
+                    <li><a href="/therapy">Rehabilitation</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Service Areas</h3>
+                <ul>
+                    <li>Gilbert, AZ</li>
+                    <li>Chandler, AZ</li>
+                    <li>Mesa, AZ</li>
+                    <li>Tempe, AZ</li>
+                    <li>Queen Creek, AZ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Arizona Sun Chiropractic & Rehab | <a href="/privacy">Privacy Policy</a> · <a href="/sitemap">Site Map</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

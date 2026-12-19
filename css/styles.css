@@ -1384,3 +1384,15 @@ site-header, site-footer { display: block; }
   .page-header h1 { font-size: 1.75rem; }
   .section-header h2, .about-text h2, .process-head h2, .gallery-header h2, .testimonials .section-header h2, .cta-section h2 { font-size: 1.7rem; }
 }
+
+/* Home FAQ */
+.home-faq { padding: 80px 20px; background: #FDFCF8; }
+.home-faq h2 { font-family: 'Merriweather', serif; font-size: 2.2rem; color: var(--deep-purple); text-align: center; margin-bottom: 40px; }
+.home-faq-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.home-faq-item { background: #fff; border: 1px solid var(--light-gray); border-radius: 6px; padding: 24px; }
+.home-faq-item h3 { font-family: 'Merriweather', serif; font-size: 1.2rem; color: var(--deep-purple); margin-bottom: 10px; }
+.home-faq-item p { color: var(--text-light); line-height: 1.7; }
+.home-faq-item a { color: var(--deep-purple); }
+.home-faq-more { text-align: center; margin-top: 30px; font-weight: 600; }
+.home-faq-more a { color: var(--deep-purple); }
+@media (max-width: 768px) { .home-faq { padding: 60px 20px; } .home-faq-grid { grid-template-columns: 1fr; } }

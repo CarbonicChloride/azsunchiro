@@ -96,38 +96,77 @@
 
     <!-- LocalBusiness / MedicalBusiness Schema -->
     <script type="application/ld+json">
+{
+  "@type": "Chiropractor",
+  "@id": "https://www.azsunchiro.com",
+  "name": "Arizona Sun Chiropractic & Rehab",
+  "url": "https://www.azsunchiro.com",
+  "telephone": "+1-480-222-6059",
+  "image": "https://www.azsunchiro.com/images/azsunchiro.png",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "633 E. Ray Road, Suite 110",
+    "addressLocality": "Gilbert",
+    "addressRegion": "AZ",
+    "postalCode": "85296",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 33.320233,
+    "longitude": -111.776058
+  },
+  "openingHoursSpecification": [
     {
-      "@context": "https://schema.org",
-      "@type": ["MedicalBusiness", "LocalBusiness"],
-      "name": "Arizona Sun Chiropractic & Rehab",
-      "additionalType": "https://en.wikipedia.org/wiki/Chiropractic",
-      "image": "https://www.azsunchiro.com/images/azsunchiro.png",
-      "@id": "https://www.azsunchiro.com",
-      "url": "https://www.azsunchiro.com",
-      "telephone": "480-222-6059",
-      "email": "drbrianwright@azsunchiro.com",
-      "priceRange": "$$",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "633 E. Ray Road, Suite 110",
-        "addressLocality": "Gilbert",
-        "addressRegion": "AZ",
-        "postalCode": "85296",
-        "addressCountry": "US"
-      },
-      "geo": { "@type": "GeoCoordinates", "latitude": 33.320233, "longitude": -111.776058 },
-      "openingHoursSpecification": [
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Wednesday","Thursday"], "opens": "08:30", "closes": "18:30" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "08:30", "closes": "15:00" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:30", "closes": "16:00" }
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Wednesday",
+        "Thursday"
       ],
-      "sameAs": ["https://www.linkedin.com/in/gilbertchiropractor/"],
-      "areaServed": [
-        {"@type": "City", "name": "Gilbert"}, {"@type": "City", "name": "Chandler"},
-        {"@type": "City", "name": "Mesa"}, {"@type": "City", "name": "Tempe"},
-        {"@type": "City", "name": "Queen Creek"}
-      ]
+      "opens": "08:30",
+      "closes": "18:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Tuesday",
+      "opens": "08:30",
+      "closes": "15:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Friday",
+      "opens": "08:30",
+      "closes": "16:00"
     }
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/gilbertchiropractor/"
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Gilbert"
+    },
+    {
+      "@type": "City",
+      "name": "Chandler"
+    },
+    {
+      "@type": "City",
+      "name": "Mesa"
+    },
+    {
+      "@type": "City",
+      "name": "Tempe"
+    },
+    {
+      "@type": "City",
+      "name": "Queen Creek"
+    }
+  ]
+}
     </script>
 
     <!-- MedicalWebPage / MedicalCondition Schema -->

@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
     <meta property="og:image" content="https://www.azsunchiro.com/images/azsunchiro.png">
     <meta property="og:image:alt" content="Front of the Arizona Sun Chiropractic office in Gilbert, AZ">
     <meta name="twitter:card" content="summary_large_image">
@@ -286,7 +287,11 @@
                     <span class="sub-line">Chiropractic & Rehab</span>
                 </div>
             </a>
-            <nav>
+                            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                    <span>Menu</span>
+                </button>
+            <nav id="site-nav">
                 <ul>
                     <li><a href="/">Home</a></li>
                     <li><a href="/about">About Dr. Wright</a></li>
@@ -564,6 +569,19 @@
                 closeContactModal();
             }
         });
+    </script>
+
+    <script>
+    (function(){
+      var btn=document.querySelector('.menu-toggle');
+      var nav=document.getElementById('site-nav');
+      if(!btn||!nav) return;
+      btn.addEventListener('click', function(){
+        var open=nav.classList.toggle('nav-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      });
+    })();
     </script>
 </body>
 </html>

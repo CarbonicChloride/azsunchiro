@@ -571,15 +571,33 @@ footer {
     transform: none;
 }
 
+/* Mobile nav toggle */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: 1px solid var(--light-gray);
+    border-radius: 4px;
+    padding: 10px 12px;
+    color: var(--deep-purple);
+    cursor: pointer;
+    line-height: 1;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+.menu-toggle svg { width: 22px; height: 22px; display: block; }
+.menu-toggle:focus-visible { outline: 2px solid var(--deep-purple); outline-offset: 3px; }
+
 /* Responsive */
 @media (max-width: 1024px) {
     .header-content,
     .top-bar-content {
-        padding: 20px 30px;
+        padding: 18px 24px;
     }
 
     nav ul {
-        gap: 25px;
+        gap: 20px;
     }
 
     .footer-content {
@@ -593,51 +611,58 @@ footer {
     }
 
     .header-content {
-        flex-direction: column;
-        gap: 20px;
-    }
-
-    .logo .main-line {
-        font-size: 2rem;
-    }
-    
-    .logo .sub-line {
-        font-size: 1.4rem;
-        margin-top: -5px;
-    }
-
-    nav ul {
+        flex-direction: row;
         flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        padding: 14px 20px;
     }
 
-    .page-header {
-        padding: 56px 24px;
+    .logo img { height: 56px !important; width: 56px !important; }
+    .logo .main-line { font-size: 1.8rem; }
+    .logo .sub-line { font-size: 1.15rem; margin-top: -2px; }
+
+    .menu-toggle { display: inline-flex; margin-left: auto; }
+
+    nav { width: 100%; display: none; }
+    nav.nav-open { display: block; }
+    nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 0;
+        border-top: 1px solid var(--light-gray);
+        padding-top: 8px;
+    }
+    nav ul li { width: 100%; }
+    nav ul li a {
+        display: block;
+        padding: 12px 0;
+        font-size: 1rem;
+    }
+    /* On mobile, show dropdown items inline (no hover hover) */
+    .dropdown-content {
+        position: static;
+        display: block;
+        box-shadow: none;
+        padding: 0 0 8px 14px;
+        min-width: 0;
+    }
+    .dropdown-content a {
+        padding: 8px 0;
+        font-size: 0.95rem;
+        color: #555;
     }
 
-    .page-header h1 {
-        font-size: 2.2rem;
-    }
+    .page-header { padding: 44px 20px; }
+    .page-header h1 { font-size: 2rem; line-height: 1.25; }
+    .page-header p { font-size: 1rem; }
 
-    .page-header p {
-        font-size: 1.05rem;
-    }
+    .footer-content { grid-template-columns: 1fr; gap: 32px; }
+    footer { padding: 44px 20px 20px; }
 
-    .footer-content {
-        grid-template-columns: 1fr;
-        gap: 40px;
-    }
-
-    footer {
-        padding: 50px 30px 20px;
-    }
-
-    .modal-content {
-        width: 95%;
-        margin: 10% auto;
-    }
-
+    .modal-content { width: 95%; margin: 6% auto; }
     .modal-body iframe {
         min-height: 500px;
     }
@@ -1274,3 +1299,62 @@ a.specialty-item { cursor: pointer; }
 }
 
 site-header, site-footer { display: block; }
+
+/* Mobile comfort/layout polish */
+@media (max-width: 768px) {
+  .container { padding: 0 20px; }
+  .hero-content { padding: 0 20px; }
+  .hero h1 { font-size: 2rem; line-height: 1.2; margin-bottom: 14px; }
+  .hero-description { font-size: 1rem; line-height: 1.7; margin-bottom: 22px; }
+  .hero-buttons { flex-direction: column; align-items: stretch; gap: 12px; }
+  .hero-buttons .btn-primary, .hero-buttons .btn-secondary { width: 100%; padding: 16px 20px; font-size: 1rem; }
+  .services { padding: 56px 20px; }
+  .section-header { margin-bottom: 36px; }
+  .section-header h2 { font-size: 1.9rem; line-height: 1.25; }
+  .section-header p { font-size: 1rem; }
+  .services-grid { grid-template-columns: 1fr; gap: 20px; }
+  .service-card-img { height: 190px; }
+  .service-card-body { padding: 22px 20px; }
+  .process { padding: 56px 20px; }
+  .process-head { margin-bottom: 36px; }
+  .process-head h2 { font-size: 1.9rem; }
+  .process-steps { grid-template-columns: 1fr; gap: 34px; margin-bottom: 36px; }
+  .same-day { flex-direction: column; align-items: flex-start; padding: 26px 20px; gap: 20px; }
+  .same-day h3 { font-size: 1.35rem; }
+  .same-day .btn-primary { width: 100%; }
+  .about { padding: 56px 20px; }
+  .about-content { gap: 32px; }
+  .about-text h2 { font-size: 1.9rem; }
+  .about-highlights { grid-template-columns: 1fr; gap: 16px; }
+  .about-image-small { display: none; } /* declutter on small screens */
+  .gallery { padding: 56px 20px; }
+  .gallery-header h2 { font-size: 1.9rem; }
+  .slider-main { aspect-ratio: 4 / 3; }
+  .slider-arrow { width: 40px; height: 40px; font-size: 1.1rem; }
+  .slider-arrow.prev { left: 10px; }
+  .slider-arrow.next { right: 10px; }
+  .testimonials { padding: 56px 20px; }
+  .testimonials .section-header h2 { font-size: 1.9rem; }
+  .review-card { padding: 28px 20px; }
+  .review-text { font-size: 1rem; line-height: 1.75; }
+  .testimonials-nav { margin-top: 28px; gap: 18px; }
+  .testimonials-arrow { width: 44px; height: 44px; font-size: 1.4rem; }
+  .cta-banner { grid-template-columns: 1fr; padding: 40px 20px; gap: 24px; }
+  .cta-banner-text h2 { font-size: 1.8rem; }
+  .cta-banner-text p { font-size: 1rem; }
+  .cta-banner a[href^="tel"] { display: block; text-align: center; margin-right: 0 !important; }
+  .cta-section { padding: 56px 20px; }
+  .cta-section h2 { font-size: 1.9rem; }
+  .cta-buttons { flex-direction: column; align-items: stretch; }
+  .cta-buttons .btn-primary, .cta-buttons .btn-secondary { width: 100%; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .info-row { padding: 22px 20px; }
+  .map-section iframe { min-height: 260px; }
+  .related-conditions { padding: 40px 20px !important; }
+  .related-conditions h2 { font-size: 1.6rem !important; line-height: 1.3; }
+}
+@media (max-width: 420px) {
+  .hero h1 { font-size: 1.8rem; }
+  .page-header h1 { font-size: 1.75rem; }
+  .section-header h2, .about-text h2, .process-head h2, .gallery-header h2, .testimonials .section-header h2, .cta-section h2 { font-size: 1.7rem; }
+}

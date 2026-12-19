@@ -255,7 +255,11 @@
                     <span class="sub-line">Chiropractic & Rehab</span>
                 </div>
             </a>
-            <nav>
+                            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                    <span>Menu</span>
+                </button>
+            <nav id="site-nav">
                 <ul>
                     <li><a href="/">Home</a></li>
                     <li><a href="/about">About Dr. Wright</a></li>
@@ -325,6 +329,16 @@
         </div>
     </section>
 
+    
+    <section class="related-conditions" style="padding: 60px 50px; background:#fff; border-top:1px solid #E8E3D5;">
+        <div style="max-width:1200px;margin:0 auto;">
+            <h2 style="font-family:'Merriweather',serif;font-size:1.9rem;color:#512449;margin-bottom:14px;">Related Conditions We Treat</h2>
+            <p style="color:#666;line-height:1.8;max-width:760px;margin-bottom:20px;">Explore other injuries and conditions our Gilbert, AZ chiropractor treats, or <a href="/contact" style="color:#512449;font-weight:600;">contact us</a> to schedule a same-day appointment.</p>
+            <div><a href="/auto" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Auto Injuries</a><a href="/back-pain" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Back Pain</a><a href="/shoulder-pain" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Shoulder Pain</a><a href="/elbow-pain" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Elbow Pain</a></div>
+        </div>
+    </section>
+    
+
     <section class="cta-section">
         <div class="container">
             <h2>Injured at Work? We Can Help</h2>
@@ -346,17 +360,7 @@
                 <iframe src="appointment.html" title="Request an Appointment"></iframe>
             </div>
         </div>
-    </div>
-
-    
-    <section class="related-conditions" style="padding: 60px 50px; background:#fff; border-top:1px solid #E8E3D5;">
-        <div style="max-width:1200px;margin:0 auto;">
-            <h2 style="font-family:'Merriweather',serif;font-size:1.9rem;color:#512449;margin-bottom:14px;">Related Conditions We Treat</h2>
-            <p style="color:#666;line-height:1.8;max-width:760px;margin-bottom:20px;">Explore other injuries and conditions our Gilbert, AZ chiropractor treats, or <a href="/contact" style="color:#512449;font-weight:600;">contact us</a> to schedule a same-day appointment.</p>
-            <div><a href="/auto" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Auto Injuries</a><a href="/back-pain" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Back Pain</a><a href="/shoulder-pain" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Shoulder Pain</a><a href="/elbow-pain" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Elbow Pain</a></div>
-        </div>
-    </section>
-    </main>
+    </div></main>
 
     <footer id="contact">
         <div class="footer-content">
@@ -426,6 +430,19 @@
                 closeAppointmentModal();
             }
         });
+    </script>
+
+    <script>
+    (function(){
+      var btn=document.querySelector('.menu-toggle');
+      var nav=document.getElementById('site-nav');
+      if(!btn||!nav) return;
+      btn.addEventListener('click', function(){
+        var open=nav.classList.toggle('nav-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      });
+    })();
     </script>
 </body>
 </html>

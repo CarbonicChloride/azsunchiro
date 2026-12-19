@@ -102,7 +102,11 @@
                     <span class="sub-line">Chiropractic & Rehab</span>
                 </div>
             </a>
-            <nav>
+                            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                    <span>Menu</span>
+                </button>
+            <nav id="site-nav">
                 <ul>
                     <li><a href="/">Home</a></li>
                     <li><a href="/about">About Dr. Wright</a></li>
@@ -163,7 +167,7 @@
             </div>
 
             <div class="journey-card journey-after">
-                <div class="journey-label">✓ After Treatment</div>
+                <div class="journey-label">&#10003; After Treatment</div>
                 <ul class="journey-list">
                     <li>Bend, lift, and move without fear or hesitation</li>
                     <li>Work full days without your back screaming at you</li>
@@ -348,6 +352,19 @@
         document.addEventListener('keydown', function(event) {
             if (event.key === 'Escape') closeAppointmentModal();
         });
+    </script>
+
+    <script>
+    (function(){
+      var btn=document.querySelector('.menu-toggle');
+      var nav=document.getElementById('site-nav');
+      if(!btn||!nav) return;
+      btn.addEventListener('click', function(){
+        var open=nav.classList.toggle('nav-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      });
+    })();
     </script>
 </body>
 </html>

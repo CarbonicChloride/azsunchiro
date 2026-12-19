@@ -70,6 +70,16 @@ AddHandler x-httpd-php80 .php
     </IfModule>
 </FilesMatch>
 
+# Security Headers (safe defaults for a static site)
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+    # HSTS: enable only after confirming HTTPS is enforced everywhere.
+    # Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+</IfModule>
+
 # Error Documents
 ErrorDocument 400 /error/400.html
 ErrorDocument 404 /error/404.html

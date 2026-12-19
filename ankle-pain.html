@@ -238,7 +238,11 @@
                     <span class="sub-line">Chiropractic & Rehab</span>
                 </div>
             </a>
-            <nav>
+                            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                    <span>Menu</span>
+                </button>
+            <nav id="site-nav">
                 <ul>
                     <li><a href="/">Home</a></li>
                     <li><a href="/about">About Dr. Wright</a></li>
@@ -287,7 +291,7 @@
                 <p style="margin-bottom: 20px; opacity: 0.9; font-size: 0.95rem;">Same-day appointments available.</p>
                 <a href="tel:4802226059" style="background: #eea741; color: #512449; display: inline-block; padding: 16px 36px; border-radius: 5px; text-decoration: none; font-weight: 700; font-size: 1.15rem; margin-bottom: 12px;">(480) 222-6059</a>
                 <br>
-                <a href="/newpatient" style="display: inline-block; color: #eea741; text-decoration: underline; margin-top: 8px; font-size: 0.9rem;">New Patient Forms →</a>
+                <a href="/newpatient" style="display: inline-block; color: #eea741; text-decoration: underline; margin-top: 8px; font-size: 0.9rem;">New Patient Forms &rarr;</a>
             </div>
         </div>
     </div>
@@ -371,7 +375,7 @@
         <div><span class="stat-num">20+</span><span class="stat-label">Years Treating Ankle Injuries</span></div>
         <div><span class="stat-num">1,000+</span><span class="stat-label">Patients Treated in Gilbert</span></div>
         <div><span class="stat-num">Same Day</span><span class="stat-label">Appointments Available</span></div>
-        <div><span class="stat-num">5★</span><span class="stat-label">Google Rated Practice</span></div>
+        <div><span class="stat-num">5&#9733;</span><span class="stat-label">Google Rated Practice</span></div>
     </div>
 
     <section style="padding: 90px 50px; background: #FDFCF8;">
@@ -395,9 +399,9 @@
                             <h3>Joint Adjustment &amp; Realignment</h3>
                             <p>A sprained ankle almost always shifts the talus and surrounding bones out of their correct position. Until these are realigned, healing is compromised and re-injury risk stays high.</p>
                             <ul>
-                                <li><span>✓</span> Talocrural &amp; subtalar joint adjustment</li>
-                                <li><span>✓</span> Foot &amp; arch alignment</li>
-                                <li><span>✓</span> Lower leg &amp; knee corrections</li>
+                                <li><span>&#10003;</span> Talocrural &amp; subtalar joint adjustment</li>
+                                <li><span>&#10003;</span> Foot &amp; arch alignment</li>
+                                <li><span>&#10003;</span> Lower leg &amp; knee corrections</li>
                             </ul>
                         </div>
                     </div>
@@ -415,10 +419,10 @@
                             <h3>Soft Tissue &amp; Inflammation Control</h3>
                             <p>Ligament damage creates scar tissue that, if not addressed, restricts motion permanently. Therapeutic modalities reduce inflammation and ensure the tissue heals cleanly.</p>
                             <ul>
-                                <li><span>✓</span> Myofascial release &amp; scar tissue work</li>
-                                <li><span>✓</span> Therapeutic ultrasound</li>
-                                <li><span>✓</span> Electrical stimulation &amp; cold therapy</li>
-                                <li><span>✓</span> Kinesiology taping for support</li>
+                                <li><span>&#10003;</span> Myofascial release &amp; scar tissue work</li>
+                                <li><span>&#10003;</span> Therapeutic ultrasound</li>
+                                <li><span>&#10003;</span> Electrical stimulation &amp; cold therapy</li>
+                                <li><span>&#10003;</span> Kinesiology taping for support</li>
                             </ul>
                         </div>
                     </div>
@@ -436,10 +440,10 @@
                             <h3>Proprioception &amp; Strength Rehab</h3>
                             <p>The ankle's balance sensors (proprioceptors) are damaged in a sprain. Without retraining them, the ankle won't know how to protect itself, leading to another sprain. This is the step most people skip and the reason ankles stay weak.</p>
                             <ul>
-                                <li><span>✓</span> Balance &amp; proprioception training</li>
-                                <li><span>✓</span> Peroneal &amp; calf strengthening</li>
-                                <li><span>✓</span> Range-of-motion restoration</li>
-                                <li><span>✓</span> Sport-specific return protocols</li>
+                                <li><span>&#10003;</span> Balance &amp; proprioception training</li>
+                                <li><span>&#10003;</span> Peroneal &amp; calf strengthening</li>
+                                <li><span>&#10003;</span> Range-of-motion restoration</li>
+                                <li><span>&#10003;</span> Sport-specific return protocols</li>
                             </ul>
                         </div>
                     </div>
@@ -447,16 +451,6 @@
             </div>
         </div>
     </section>
-
-    <div class="cta-fullband">
-        <h2>Don't Let a Sprain Become a Chronic Problem</h2>
-        <p>Most ankle problems become chronic because they weren't treated properly the first time. Dr. Wright's office is right here in Gilbert. Call today or walk in. Same-day appointments are almost always available.</p>
-        <div class="cta-btns" style="margin-bottom: 24px;">
-            <a href="tel:4802226059" class="cta-btn-primary">(480) 222-6059</a>
-            <a href="/newpatient" class="cta-btn-secondary">New Patient Forms →</a>
-        </div>
-        <p style="color: rgba(255,255,255,0.45); font-size: 0.85rem; margin-top: 24px;">633 E. Ray Road, Suite 110 &bull; Gilbert, AZ 85296</p>
-    </div>
 
     
     <section class="related-conditions" style="padding: 60px 50px; background:#fff; border-top:1px solid #E8E3D5;">
@@ -466,7 +460,17 @@
             <div><a href="/knee-pain" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Knee Pain</a><a href="/back-pain" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Back Pain</a><a href="/work" style="display:inline-block;margin:6px 10px 6px 0;padding:10px 16px;background:#FDFCF8;border:1px solid #E8E3D5;border-radius:6px;color:#512449;text-decoration:none;font-weight:600;">Work Injuries</a></div>
         </div>
     </section>
-    </main>
+    
+
+    <div class="cta-fullband">
+        <h2>Don't Let a Sprain Become a Chronic Problem</h2>
+        <p>Most ankle problems become chronic because they weren't treated properly the first time. Dr. Wright's office is right here in Gilbert. Call today or walk in. Same-day appointments are almost always available.</p>
+        <div class="cta-btns" style="margin-bottom: 24px;">
+            <a href="tel:4802226059" class="cta-btn-primary">(480) 222-6059</a>
+            <a href="/newpatient" class="cta-btn-secondary">New Patient Forms &rarr;</a>
+        </div>
+        <p style="color: rgba(255,255,255,0.45); font-size: 0.85rem; margin-top: 24px;">633 E. Ray Road, Suite 110 &bull; Gilbert, AZ 85296</p>
+    </div></main>
 
     <footer id="contact">
         <div class="footer-content">
@@ -512,5 +516,18 @@
         </div>
     </footer>
 
+
+    <script>
+    (function(){
+      var btn=document.querySelector('.menu-toggle');
+      var nav=document.getElementById('site-nav');
+      if(!btn||!nav) return;
+      btn.addEventListener('click', function(){
+        var open=nav.classList.toggle('nav-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      });
+    })();
+    </script>
 </body>
 </html>

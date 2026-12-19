@@ -20,18 +20,22 @@ class SiteHeader extends HTMLElement {
     <header>
         <div class="header-content">
             <a href="/" class="logo" style="flex-direction: row; align-items: center; gap: 14px;">
-                <img src="/images/azsunlogo.png" alt="Arizona Sun Chiropractic Logo" width="70" height="70" style="height: 70px; width: 70px; display: block; flex-shrink: 0; object-fit: contain;">
+                <img src="/images/azsunlogo.png" alt="Arizona Sun Chiropractic Logo" width="70" height="70" fetchpriority="high" decoding="async" style="height: 70px; width: 70px; display: block; flex-shrink: 0; object-fit: contain;">
                 <div style="display: flex; flex-direction: column; align-items: flex-start; line-height: 1;">
                     <span class="main-line">Arizona <span class="highlight">Sun</span></span>
                     <span class="sub-line">Chiropractic & Rehab</span>
                 </div>
             </a>
-            <nav>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                <span>Menu</span>
+            </button>
+            <nav id="site-nav">
                 <ul>
                     <li><a href="/">Home</a></li>
                     <li><a href="/about">About Dr. Wright</a></li>
                     <li class="dropdown">
-                        <a href="#injuries">Injuries & Conditions ▾</a>
+                        <a href="#injuries">Injuries & Conditions <span aria-hidden="true" style="font-size:0.75em;">&#9662;</span></a>
                         <div class="dropdown-content">
                             <a href="/auto">Auto Injuries</a>
                             <a href="/work">Work Injuries</a>
@@ -55,6 +59,15 @@ class SiteHeader extends HTMLElement {
             </nav>
         </div>
     </header>`;
+        var btn = this.querySelector('.menu-toggle');
+        var nav = this.querySelector('#site-nav');
+        if (btn && nav) {
+            btn.addEventListener('click', function () {
+                var open = nav.classList.toggle('nav-open');
+                btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+            });
+        }
     }
 }
 
@@ -101,7 +114,7 @@ class SiteFooter extends HTMLElement {
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; ${new Date().getFullYear()} Arizona Sun Chiropractic & Rehab | <a href="/privacy">Privacy Policy</a> · <a href="/sitemap">Site Map</a></p>
+            <p>&copy; ${new Date().getFullYear()} Arizona Sun Chiropractic & Rehab | <a href="/privacy">Privacy Policy</a> &bull; <a href="/sitemap">Site Map</a></p>
         </div>
     </footer>`;
     }

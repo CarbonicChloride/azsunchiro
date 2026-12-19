@@ -103,7 +103,11 @@
                     <span class="sub-line">Chiropractic & Rehab</span>
                 </div>
             </a>
-            <nav>
+                            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                    <span>Menu</span>
+                </button>
+            <nav id="site-nav">
                 <ul>
                     <li><a href="/">Home</a></li>
                     <li><a href="/about">About Dr. Wright</a></li>
@@ -153,27 +157,27 @@
                     <h3 style="font-family: 'Merriweather', serif; font-size: 1.6rem; color: #512449; margin: 30px 0 20px;">How Dr. Wright Helps Pregnancy Back Pain</h3>
                     <ul style="list-style: none; padding-left: 0;">
                         <li style="padding: 12px 0 12px 30px; position: relative; color: #666666; font-size: 1.05rem;">
-                            <span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">✓</span>
+                            <span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">&#10003;</span>
                             Relieves lower back pain & pelvic discomfort
                         </li>
                         <li style="padding: 12px 0 12px 30px; position: relative; color: #666666; font-size: 1.05rem;">
-                            <span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">✓</span>
+                            <span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">&#10003;</span>
                             Reduces sciatic nerve pain down the legs
                         </li>
                         <li style="padding: 12px 0 12px 30px; position: relative; color: #666666; font-size: 1.05rem;">
-                            <span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">✓</span>
+                            <span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">&#10003;</span>
                             Addresses round ligament pain
                         </li>
                         <li style="padding: 12px 0 12px 30px; position: relative; color: #666666; font-size: 1.05rem;">
-                            <span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">✓</span>
+                            <span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">&#10003;</span>
                             Restores pelvic balance & alignment
                         </li>
                         <li style="padding: 12px 0 12px 30px; position: relative; color: #666666; font-size: 1.05rem;">
-                            <span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">✓</span>
+                            <span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">&#10003;</span>
                             Safe, gentle techniques - no abdominal pressure
                         </li>
                         <li style="padding: 12px 0 12px 30px; position: relative; color: #666666; font-size: 1.05rem;">
-                            <span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">✓</span>
+                            <span style="position: absolute; left: 0; color: #eea741; font-weight: bold;">&#10003;</span>
                             Helps you stay active throughout pregnancy
                         </li>
                     </ul>
@@ -185,7 +189,7 @@
                         <p style="margin-bottom: 25px; opacity: 0.95;">Pregnancy back pain relief</p>
                         <a href="tel:4802226059" style="background: #eea741; color: #512449; display: inline-block; padding: 18px 40px; border-radius: 5px; text-decoration: none; font-weight: 700; font-size: 1.3rem; margin-bottom: 15px;">(480) 222-6059</a>
                         <p style="font-size: 0.9rem; opacity: 0.8;">Or</p>
-                        <a href="/newpatient" style="display: inline-block; color: #eea741; text-decoration: underline; margin-top: 10px;">New Patient Forms →</a>
+                        <a href="/newpatient" style="display: inline-block; color: #eea741; text-decoration: underline; margin-top: 10px;">New Patient Forms &rarr;</a>
                     </div>
                 </div>
             </div>
@@ -274,5 +278,18 @@
         </div>
     </footer>
 
+
+    <script>
+    (function(){
+      var btn=document.querySelector('.menu-toggle');
+      var nav=document.getElementById('site-nav');
+      if(!btn||!nav) return;
+      btn.addEventListener('click', function(){
+        var open=nav.classList.toggle('nav-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      });
+    })();
+    </script>
 </body>
 </html>

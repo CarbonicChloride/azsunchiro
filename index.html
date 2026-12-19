@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
     <meta property="og:title" content="Auto Injury & Rehab Chiropractor in Gilbert, AZ | Arizona Sun Chiropractic">
     <meta property="og:description" content="Top-rated chiropractor in Gilbert, AZ. Care for auto injuries, work injuries, back pain, and whiplash.">
     <meta property="og:url" content="https://www.azsunchiro.com/">
@@ -24,6 +25,7 @@
     <!-- Speed Optimizations: Swap-enabled Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Merriweather:wght@400;700;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     
+    <link rel="preload" href="/images/azsunlogo.png" as="image">
     <link rel="stylesheet" href="css/styles.css">
     <style id="index-layout">
         /* Homepage layout. Kept inline so it applies even if css/styles.css is stale. */
@@ -199,18 +201,22 @@
     <header>
         <div class="header-content">
             <a href="/" class="logo" style="flex-direction: row; align-items: center; gap: 14px;">
-                <img src="/images/azsunlogo.png" alt="Arizona Sun Chiropractic Logo" width="70" height="70" style="height: 70px; width: 70px; display: block; flex-shrink: 0; object-fit: contain;">
+                <img src="/images/azsunlogo.png" alt="Arizona Sun Chiropractic Logo" width="70" height="70" fetchpriority="high" decoding="async" style="height: 70px; width: 70px; display: block; flex-shrink: 0; object-fit: contain;">
                 <div style="display: flex; flex-direction: column; align-items: flex-start; line-height: 1;">
                     <span class="main-line">Arizona <span class="highlight">Sun</span></span>
                     <span class="sub-line">Chiropractic & Rehab</span>
                 </div>
             </a>
-            <nav>
+                            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                    <span>Menu</span>
+                </button>
+            <nav id="site-nav">
                 <ul>
                     <li><a href="/">Home</a></li>
                     <li><a href="/about">About Dr. Wright</a></li>
                     <li class="dropdown">
-                        <a href="#injuries">Injuries & Conditions ▾</a>
+                        <a href="#injuries">Injuries & Conditions <span aria-hidden="true" style="font-size:0.75em;">&#9662;</span></a>
                         <div class="dropdown-content">
                             <a href="/auto">Auto Injuries</a>
                             <a href="/work">Work Injuries</a>
@@ -319,36 +325,36 @@
         <div class="container">
             <div class="process-head">
                 <h2>What to Expect at Your First Visit</h2>
-                <p>Every new patient goes through the same four steps. For most injuries, all of it happens the day you walk in.</p>
+                <p>Most new patients go through these four steps on the first day. For injuries, we usually start treatment that same visit too.</p>
             </div>
 
             <ol class="process-steps">
                 <li>
                     <span class="step-num">1</span>
-                    <h3>Health History & Spinal Exam</h3>
-                    <p>We start by talking through your symptoms, how the injury happened, and your medical background. Then Dr. Wright checks your spine by hand, feeling for stiff or locked-up areas that aren't moving the way they should.</p>
+                    <h3>Talk and exam</h3>
+                    <p>You’ll go over what hurts, how it started, and your health history. Dr. Wright checks your spine by hand for areas that are stiff or not moving well.</p>
                 </li>
                 <li>
                     <span class="step-num">2</span>
-                    <h3>Physical Evaluation</h3>
-                    <p>Next is a hands-on look at how you move: your range of motion, joint function, and muscle strength, compared against what's normal, so we know exactly what the injury has changed.</p>
+                    <h3>Movement check</h3>
+                    <p>We check how you move, your range of motion, and where you’re weak or guarded. That shows what the injury actually changed.</p>
                 </li>
                 <li>
                     <span class="step-num">3</span>
-                    <h3>Testing & Assessment</h3>
-                    <p>Orthopedic and neurological tests help pin down what is actually causing the pain and how serious it is. For auto and work injuries, the results are recorded so they're ready for your claim.</p>
+                    <h3>Orthopedic and nerve tests</h3>
+                    <p>A few simple tests help narrow down what’s causing the pain. If it’s a car accident or work injury, we document the findings for your claim.</p>
                 </li>
                 <li>
                     <span class="step-num">4</span>
-                    <h3>X-Rays When Needed</h3>
-                    <p>If the findings call for it, imaging can show structural problems a hands-on exam can't, such as alignment issues or joint damage, which helps us choose the right treatment.</p>
+                    <h3>X-rays, if needed</h3>
+                    <p>If something doesn’t add up on the exam, X-rays can show alignment or joint problems we can’t feel by hand. We only take them when they’ll help guide care.</p>
                 </li>
             </ol>
 
             <div class="same-day">
                 <div>
-                    <h3>Same-day appointments and treatment on your first visit.</h3>
-                    <p>Many offices stop after the exam, then send you home with a treatment package to buy and a second appointment to book. Dr. Wright adjusts and treats you the same day, so you leave knowing what's wrong with treatment already underway, and with no high-pressure sales or never-ending treatment plans.</p>
+                    <h3>Same-day visits. Treatment can start on day one.</h3>
+                    <p>A lot of offices do the exam, then send you home and schedule treatment later. Dr. Wright usually treats you on the first visit so you leave with answers and a start on relief. No long sales pitch and no open-ended treatment plan.</p>
                 </div>
                 <button onclick="openAppointmentModal()" class="btn-primary">Request an appointment</button>
             </div>
@@ -366,14 +372,14 @@
                     <p>When you visit Dr. Wright, you will receive same-day adjustments and therapies with no high pressure sales or never-ending treatment plans. Whether you require gentle <strong>chiropractic adjustments</strong> or a specialized <strong>care plan</strong> following an auto collision, his adjusting style is tailored to meet the specific needs of each individual while incorporating time-tested therapies that decrease pain and support your <strong>overall health</strong>.</p>
                     <div class="about-highlights">
                         <div class="highlight-item">
-                            <div class="highlight-icon">✓</div>
+                            <div class="highlight-icon">&#10003;</div>
                             <div class="highlight-text">
                                 <h3>Guaranteed Results</h3>
                                 <p>Same-day appointments with personalized treatment plans</p>
                             </div>
                         </div>
                         <div class="highlight-item">
-                            <div class="highlight-icon">★</div>
+                            <div class="highlight-icon">&#9733;</div>
                             <div class="highlight-text">
                                 <h3>Quality Services</h3>
                                 <p>Over 20 years of trusted care from leading chiropractors in Gilbert</p>
@@ -406,49 +412,49 @@
                 <div class="testimonial-track" id="testimonialTrack">
                     <div class="testimonial-slide">
                         <div class="testimonial-card">
-                            <div class="testimonial-rating">★★★★★</div>
+                            <div class="testimonial-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
                             <p class="testimonial-text">"After I was involved in a motor vehicle accident I was in pain and aching from my neck to lower back. I was able to locate Dr. Wright by referral. He wasn't far from me and compared to many other chiropractors, his care was exceptional."</p>
                             <div class="testimonial-author">- I D</div>
                         </div>
                     </div>
                     <div class="testimonial-slide">
                         <div class="testimonial-card">
-                            <div class="testimonial-rating">★★★★★</div>
+                            <div class="testimonial-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
                             <p class="testimonial-text">"My family has been seeing Dr Wright for many years. He is very accommodating when you need a quick appointment and very professional. His adjustments are phenomenal and his facility is spotless. I recommend him all the time."</p>
                             <div class="testimonial-author">- Clinton Carroll</div>
                         </div>
                     </div>
                     <div class="testimonial-slide">
                         <div class="testimonial-card">
-                            <div class="testimonial-rating">★★★★★</div>
+                            <div class="testimonial-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
                             <p class="testimonial-text">"I would highly recommend Dr. Wright. He takes time to explain what is going on and what is the best course of action. He values your input. Getting an appointment is quick, he can usually see you the day you call. Heidi who works the front desk is amazing."</p>
                             <div class="testimonial-author">- Debra Tanner</div>
                         </div>
                     </div>
                     <div class="testimonial-slide">
                         <div class="testimonial-card">
-                            <div class="testimonial-rating">★★★★★</div>
+                            <div class="testimonial-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
                             <p class="testimonial-text">"Brian is the bomb. Been adjusting my back anytime something gets off for over 10 years. Can almost always schedule me same day, makes the right adjustment every time! All for just $55 cash…"</p>
                             <div class="testimonial-author">- Josh T</div>
                         </div>
                     </div>
                     <div class="testimonial-slide">
                         <div class="testimonial-card">
-                            <div class="testimonial-rating">★★★★★</div>
+                            <div class="testimonial-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
                             <p class="testimonial-text">"Dr. Wright is really great. He listened to my concerns, adjusted me and made me feel much better. My lower back was bothering me and had been a big issue for a few days. After the first visit, I already felt better and now after 2 visits I feel great."</p>
                             <div class="testimonial-author">- Ralph Soto</div>
                         </div>
                     </div>
                     <div class="testimonial-slide">
                         <div class="testimonial-card">
-                            <div class="testimonial-rating">★★★★★</div>
+                            <div class="testimonial-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
                             <p class="testimonial-text">"Personally I have never liked chiropractors I had been hurt by them before; but when I had no choice because of my back pain, my husband set up an appointment with Az Sun. Dr Wright was so knowledgeable and sensitive to what my need was. He is the best!"</p>
                             <div class="testimonial-author">- Jo O'Connell-Schweikart</div>
                         </div>
                     </div>
                     <div class="testimonial-slide">
                         <div class="testimonial-card">
-                            <div class="testimonial-rating">★★★★★</div>
+                            <div class="testimonial-rating">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
                             <p class="testimonial-text">"As a former college athlete I have dealt with hip and back pain for years. Dr. Wright was highly recommend to me from many of my husband's co-workers a few months ago. I was able to get in quickly for an appointment and was beyond impressed with the results."</p>
                             <div class="testimonial-author">- Tiffany Rudd</div>
                         </div>
@@ -528,7 +534,7 @@
                 <span class="close" onclick="closeAppointmentModal()">&times;</span>
             </div>
             <div class="modal-body">
-                <iframe src="appointment.html" title="Request an Appointment"></iframe>
+                <iframe src="appointment.html" title="Request an Appointment" loading="lazy"></iframe>
             </div>
         </div>
     </div>
@@ -594,6 +600,19 @@
             autoAdvanceTimer = setInterval(() => moveSlide(1), 6000);
         }
         autoAdvanceTimer = setInterval(() => moveSlide(1), 6000);
+    </script>
+
+    <script>
+    (function(){
+      var btn=document.querySelector('.menu-toggle');
+      var nav=document.getElementById('site-nav');
+      if(!btn||!nav) return;
+      btn.addEventListener('click', function(){
+        var open=nav.classList.toggle('nav-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      });
+    })();
     </script>
 </body>
 </html>

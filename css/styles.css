@@ -587,6 +587,22 @@ footer {
     font-size: 0.95rem;
 }
 .menu-toggle svg { width: 22px; height: 22px; display: block; }
+
+/* Mobile call button */
+.mobile-call {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    background: var(--golden-yellow);
+    color: var(--deep-purple);
+    border-radius: 4px;
+    padding: 10px 12px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-decoration: none;
+    white-space: nowrap;
+}
+.mobile-call:focus-visible { outline: 2px solid var(--deep-purple); outline-offset: 3px; }
 .menu-toggle:focus-visible { outline: 2px solid var(--deep-purple); outline-offset: 3px; }
 
 /* Responsive */
@@ -623,7 +639,9 @@ footer {
     .logo .main-line { font-size: 1.8rem; }
     .logo .sub-line { font-size: 1.15rem; margin-top: -2px; }
 
-    .menu-toggle { display: inline-flex; margin-left: auto; }
+    .menu-toggle { display: inline-flex; margin-left: 0; }
+    .menu-toggle span { display: none; }
+    .mobile-call { display: inline-flex; margin-left: auto; }
 
     nav { width: 100%; display: none; }
     nav.nav-open { display: block; }

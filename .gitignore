@@ -6,3 +6,7 @@ Desktop.ini
 
 # Local tooling
 node_modules/
+
+# Python
+__pycache__/
+*.pyc

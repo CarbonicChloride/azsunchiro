@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "description": "Static website for Arizona Sun Chiropractic & Rehab (azsunchiro.com)",
   "scripts": {
+    "build:css": "npx --yes clean-css-cli -o css/styles.min.css css/styles.css",
     "serve": "py serve.py 8080 .",
     "serve:python": "python -m http.server 8080",
     "check:links": "npx --yes linkinator http://127.0.0.1:8080 --recurse --silent --skip \"mailto:|tel:|googletagmanager|google.com/maps\"",

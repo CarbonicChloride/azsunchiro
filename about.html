@@ -61,43 +61,78 @@
 
     <!-- LocalBusiness / MedicalBusiness Schema -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Chiropractor",
+  "@id": "https://www.azsunchiro.com",
+  "name": "Arizona Sun Chiropractic & Rehab",
+  "url": "https://www.azsunchiro.com",
+  "telephone": "+1-480-222-6059",
+  "image": "https://www.azsunchiro.com/images/azsunchiro.png",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "633 E. Ray Road, Suite 110",
+    "addressLocality": "Gilbert",
+    "addressRegion": "AZ",
+    "postalCode": "85296",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 33.320233,
+    "longitude": -111.776058
+  },
+  "openingHoursSpecification": [
     {
-      "@context": "https://schema.org",
-      "@type": ["MedicalBusiness", "LocalBusiness"],
-      "name": "Arizona Sun Chiropractic & Rehab",
-      "additionalType": "https://en.wikipedia.org/wiki/Chiropractic",
-      "image": "https://www.azsunchiro.com/images/azsunchiro.png",
-      "@id": "https://www.azsunchiro.com",
-      "url": "https://www.azsunchiro.com",
-      "telephone": "480-222-6059",
-      "email": "drbrianwright@azsunchiro.com",
-      "priceRange": "$$",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "633 E. Ray Road, Suite 110",
-        "addressLocality": "Gilbert",
-        "addressRegion": "AZ",
-        "postalCode": "85296",
-        "addressCountry": "US"
-      },
-      "geo": { "@type": "GeoCoordinates", "latitude": 33.320233, "longitude": -111.776058 },
-      "openingHoursSpecification": [
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Wednesday","Thursday"], "opens": "08:30", "closes": "18:30" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "08:30", "closes": "15:00" },
-        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:30", "closes": "16:00" }
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Wednesday",
+        "Thursday"
       ],
-      "sameAs": [
-        "https://www.linkedin.com/in/gilbertchiropractor/",
-        "https://www.google.com/maps/place/Arizona+Sun+Chiropractic+%26+Rehab+AUTO+Injury+Clinic+in+Gilbert/@33.320233,-111.776058,16z/data=!3m1!4b1!4m6!3m5!1s0x872babe4fe6ee3f1:0xeb0207e2ed6a97d1!8m2!3d33.320233!4d-111.776058!16s%2Fg%2F1tfrbn9v",
-        "https://www.yelp.com/biz/arizona-sun-chiropractic-and-rehab-gilbert-4",
-        "https://doctor.webmd.com/doctor/brian-wright-4f4866df-8bad-4b32-b043-8173c3fde152-overview"
-      ],
-      "areaServed": [
-        {"@type": "City", "name": "Gilbert"}, {"@type": "City", "name": "Chandler"},
-        {"@type": "City", "name": "Mesa"}, {"@type": "City", "name": "Tempe"},
-        {"@type": "City", "name": "Queen Creek"}
-      ]
+      "opens": "08:30",
+      "closes": "18:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Tuesday",
+      "opens": "08:30",
+      "closes": "15:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Friday",
+      "opens": "08:30",
+      "closes": "16:00"
     }
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/gilbertchiropractor/"
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Gilbert"
+    },
+    {
+      "@type": "City",
+      "name": "Chandler"
+    },
+    {
+      "@type": "City",
+      "name": "Mesa"
+    },
+    {
+      "@type": "City",
+      "name": "Tempe"
+    },
+    {
+      "@type": "City",
+      "name": "Queen Creek"
+    }
+  ]
+}
     </script>
 
     <!-- Physician Schema for Dr. Brian Wright -->
